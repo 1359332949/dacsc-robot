@@ -1,0 +1,561 @@
+{
+  "protocol": {
+    "implementation": "actmad_inspired_ln_l1_adam_v1",
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "updates_per_replan": 1,
+    "layers": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "trainable": "SigLIP LayerNorm affine only; native BF16 params with FP32 Adam masters",
+    "loss": "view-isolated patch-pooled mean/std L1; average over four layers and two cameras",
+    "frames": "current frame only; no sliding window",
+    "gate": "none for ActMAD; unchanged source deep gate for SOH",
+    "max_steps": 220,
+    "H": 50,
+    "E": 1,
+    "Euler": 10,
+    "seed": 0,
+    "severity": 3,
+    "onset": "step0 persistent bilateral",
+    "precision": "native BF16 / CPU pixels",
+    "ema_beta": 0.0,
+    "calibration": "Spatial init0 full trajectories task-LOTO; target task excluded from reference; no outcome tuning",
+    "limitation": "ActMAD-inspired, not original ActMAD location-aware algorithm, not SALT all-layer whole-vision SGD eight-frame port; Spatial Dev not independent confirmation"
+  },
+  "pairs": 20,
+  "episodes": 60,
+  "tables": {
+    "actmad_vs_frozen": {
+      "Sensor20": {
+        "n": 20,
+        "reference_success": 5,
+        "success": 6,
+        "rescued": 2,
+        "harmed": 1,
+        "net": 1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -10.0,
+          20.0
+        ]
+      },
+      "fog": {
+        "n": 4,
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "gaussian_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "glass_blur": {
+        "n": 4,
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ]
+      },
+      "motion_blur": {
+        "n": 4,
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ]
+      },
+      "zoom_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ]
+      }
+    },
+    "soh_vs_frozen": {
+      "Sensor20": {
+        "n": 20,
+        "reference_success": 5,
+        "success": 9,
+        "rescued": 7,
+        "harmed": 3,
+        "net": 4,
+        "p": 0.34375,
+        "task_cluster95_pp": [
+          -20.0,
+          55.0
+        ]
+      },
+      "fog": {
+        "n": 4,
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ]
+      },
+      "gaussian_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ]
+      },
+      "glass_blur": {
+        "n": 4,
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ]
+      },
+      "motion_blur": {
+        "n": 4,
+        "reference_success": 0,
+        "success": 3,
+        "rescued": 3,
+        "harmed": 0,
+        "net": 3,
+        "p": 0.25,
+        "task_cluster95_pp": [
+          25.0,
+          100.0
+        ]
+      },
+      "zoom_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ]
+      }
+    },
+    "soh_vs_actmad": {
+      "Sensor20": {
+        "n": 20,
+        "reference_success": 6,
+        "success": 9,
+        "rescued": 6,
+        "harmed": 3,
+        "net": 3,
+        "p": 0.5078125,
+        "task_cluster95_pp": [
+          -20.0,
+          45.0
+        ]
+      },
+      "fog": {
+        "n": 4,
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ]
+      },
+      "gaussian_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ]
+      },
+      "glass_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "motion_blur": {
+        "n": 4,
+        "reference_success": 1,
+        "success": 3,
+        "rescued": 3,
+        "harmed": 1,
+        "net": 2,
+        "p": 0.625,
+        "task_cluster95_pp": [
+          -50.0,
+          100.0
+        ]
+      },
+      "zoom_blur": {
+        "n": 4,
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ]
+      }
+    }
+  },
+  "latency": {
+    "rounds": 5,
+    "rows": [
+      {
+        "round": 0,
+        "arm": "frozen",
+        "ms": 775.6121560232714,
+        "peak_mib": 1223.53125,
+        "gate_accepted": null
+      },
+      {
+        "round": 0,
+        "arm": "actmad",
+        "ms": 861.133535974659,
+        "peak_mib": 1613.3388671875,
+        "gate_accepted": null
+      },
+      {
+        "round": 0,
+        "arm": "soh",
+        "ms": 804.2665290413424,
+        "peak_mib": 1241.19580078125,
+        "gate_accepted": true
+      },
+      {
+        "round": 1,
+        "arm": "actmad",
+        "ms": 862.3244459740818,
+        "peak_mib": 1613.3681640625,
+        "gate_accepted": null
+      },
+      {
+        "round": 1,
+        "arm": "soh",
+        "ms": 799.7933219885454,
+        "peak_mib": 1241.22509765625,
+        "gate_accepted": true
+      },
+      {
+        "round": 1,
+        "arm": "frozen",
+        "ms": 778.9649380138144,
+        "peak_mib": 1223.58984375,
+        "gate_accepted": null
+      },
+      {
+        "round": 2,
+        "arm": "soh",
+        "ms": 801.1434089858085,
+        "peak_mib": 1241.25439453125,
+        "gate_accepted": true
+      },
+      {
+        "round": 2,
+        "arm": "frozen",
+        "ms": 774.1067480528727,
+        "peak_mib": 1223.619140625,
+        "gate_accepted": null
+      },
+      {
+        "round": 2,
+        "arm": "actmad",
+        "ms": 869.7207430377603,
+        "peak_mib": 1613.3388671875,
+        "gate_accepted": null
+      },
+      {
+        "round": 3,
+        "arm": "frozen",
+        "ms": 776.3862439896911,
+        "peak_mib": 1223.53125,
+        "gate_accepted": null
+      },
+      {
+        "round": 3,
+        "arm": "actmad",
+        "ms": 873.4434760408476,
+        "peak_mib": 1613.3388671875,
+        "gate_accepted": null
+      },
+      {
+        "round": 3,
+        "arm": "soh",
+        "ms": 808.8075470877811,
+        "peak_mib": 1241.19580078125,
+        "gate_accepted": true
+      },
+      {
+        "round": 4,
+        "arm": "actmad",
+        "ms": 873.0754969874397,
+        "peak_mib": 1613.3681640625,
+        "gate_accepted": null
+      },
+      {
+        "round": 4,
+        "arm": "soh",
+        "ms": 801.5659420052543,
+        "peak_mib": 1241.22509765625,
+        "gate_accepted": true
+      },
+      {
+        "round": 4,
+        "arm": "frozen",
+        "ms": 776.9542160676792,
+        "peak_mib": 1223.58984375,
+        "gate_accepted": null
+      }
+    ],
+    "summary": {
+      "frozen": {
+        "median_ms": 776.3862439896911,
+        "peak_mib": 1223.619140625,
+        "relative": 1.0
+      },
+      "actmad": {
+        "median_ms": 869.7207430377603,
+        "peak_mib": 1613.3681640625,
+        "relative": 1.1202165800471195
+      },
+      "soh": {
+        "median_ms": 801.5659420052543,
+        "peak_mib": 1241.25439453125,
+        "relative": 1.0324319218822964
+      }
+    },
+    "scope": "isolated 3090 CUDA-synchronized; update includes duplicate native image preprocessing + two vision forward/backward + Adam + normal actor.act; adapter construction/reset/restoration excluded; SOH contemporary measured, not copied historical1.044x"
+  },
+  "preflight": {
+    "status": "PASS",
+    "zero_lr_action_exact": true,
+    "post_close_action_exact": true,
+    "all_parameter_bytes_restored": true,
+    "full_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+    "restoration": {
+      "layernorm_values_exact": true,
+      "non_layernorm_versions_unchanged": true,
+      "all_requires_grad_false": true,
+      "all_grad_none": true,
+      "optimizer_state_cleared": true,
+      "updates": 1,
+      "note": "LN version counters monotonically increase, not reset"
+    },
+    "update": {
+      "updated": true,
+      "steps": 1,
+      "lr": 0.0001,
+      "loss": 0.12917807698249817,
+      "parameter_l2": 0.005564836785197258,
+      "grad_l2": 0.15652239311190885,
+      "nonzero_grad_tensors": 48,
+      "vision_update_calls": 2,
+      "native_bf16": true,
+      "view_stats": [
+        {
+          "layer": 3,
+          "view": 0,
+          "mean_abs_error": 0.02229728177189827,
+          "std_abs_error": 0.008048998191952705
+        },
+        {
+          "layer": 6,
+          "view": 0,
+          "mean_abs_error": 0.023499183356761932,
+          "std_abs_error": 0.01090310886502266
+        },
+        {
+          "layer": 9,
+          "view": 0,
+          "mean_abs_error": 0.04595346748828888,
+          "std_abs_error": 0.021397631615400314
+        },
+        {
+          "layer": 12,
+          "view": 0,
+          "mean_abs_error": 0.19451075792312622,
+          "std_abs_error": 0.07473033666610718
+        },
+        {
+          "layer": 3,
+          "view": 1,
+          "mean_abs_error": 0.028329622000455856,
+          "std_abs_error": 0.010264590382575989
+        },
+        {
+          "layer": 6,
+          "view": 1,
+          "mean_abs_error": 0.03115282580256462,
+          "std_abs_error": 0.012951726093888283
+        },
+        {
+          "layer": 9,
+          "view": 1,
+          "mean_abs_error": 0.066771000623703,
+          "std_abs_error": 0.028365304693579674
+        },
+        {
+          "layer": 12,
+          "view": 1,
+          "mean_abs_error": 0.3057578504085541,
+          "std_abs_error": 0.14849087595939636
+        }
+      ]
+    },
+    "action_l2": 0.01602088287472725,
+    "trainable_names": [
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm1.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm1.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm2.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm2.bias",
+      "model.vlm_with_expert.vlm.model.vision_model.post_layernorm.weight",
+      "model.vlm_with_expert.vlm.model.vision_model.post_layernorm.bias"
+    ],
+    "trainable_scalars": 38400,
+    "BF16_parameters_unchanged_dtype": true,
+    "view_calls": {
+      "3": 2,
+      "6": 2,
+      "9": 2,
+      "12": 2
+    }
+  },
+  "raw_sha256": {
+    "t00_gaussian_blur_i1.json": "9662c3d5ce5d9c522d1107a6b1eba00edca5c8dcf849d8142a7d02e6c2640aed",
+    "t01_gaussian_blur_i1.json": "d0cea44b19dc8cd55c71a88501ac10fa55876826137597761a5c5762784a0c81",
+    "t00_motion_blur_i1.json": "bb142afdef0b2d8cead781f942f6edbf4c2e9e15aed44c407868d1ba07c46a7d",
+    "t02_fog_i1.json": "aae96a1659c968a90c53c552d4e2a6db5b1695a931f5ee153a74b9d3f92f5c32",
+    "t01_zoom_blur_i1.json": "bbb1f0c684db79cd7fe7d134453b44a863bac39de1afb0a935c112d5571b81a0",
+    "t03_fog_i1.json": "11c42b3e0f80c514b02d513d93be4513acb7f3b0a1a6466e0767d2c9a0f0b6b0",
+    "t03_glass_blur_i1.json": "81c86d7ac60b0bd3c4e5230141a96005c4181c2ebbf93e0f61e636c80e582cbe",
+    "t04_motion_blur_i1.json": "7168a8a3dc032805648999faeb26d100885dba876d2cd6f45fd35985556166f0",
+    "t02_zoom_blur_i1.json": "7b5914707ba124f6937892ccafd7775765f666d9ff20c040462564cb3d263b7c",
+    "t05_motion_blur_i1.json": "357899e6670652c82ec3f23cd468519ac7ba0c6e3763cf33d2f1a546c4b10996",
+    "t05_gaussian_blur_i1.json": "7bdee1fba5009d027644de12f16e5fe2f1a23c6a61b7b5a683ad5d8a4d39bc63",
+    "t04_glass_blur_i1.json": "2a8c94b7cfa7fcae15f7d3cf36dec7867e5adb49bb74f37bae1c31eb4aa16e9c",
+    "t06_zoom_blur_i1.json": "9746fe99944d4c350dba4a00f1ec20baa13bf26e7f2e5b9cb41a5342a6fb233d",
+    "t07_zoom_blur_i1.json": "ac4f807c14a45cc1fd4395bce7b0008adadff3e3d858ebbe40a3c869bc1b6232",
+    "t07_fog_i1.json": "69ab6de26004d718828cbdf4c66312b1497d16477cf90b1fefc286409929a6ec",
+    "t06_gaussian_blur_i1.json": "63f5fad376682f585b886fc349f96cd86b829e33831bc2864e921773050d4fdf",
+    "t08_glass_blur_i1.json": "334d4b0d12ce7ea50f28137235de9ad4b69c59fb257ffd06e16ba89c81c91249",
+    "t09_glass_blur_i1.json": "21967d83ca2b05715500720bd4d281d538dfe77009eb07d322825f26b9a61204",
+    "t09_motion_blur_i1.json": "1921c55bd0938c750199c971e6f525d1c78d5d1b01425ebba0718b02fadc6deb",
+    "t08_fog_i1.json": "59bee2d1ba9632c251c57caffa11b5c394179581aeeb14cddc0cdf6273b287f3"
+  }
+}
