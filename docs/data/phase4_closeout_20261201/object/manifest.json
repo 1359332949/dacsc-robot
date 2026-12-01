@@ -1,0 +1,342 @@
+{
+  "protocol": {
+    "suite": "vanilla_libero_object",
+    "max_steps": 280,
+    "warmup": 10,
+    "H": 50,
+    "E": 1,
+    "Euler": 10,
+    "seed": 0,
+    "precision": "native BF16; CPU normalization",
+    "renderer": "EGL",
+    "noise": 0,
+    "ema_beta": 0.0,
+    "calibration": "libero_object init0 Clean; per-task outer9, inner8+1; gate inner7+1",
+    "evaluation": "init1; one policy seed; development transfer pilot, not untouched confirmation",
+    "transfer": "Spatial-trained SOH frozen; new-suite Clean calibration allowed; NOT zero-shot",
+    "soh_sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+    "upstream_steps": "openvla/openvla c8f03f48af692657d3060c19588038c7220e9af9 experiments/robot/libero/run_libero_eval.py"
+  },
+  "cases": [
+    {
+      "id": "obj_clean_t00_i1",
+      "task_id": 0,
+      "base_task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the alphabet soup and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t01_i1",
+      "task_id": 1,
+      "base_task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the cream cheese and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t02_i1",
+      "task_id": 2,
+      "base_task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the salad dressing and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t03_i1",
+      "task_id": 3,
+      "base_task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the bbq sauce and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t04_i1",
+      "task_id": 4,
+      "base_task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the ketchup and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t05_i1",
+      "task_id": 5,
+      "base_task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the tomato sauce and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t06_i1",
+      "task_id": 6,
+      "base_task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the butter and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t07_i1",
+      "task_id": 7,
+      "base_task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the milk and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t08_i1",
+      "task_id": 8,
+      "base_task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the chocolate pudding and place it in the basket"
+    },
+    {
+      "id": "obj_clean_t09_i1",
+      "task_id": 9,
+      "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "group": "Clean",
+      "subgroup": "clean",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the orange juice and place it in the basket"
+    },
+    {
+      "id": "obj_sensor_motion_blur_t00_i1",
+      "task_id": 0,
+      "base_task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the alphabet soup and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_motion_blur_t01_i1",
+      "task_id": 1,
+      "base_task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the cream cheese and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_motion_blur_t02_i1",
+      "task_id": 2,
+      "base_task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the salad dressing and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_motion_blur_t03_i1",
+      "task_id": 3,
+      "base_task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the bbq sauce and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_gaussian_blur_t04_i1",
+      "task_id": 4,
+      "base_task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the ketchup and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_gaussian_blur_t05_i1",
+      "task_id": 5,
+      "base_task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the tomato sauce and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_gaussian_blur_t06_i1",
+      "task_id": 6,
+      "base_task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the butter and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_gaussian_blur_t07_i1",
+      "task_id": 7,
+      "base_task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the milk and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_zoom_blur_t08_i1",
+      "task_id": 8,
+      "base_task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_zoom_blur_t09_i1",
+      "task_id": 9,
+      "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the orange juice and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_zoom_blur_t00_i1",
+      "task_id": 0,
+      "base_task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the alphabet soup and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_zoom_blur_t01_i1",
+      "task_id": 1,
+      "base_task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the cream cheese and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_glass_blur_t02_i1",
+      "task_id": 2,
+      "base_task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the salad dressing and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_glass_blur_t03_i1",
+      "task_id": 3,
+      "base_task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the bbq sauce and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_glass_blur_t04_i1",
+      "task_id": 4,
+      "base_task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the ketchup and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_glass_blur_t05_i1",
+      "task_id": 5,
+      "base_task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the tomato sauce and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_fog_t06_i1",
+      "task_id": 6,
+      "base_task": "pick_up_the_butter_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the butter and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_fog_t07_i1",
+      "task_id": 7,
+      "base_task": "pick_up_the_milk_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the milk and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_fog_t08_i1",
+      "task_id": 8,
+      "base_task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the chocolate pudding and place it in the basket",
+      "severity": 3
+    },
+    {
+      "id": "obj_sensor_fog_t09_i1",
+      "task_id": 9,
+      "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "scored": true,
+      "language": "pick up the orange juice and place it in the basket",
+      "severity": 3
+    }
+  ]
+}

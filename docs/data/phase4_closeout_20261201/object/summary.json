@@ -1,0 +1,1423 @@
+{
+  "protocol": {
+    "suite": "vanilla_libero_object",
+    "max_steps": 280,
+    "warmup": 10,
+    "H": 50,
+    "E": 1,
+    "Euler": 10,
+    "seed": 0,
+    "precision": "native BF16; CPU normalization",
+    "renderer": "EGL",
+    "noise": 0,
+    "ema_beta": 0.0,
+    "calibration": "libero_object init0 Clean; per-task outer9, inner8+1; gate inner7+1",
+    "evaluation": "init1; one policy seed; development transfer pilot, not untouched confirmation",
+    "transfer": "Spatial-trained SOH frozen; new-suite Clean calibration allowed; NOT zero-shot",
+    "soh_sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+    "upstream_steps": "openvla/openvla c8f03f48af692657d3060c19588038c7220e9af9 experiments/robot/libero/run_libero_eval.py"
+  },
+  "pairs": 30,
+  "groups": {
+    "Clean": {
+      "n": 10,
+      "frozen": 10,
+      "deepgate": 9,
+      "rescued": 0,
+      "harmed": 1,
+      "net": -1,
+      "delta_pp": -10.0,
+      "mcnemar_exact_two_sided": 1.0,
+      "task_cluster_bootstrap95_pp": [
+        -30.0,
+        0.0
+      ],
+      "task_clusters": 10,
+      "gate": {
+        "accepted_replans": 154,
+        "total_replans": 1741,
+        "micro_rate": 0.08845491097070649,
+        "episode_macro_rate": 0.07658702292735264,
+        "episodes_ever_accepted": 6,
+        "first_observation_accepted": 0
+      }
+    },
+    "Sensor": {
+      "n": 20,
+      "frozen": 3,
+      "deepgate": 7,
+      "rescued": 4,
+      "harmed": 0,
+      "net": 4,
+      "delta_pp": 20.0,
+      "mcnemar_exact_two_sided": 0.125,
+      "task_cluster_bootstrap95_pp": [
+        5.0,
+        35.0
+      ],
+      "task_clusters": 10,
+      "gate": {
+        "accepted_replans": 4899,
+        "total_replans": 4987,
+        "micro_rate": 0.982354120713856,
+        "episode_macro_rate": 0.9805039478310903,
+        "episodes_ever_accepted": 20,
+        "first_observation_accepted": 20
+      }
+    }
+  },
+  "subgroups": {
+    "motion_blur": {
+      "n": 4,
+      "frozen": 0,
+      "deepgate": 2,
+      "rescued": 2,
+      "harmed": 0,
+      "net": 2,
+      "delta_pp": 50.0,
+      "mcnemar_exact_two_sided": 0.5,
+      "task_cluster_bootstrap95_pp": [
+        0.0,
+        100.0
+      ],
+      "task_clusters": 4,
+      "gate": {
+        "accepted_replans": 1002,
+        "total_replans": 1014,
+        "micro_rate": 0.9881656804733728,
+        "episode_macro_rate": 0.9892857142857143,
+        "episodes_ever_accepted": 4,
+        "first_observation_accepted": 4
+      }
+    },
+    "gaussian_blur": {
+      "n": 4,
+      "frozen": 0,
+      "deepgate": 1,
+      "rescued": 1,
+      "harmed": 0,
+      "net": 1,
+      "delta_pp": 25.0,
+      "mcnemar_exact_two_sided": 1.0,
+      "task_cluster_bootstrap95_pp": [
+        0.0,
+        75.0
+      ],
+      "task_clusters": 4,
+      "gate": {
+        "accepted_replans": 1048,
+        "total_replans": 1048,
+        "micro_rate": 1.0,
+        "episode_macro_rate": 1.0,
+        "episodes_ever_accepted": 4,
+        "first_observation_accepted": 4
+      }
+    },
+    "zoom_blur": {
+      "n": 4,
+      "frozen": 0,
+      "deepgate": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "mcnemar_exact_two_sided": 1.0,
+      "task_cluster_bootstrap95_pp": [
+        0.0,
+        0.0
+      ],
+      "task_clusters": 4,
+      "gate": {
+        "accepted_replans": 1120,
+        "total_replans": 1120,
+        "micro_rate": 1.0,
+        "episode_macro_rate": 1.0,
+        "episodes_ever_accepted": 4,
+        "first_observation_accepted": 4
+      }
+    },
+    "glass_blur": {
+      "n": 4,
+      "frozen": 0,
+      "deepgate": 1,
+      "rescued": 1,
+      "harmed": 0,
+      "net": 1,
+      "delta_pp": 25.0,
+      "mcnemar_exact_two_sided": 1.0,
+      "task_cluster_bootstrap95_pp": [
+        0.0,
+        75.0
+      ],
+      "task_clusters": 4,
+      "gate": {
+        "accepted_replans": 1047,
+        "total_replans": 1047,
+        "micro_rate": 1.0,
+        "episode_macro_rate": 1.0,
+        "episodes_ever_accepted": 4,
+        "first_observation_accepted": 4
+      }
+    },
+    "fog": {
+      "n": 4,
+      "frozen": 3,
+      "deepgate": 3,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "mcnemar_exact_two_sided": 1.0,
+      "task_cluster_bootstrap95_pp": [
+        0.0,
+        0.0
+      ],
+      "task_clusters": 4,
+      "gate": {
+        "accepted_replans": 682,
+        "total_replans": 758,
+        "micro_rate": 0.899736147757256,
+        "episode_macro_rate": 0.9132340248697376,
+        "episodes_ever_accepted": 4,
+        "first_observation_accepted": 4
+      }
+    }
+  },
+  "calibration": {
+    "folds": {
+      "0": {
+        "outer": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "1": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "1": {
+        "outer": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "2": {
+        "outer": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "3": {
+        "outer": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "4": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "5": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "6": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ]
+        }
+      },
+      "7": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        }
+      },
+      "8": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            9
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            9
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            9
+          ],
+          "9": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      },
+      "9": {
+        "outer": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "inner": {
+          "0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "1": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "2": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "3": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "4": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ],
+          "5": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8
+          ],
+          "6": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ],
+          "7": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ],
+          "8": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      }
+    },
+    "source": [
+      {
+        "task_id": 0,
+        "task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 141,
+        "seconds": 92.62419451295864,
+        "moments_sha256": "c103bdb8e9157d97b6b91d1a4d331025c330d156f3dbf24f23c7bbe2083599ec",
+        "max_steps": 280
+      },
+      {
+        "task_id": 1,
+        "task": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 136,
+        "seconds": 91.12501337390859,
+        "moments_sha256": "41bf13090ddd2f4bd5f9dae6b20cb8f5ebf5006ca80f8f9e3980bc1d47acb23e",
+        "max_steps": 280
+      },
+      {
+        "task_id": 2,
+        "task": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 135,
+        "seconds": 88.72702554694843,
+        "moments_sha256": "bc8258068e46ec19203d9e232dcad7686f9d1d80cf0f4bf3ae928efb4cf0825a",
+        "max_steps": 280
+      },
+      {
+        "task_id": 3,
+        "task": "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 136,
+        "seconds": 90.18065421597566,
+        "moments_sha256": "9c3a4d97bc781970493bc7621a075e516f1c2dc6d654dd2617e698e5d4666f3f",
+        "max_steps": 280
+      },
+      {
+        "task_id": 4,
+        "task": "pick_up_the_ketchup_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 172,
+        "seconds": 111.9400967709953,
+        "moments_sha256": "fda8395e42f9882a0a7d451f3b41b1a584c2b3c424e2c118ceeb655f8154b7ad",
+        "max_steps": 280
+      },
+      {
+        "task_id": 5,
+        "task": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 212,
+        "seconds": 138.54961820400786,
+        "moments_sha256": "6b5f1d864c5595c9e7345000665349621ef763031a17ae2a03f031f2a3d67ca4",
+        "max_steps": 280
+      },
+      {
+        "task_id": 6,
+        "task": "pick_up_the_butter_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 208,
+        "seconds": 134.99516159796622,
+        "moments_sha256": "db8d741005edc34cdcee2147d1d6b09d4bc53bfd75783bb65bd0b051aa674e0c",
+        "max_steps": 280
+      },
+      {
+        "task_id": 7,
+        "task": "pick_up_the_milk_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 131,
+        "seconds": 85.53628005099017,
+        "moments_sha256": "267ad93686f5e3b3e8e3201adfc4ea62da33caa6e296718f83dc6604c00e1d50",
+        "max_steps": 280
+      },
+      {
+        "task_id": 8,
+        "task": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 177,
+        "seconds": 111.84617041703314,
+        "moments_sha256": "d142cbafad9512221cf63959c5e9bea164858e7aac40642dd3f803dfd5794e79",
+        "max_steps": 280
+      },
+      {
+        "task_id": 9,
+        "task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+        "init_index": 0,
+        "success": true,
+        "steps": 131,
+        "seconds": 83.89216189901344,
+        "moments_sha256": "fbb125dd5180a1b7726bb61cd98ab3b7a3b74b1c1e93e45aa22b3ea667d79ed8",
+        "max_steps": 280
+      }
+    ],
+    "calib_sha256": "ebc105cb83129783eb5f81babb05659b98da468a350d610a2d92df342f546d55",
+    "source_clean_success": 10,
+    "weighting": "all actual frames, no success filtering"
+  },
+  "preflight": {
+    "status": "PASS",
+    "checks": [
+      {
+        "group": "Clean",
+        "forced_accept": false,
+        "counts": {
+          "prefill": 1,
+          "flow": 10
+        },
+        "encoder": 2,
+        "reject_exact": true
+      },
+      {
+        "group": "Clean",
+        "forced_accept": true,
+        "counts": {
+          "prefill": 1,
+          "flow": 10
+        },
+        "encoder": 4,
+        "reject_exact": false
+      },
+      {
+        "group": "Sensor",
+        "forced_accept": false,
+        "counts": {
+          "prefill": 1,
+          "flow": 10
+        },
+        "encoder": 2,
+        "reject_exact": true
+      },
+      {
+        "group": "Sensor",
+        "forced_accept": true,
+        "counts": {
+          "prefill": 1,
+          "flow": 10
+        },
+        "encoder": 4,
+        "reject_exact": false
+      }
+    ],
+    "soh_sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb"
+  },
+  "raw_sha256": {
+    "obj_clean_t03_i1.json": "c7e70104150e395e0d9832798a4277d1a966b11a164c24e728c9ae2373de8104",
+    "obj_clean_t01_i1.json": "8c45d9e5c74bda546527e05b253408979488e67517d88abae12d842e19e9d99d",
+    "obj_clean_t02_i1.json": "a8950c3b151097b3e0b7cfe094cb8c2e6568bba15f7d7fac41e418e8165cb22b",
+    "obj_clean_t00_i1.json": "4a316239a037bb3daa9ca0d55141de68171129b373472945252b3d0ce357fa8b",
+    "obj_clean_t07_i1.json": "d8ee23cfd4b6dea473952db12f341ea2d8ed2c3bdc8cdab7625bde861647a092",
+    "obj_clean_t05_i1.json": "f7ee24139fe3765b38327edb37163e66868835c896faf0765506d4ed9302fbc7",
+    "obj_clean_t06_i1.json": "479e92deddafb17376db782531948b4e2cfe0857b24b90c5f1501f0312375efc",
+    "obj_clean_t04_i1.json": "dea20cbc6e286adda9396893e3023cd4bdcf578669650c0edd60192317204556",
+    "obj_clean_t09_i1.json": "b5c4a7127b2a36f1f71260716e4f6d0c6470e32d7c5f5ecf9e97801bb7a35d60",
+    "obj_clean_t08_i1.json": "d4fc8ab50d5c3135cd6d223609c5e77eb4c0725ed346930226367baa5ce5d4ec",
+    "obj_sensor_motion_blur_t01_i1.json": "da73189fbc0ef8287c93be3f48e561732418cea66aa16d0c87f8ee9b725a8150",
+    "obj_sensor_motion_blur_t00_i1.json": "4c556e68f76b18d77a283c82a46f3221b02f392c83eacb4b5c2436c7ecb5c47e",
+    "obj_sensor_motion_blur_t03_i1.json": "fbe8f036f0bdce5eaee193c865ee2af96fc1c114a99a2a953a940572427d2c3a",
+    "obj_sensor_gaussian_blur_t05_i1.json": "b1bb185a1566c79827bfaf76357dfd0837c469f70a19f7970c914f487ddd42c3",
+    "obj_sensor_motion_blur_t02_i1.json": "a00587195aae0ff8f80ce42464a57d78b26f4adcdc39aa67f42972f7bc361fcb",
+    "obj_sensor_gaussian_blur_t04_i1.json": "583ab154ae022a94100e84db9028efcbc8a73b8a4c68d0126dd710f4846533a2",
+    "obj_sensor_gaussian_blur_t07_i1.json": "236ac96e730abab91aab1e91f1a40274690ce7c017c06091a7d6fd44672f9aa1",
+    "obj_sensor_gaussian_blur_t06_i1.json": "3e2d882aca7b4ad7acaee1cc6ce6e33fb5eddddac4fa6886661925273391b66a",
+    "obj_sensor_zoom_blur_t09_i1.json": "dd157bd900359ecfe18d2d9f5dd3413cfcfcf04724b3a9d34597532a9bc1529c",
+    "obj_sensor_zoom_blur_t08_i1.json": "923891527f9f1de19a8cdec2c25954acace2e34a32a7775ebd9477c04f4aa08f",
+    "obj_sensor_zoom_blur_t01_i1.json": "01007855459fd3fb7f36f22fcd38cad00b4b9364fc014b37a99b7d2c92a42fe4",
+    "obj_sensor_glass_blur_t03_i1.json": "7b09398f87bae391fc3c40e94c78c102b5c48b3943c5aa8b3103e478a308398f",
+    "obj_sensor_zoom_blur_t00_i1.json": "e922a7ac169b676d0a795347d4b065f85978063f5903ad103a1b60447bfdfb49",
+    "obj_sensor_glass_blur_t02_i1.json": "300c0a417eb227540cc3a24b317f0de6a8d8accfdcd54a9c56db5ee36497ceb1",
+    "obj_sensor_fog_t07_i1.json": "3a948e40046e924b7ad7aeeaf0247ee2a5d0a2709c796ab11f2e159d0d9e3bfc",
+    "obj_sensor_glass_blur_t05_i1.json": "c4b4ee454de50d3ae0c86e6ae4d216e1c39ad4c75bbbb35fe86ff08acb8e18c0",
+    "obj_sensor_glass_blur_t04_i1.json": "6f01c42c5aac86ed7b6a00b71021829e5af2e2a0b7a5e0b4a61683eefd8012db",
+    "obj_sensor_fog_t06_i1.json": "96927a8a700eb9e3f34a0504823143830faa85d11fbfba304571a18d5e7fca3d",
+    "obj_sensor_fog_t09_i1.json": "022bb3bee12d2def7e1995a34a21268653f2d45e1b36deeb9cb35c7f58dce735",
+    "obj_sensor_fog_t08_i1.json": "f52ace4ee3292c9918d125ea9a34ebb5f0fa04c7c16d160cb29e7d6809e8a59e"
+  }
+}
