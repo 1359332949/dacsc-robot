@@ -1,0 +1,71 @@
+{
+  "scope": "one source task0 init0 Clean state; no adaptation/training or target evaluation",
+  "state_l2": 3.210394859313965,
+  "state_max_abs": 2.65091872215271,
+  "teacher_velocity_comparison": [
+    {
+      "t": 1.0,
+      "first10_real7_l2": 3.807490348815918,
+      "normalized_velocity_l2": 11.60231876373291
+    },
+    {
+      "t": 0.5,
+      "first10_real7_l2": 6.9091010093688965,
+      "normalized_velocity_l2": 13.608489036560059
+    },
+    {
+      "t": 0.1,
+      "first10_real7_l2": 1.2221537828445435,
+      "normalized_velocity_l2": 6.814242362976074
+    }
+  ],
+  "native_flow_steps": [
+    {
+      "t": 1.0,
+      "distance_from_initial_noise": 0.0
+    },
+    {
+      "t": 0.8999999761581421,
+      "distance_from_initial_noise": 4.320911407470703
+    },
+    {
+      "t": 0.7999999523162842,
+      "distance_from_initial_noise": 8.605802536010742
+    },
+    {
+      "t": 0.6999999284744263,
+      "distance_from_initial_noise": 12.881438255310059
+    },
+    {
+      "t": 0.5999999046325684,
+      "distance_from_initial_noise": 17.158065795898438
+    },
+    {
+      "t": 0.49999991059303284,
+      "distance_from_initial_noise": 21.416624069213867
+    },
+    {
+      "t": 0.3999999165534973,
+      "distance_from_initial_noise": 25.657676696777344
+    },
+    {
+      "t": 0.2999999225139618,
+      "distance_from_initial_noise": 29.877456665039062
+    },
+    {
+      "t": 0.19999992847442627,
+      "distance_from_initial_noise": 34.07928466796875
+    },
+    {
+      "t": 0.09999992698431015,
+      "distance_from_initial_noise": 38.26165008544922
+    }
+  ],
+  "archived_helper_has_prepare_batch": false,
+  "archived_helper_sha256": "13404b4c986a207e1561737da8587fd55ae5bc30e4eab8d4fa72620d33460a8a",
+  "findings": [
+    "Source auxiliary action loss feeds raw state to prepare_state, which only pads; native policy first normalizes state.",
+    "Training passes initial Gaussian noise at every sampled t; native Euler updates x_t at each step. This is off-trajectory teacher consistency, not integrated-action matching."
+  ],
+  "limitation": "Mismatch confirmed; contribution to particular closed-loop harms or success-rate ceiling not measured. Existing closed-loop outcomes remain valid for the existing checkpoint."
+}
