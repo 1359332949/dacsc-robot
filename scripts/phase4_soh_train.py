@@ -162,6 +162,9 @@ def generic_perturb(images: torch.Tensor, gen: torch.Generator, num_modes: int =
 def _flow_velocity(actor, batch, *, soh=None, fps=None, noise=None, flow_time: float = 0.5):
     """Native single-step Flow velocity; optionally repair Layer 3 via SOH."""
     policy = actor._model
+    # Match native select_action preprocessing before preparing images/state.
+    # Caller batches are raw actor._build_observation outputs; copy avoids mutation.
+    batch = policy._prepare_batch(dict(batch))
     flow = policy.model
     vision = flow.vlm_with_expert.vlm.model.vision_model
     images, img_masks = policy.prepare_images(batch)
