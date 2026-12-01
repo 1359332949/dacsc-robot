@@ -1,0 +1,45 @@
+# Frozen SOH closeout campaign — 2026-12-01
+
+Status: **BLOCKED before scored episodes: container GPU graphics passthrough mismatch.**
+
+## Authorized order
+
+1. Spatial Clean10 + Lighting10, policy seeds0/1/2, Frozen/SOH:60 pairs,120 episodes. Merge with archived Sensor60 + Background30 into150 pairs/300 episodes. Previously accessed Dev, not independent confirmation.
+2. Spatial Sensor20 seed0, Frozen/SOH beta1/separately trained beta0:20 matched triplets,60 episodes. This is not an inference-only beta toggle. Equal success does not establish temporal smoothness.
+3. Object source init0 Clean10, max280 plus10 warmup; frozen Spatial SOH; new-suite task-LOTO Clean reference and deep gate. Before seeing outcomes, require at least7/10 source Clean successes to proceed to init1 Clean10 + bilateral severity3 Sensor20, Frozen/SOH,60 episodes. Otherwise retain and report weak baseline without tuning. Calibrated transfer, not fully zero-shot.
+
+All inference uses native BF16/CPU pixels,H50/E1/Euler10,noise0,EGL,EMA0. Eight workers inside each stage; stages sequential. Arms rotate in balanced order; per-pair or triplet initial state/pixels and CPU/CUDA RNG prefixes checked; bounded legacy one-LSB cache only at identical physical/render state. Atomic per-case writes and resume.
+
+## Frozen assets
+
+- SOH beta1 SHA256: `b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb`.
+- SOH beta0 SHA256: `e409f6bad80083585821b5095dd4157b6d19931e4964a39dd70691be9689fa40`.
+- Spatial calibration SHA256: `e573729434d6cdba404d887dc3f685d33b6c67fd6901cd487c512a18fa0ef606`.
+- Beta0 checkpoint loader verified `damping_beta==0` and all damping entries exactly1. Both versions are separately trained30-epoch checkpoints.
+- Legacy scoring/model files and checkpoints are unchanged; new wrappers only.
+
+## Environment blocker
+
+CUDA/nvidia-smi exposes assigned RTX3090 GPU UUID `GPU-76626fdf-4ab4-ceca-22b5-ca2b4cac31eb`, PCI `0000:1c:00.0`,minor0. CUDA tensor smoke passes.
+
+The container device cgroup permits NVIDIA minor0 read/write, but graphics nodes only `226:3` and `226:130`, corresponding to host GPU minor2/PCI `0000:40:00.0`. NVIDIA minor2 is not readable/writable. Assigned GPU0 graphics nodes `226:1` and `226:128` are denied `EPERM`. Creating matching node names did not change device permissions. No cgroup bypass was attempted.
+
+Default EGL device0 fails initialization. Device1 initializes **Mesa llvmpipe**, not NVIDIA. The initial preflight's reject identity/finite/encoder checks passed under Mesa, so they are retained as invalid-renderer diagnostics, not valid preflight for scored evaluation. NVIDIA-only vendor enumeration returns zero EGL devices. No scored experiment has run.
+
+The platform must remount and authorize graphics devices corresponding to the assigned GPU0, or recreate the instance with consistent compute+graphics passthrough. Restarting Python or changing model parameters will not fix denied device access.
+
+New startup guard forces NVIDIA EGL vendor and requires GL vendor `NVIDIA Corporation` and RTX3090 renderer before any worker starts. Never use Mesa results to fill the NVIDIA main table.
+
+## Prepared execution / reporting
+
+Server root `/hy-tmp/patch-diag`; command after platform repair:
+
+```sh
+bash /hy-tmp/patch-diag/scripts/run_phase4_closeout_campaign.sh
+```
+
+Driver automatically rechecks NVIDIA rendering before preflight and starts8 workers. Main output `runs/phase4_closeout_20261201`; Object output `runs/phase4_object_transfer_20261201`.
+
+Independent new raw analyzer reproduced archived90-pair outcomes exactly:Sensor12→26/60,rescue19/harm5,p0.006610751152038574;Background13→12/30,rescue3/harm4,p1. All90 archived pairs and33,309 replans pass action/RNG/gate invariants. Historical seed0 records missing outer seed metadata are interpreted from filename in memory only; original raw JSON is unchanged.
+
+Reports include exact two-sided McNemar,10,000 task-cluster bootstrap draws,seed breakdown,subgroups,whole-episode gate acceptance and later-only activation. Zero-discordance intervals are not equivalence proofs. No scheduler or new automation was created.
