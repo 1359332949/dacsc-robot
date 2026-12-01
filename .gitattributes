@@ -1,0 +1,5 @@
+# Default source archives stay small; scientific raw evidence is separately archived.
+/docs/data export-ignore
+/docs/figures export-ignore
+/review_packages export-ignore
+# Use scripts/package_review_bundle.py for source plus selected current summary JSON.

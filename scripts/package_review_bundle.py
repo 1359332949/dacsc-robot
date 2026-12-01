@@ -1,0 +1,57 @@
+"""Small, exact-commit code/reports ZIPs; no raw evidence, weights or nested ZIPs.
+
+Usage: python3 scripts/package_review_bundle.py --profile review --ref HEAD --out /path/review.zip
+The source revision is immutable; working-tree files and incomplete run outputs
+are never picked up. Per-file SHA256 manifest and archive CRC are verified.
+"""
+import argparse,hashlib,json,subprocess,zipfile
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+REPORTS={
+ 'docs/CORP_MAIN_TABLE_V2.md','docs/PHASE4_CLOSEOUT.md','docs/PHASE4_CLOSEOUT_CAMPAIGN_20261201.md',
+ 'docs/PHASE4_SOH_SPATIAL_COMPLETE.md','docs/PHASE4_SOH_BETA_CLOSEDLOOP.md','docs/PHASE4_SOH_OBJECT_TRANSFER.md',
+ 'docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md','docs/SMOLVLA_ACTMAD_BASELINE_V1.md','docs/DELIVERY_GUIDE.md',
+ 'docs/LEGACY_EVIDENCE_STORAGE.md'}
+DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/')
+
+def choose(path,profile):
+ report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
+ report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json')
+ if profile=='reports':return report
+ code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
+ return code or report
+
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
+ rev=subprocess.check_output(['git','rev-parse',a.ref+'^{commit}'],cwd=ROOT,text=True).strip()
+ tree=subprocess.check_output(['git','ls-tree','-rz',rev],cwd=ROOT).split(b'\0');chosen=[]
+ for entry in tree:
+  if not entry:continue
+  header,name=entry.split(b'\t',1);mode,kind,oid=header.decode().split();name=name.decode()
+  if kind=='blob' and mode=='100644' and choose(name,a.profile):chosen.append((name,oid))
+  elif kind=='blob' and mode=='100755' and choose(name,a.profile):chosen.append((name,oid))
+ assert chosen,'Empty bundle'
+ out=a.out.expanduser().resolve();out.parent.mkdir(parents=True,exist_ok=True);tmp=out.with_suffix(out.suffix+'.pending');records=[]
+ cat=subprocess.Popen(['git','cat-file','--batch'],cwd=ROOT,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+ try:
+  with zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+   for name,oid in sorted(chosen):
+    cat.stdin.write((oid+'\n').encode());cat.stdin.flush();header=cat.stdout.readline().decode().strip().split();assert header[:2]==[oid,'blob']
+    content=cat.stdout.read(int(header[2]));assert cat.stdout.read(1)==b'\n'
+    z.writestr(name,content)
+    records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
+   manifest=dict(source_commit=rev,profile=a.profile,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
+   z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
+   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFor ActMAD review start at dacsc/smolvla_actmad.py and scripts/phase4_smolvla_actmad.py.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
+ finally:
+  cat.stdin.close();cat.wait()
+ with zipfile.ZipFile(tmp) as z:
+  assert z.testzip() is None
+  for r in records:assert hashlib.sha256(z.read(r['path'])).hexdigest()==r['sha256']
+ if tmp.stat().st_size>a.max_mib*1048576:
+  tmp.unlink();raise ValueError('Bundle exceeds configured size limit')
+ tmp.replace(out)
+ receipt=dict(file=out.name,source_commit=rev,profile=a.profile,files=len(records),bytes=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest())
+ out.with_suffix(out.suffix+'.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2))
+if __name__=='__main__':main()

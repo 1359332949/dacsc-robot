@@ -1,0 +1,68 @@
+{
+  "source_commit": "4682ba378a13a945af15801d133ae3b307ddcd4e",
+  "reason": "Historical bulk evidence moved outside everyday source delivery; summaries and negative results retained; no history rewrite.",
+  "backup": "../remote_artifacts/repository_cleanup_20261201",
+  "files": [
+    {
+      "path": "docs/data/egl_low_dof/preflight.tar.gz",
+      "bytes": 38637,
+      "sha256": "589baa80f16c6721daaf2af9685e8c5825e18e5e1a8d4e5d985767ed8c01bcb9",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/egl_low_dof/preflight.tar.gz"
+    },
+    {
+      "path": "docs/data/egl_low_dof/repeat_evidence.tar.gz",
+      "bytes": 907694,
+      "sha256": "98f078f9761c00bf8be038f7de371d5cdba72ff236b084d012362912b52f6612",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/egl_low_dof/repeat_evidence.tar.gz"
+    },
+    {
+      "path": "docs/data/egl_low_dof/seed0_evidence.tar.gz",
+      "bytes": 984041,
+      "sha256": "0b65ca77305539ed3a4f5b6409989bec62533e65a35056fb36e8b4183458278a",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/egl_low_dof/seed0_evidence.tar.gz"
+    },
+    {
+      "path": "docs/data/egl_trust_symmetry/evidence.tar.xz",
+      "bytes": 767212,
+      "sha256": "db3d7f8877e35a02505644f2711556aa1a486015b78446e9f3a7a48b0ed62ea2",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/egl_trust_symmetry/evidence.tar.xz"
+    },
+    {
+      "path": "docs/data/flow_geometry_v1/repair_value_raw.tar.gz",
+      "bytes": 11770230,
+      "sha256": "a6b865a436e00418271f71ecb6e58eb11f58e027ca7158a09620b5cf64d58a84",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/flow_geometry_v1/repair_value_raw.tar.gz"
+    },
+    {
+      "path": "docs/data/fsfc_v1/probe_evidence.tar.gz",
+      "bytes": 3760416,
+      "sha256": "3a9654df3ec34d4809cb50ae453789c191582869abc65c85f2ac99a4ab6ee654",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/fsfc_v1/probe_evidence.tar.gz"
+    },
+    {
+      "path": "docs/data/global_shift_diag_v1/evidence.tar.gz",
+      "bytes": 2891328,
+      "sha256": "44a4bb444c82c344812aa7c510c08cc98e4a4bdb193b6d90b94149a64b2f2d20",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/global_shift_diag_v1/evidence.tar.gz"
+    },
+    {
+      "path": "docs/data/global_shift_diag_v1/feature_sketches.tar.gz",
+      "bytes": 14053562,
+      "sha256": "8a12fd6e5232780bb5075001ae8282637e0b8df2f53e140890fe5eadd697ba9d",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/global_shift_diag_v1/feature_sketches.tar.gz"
+    },
+    {
+      "path": "docs/data/bf3_target_pairs.npz",
+      "bytes": 7019388,
+      "sha256": "6013255c3274394683034385e2da6bc1d44c06f5efe540862ab46cb8eb68102f",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/bf3_target_pairs.npz"
+    },
+    {
+      "path": "docs/data/rgb_oracle_pairs_fresh.npz",
+      "bytes": 4696660,
+      "sha256": "cc3c9edcde9eef9ac359d2117bb1938a8d1bcd103b912234506f1cc68d60711d",
+      "git_restore": "git restore --source=4682ba378a13a945af15801d133ae3b307ddcd4e -- docs/data/rgb_oracle_pairs_fresh.npz"
+    }
+  ],
+  "total_bytes": 46889168
+}
