@@ -8,7 +8,10 @@ if __name__=='__main__':
  deadline=time.monotonic()+8*3600
  while time.monotonic()<deadline:
   if remote('test -f /hy-tmp/patch-diag/'+D+'/COMPLETE').returncode==0:break
-  if remote("pgrep -f '^bash scripts/run_smolvla_actmad_v1.sh' >/dev/null").returncode!=0:raise RuntimeError('Baseline driver stopped; inspect logs, do not publish incomplete data')
+  if remote("pgrep -f '^bash scripts/run_smolvla_actmad_v1.sh' >/dev/null").returncode!=0:
+   # COMPLETE may appear between the first probe and process-exit check.
+   if remote('test -f /hy-tmp/patch-diag/'+D+'/COMPLETE').returncode==0:break
+   raise RuntimeError('Baseline driver stopped; inspect logs, do not publish incomplete data')
   time.sleep(30)
  else:raise TimeoutError('Finite baseline collector expired')
  r=remote('source /hy-tmp/libero10_env.sh; /hy-tmp/smolvla_venv/bin/python scripts/audit_smolvla_actmad_v1.py')
