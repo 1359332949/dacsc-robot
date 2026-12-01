@@ -1,0 +1,547 @@
+{
+  "stage": "safety",
+  "audit": {
+    "status": "PASS",
+    "pairs": 60,
+    "replans": 16877,
+    "same_input_rejected_exact_checks": 4233
+  },
+  "comparisons": {
+    "soh_vs_frozen": {
+      "all": {
+        "n": 60,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 43,
+        "success": 40,
+        "rescued": 0,
+        "harmed": 3,
+        "net": -3,
+        "delta_pp": -5.0,
+        "p": 0.25,
+        "task_cluster95_pp": [
+          -10.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 719,
+          "replans": 8569,
+          "rate": 0.08390710701365386,
+          "first_accepted": 0,
+          "episodes_ever": 37,
+          "episodes_later_trigger_only": 37
+        }
+      },
+      "Clean": {
+        "n": 30,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 23,
+        "success": 23,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 25,
+          "replans": 3983,
+          "rate": 0.006276675872457946,
+          "first_accepted": 0,
+          "episodes_ever": 11,
+          "episodes_later_trigger_only": 11
+        }
+      },
+      "Lighting": {
+        "n": 30,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 20,
+        "success": 17,
+        "rescued": 0,
+        "harmed": 3,
+        "net": -3,
+        "delta_pp": -10.0,
+        "p": 0.25,
+        "task_cluster95_pp": [
+          -20.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 694,
+          "replans": 4586,
+          "rate": 0.1513301351940689,
+          "first_accepted": 0,
+          "episodes_ever": 26,
+          "episodes_later_trigger_only": 26
+        }
+      },
+      "seed0_Clean": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 12,
+          "replans": 1305,
+          "rate": 0.009195402298850575,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "seed0_Lighting": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -20.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -50.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 277,
+          "replans": 1539,
+          "rate": 0.17998700454840805,
+          "first_accepted": 0,
+          "episodes_ever": 9,
+          "episodes_later_trigger_only": 9
+        }
+      },
+      "seed1_Clean": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 10,
+          "replans": 1297,
+          "rate": 0.007710100231303007,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "seed1_Lighting": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 6,
+        "success": 5,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -10.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -30.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 159,
+          "replans": 1596,
+          "rate": 0.09962406015037593,
+          "first_accepted": 0,
+          "episodes_ever": 9,
+          "episodes_later_trigger_only": 9
+        }
+      },
+      "seed2_Clean": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 7,
+        "success": 7,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 3,
+          "replans": 1381,
+          "rate": 0.002172338884866039,
+          "first_accepted": 0,
+          "episodes_ever": 3,
+          "episodes_later_trigger_only": 3
+        }
+      },
+      "seed2_Lighting": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 6,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 258,
+          "replans": 1451,
+          "rate": 0.17780840799448655,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      },
+      "subgroup_Clean": {
+        "n": 30,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 23,
+        "success": 23,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 25,
+          "replans": 3983,
+          "rate": 0.006276675872457946,
+          "first_accepted": 0,
+          "episodes_ever": 11,
+          "episodes_later_trigger_only": 11
+        }
+      },
+      "subgroup_light_asset": {
+        "n": 30,
+        "reference": "frozen",
+        "arm": "soh",
+        "reference_success": 20,
+        "success": 17,
+        "rescued": 0,
+        "harmed": 3,
+        "net": -3,
+        "delta_pp": -10.0,
+        "p": 0.25,
+        "task_cluster95_pp": [
+          -20.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 694,
+          "replans": 4586,
+          "rate": 0.1513301351940689,
+          "first_accepted": 0,
+          "episodes_ever": 26,
+          "episodes_later_trigger_only": 26
+        }
+      }
+    }
+  },
+  "combined_audit": {
+    "status": "PASS",
+    "pairs": 150,
+    "replans": 50186,
+    "same_input_rejected_exact_checks": 4241
+  },
+  "combined150": {
+    "Clean": {
+      "n": 30,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 23,
+      "success": 23,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 25,
+        "replans": 3983,
+        "rate": 0.006276675872457946,
+        "first_accepted": 0,
+        "episodes_ever": 11,
+        "episodes_later_trigger_only": 11
+      }
+    },
+    "Lighting": {
+      "n": 30,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 20,
+      "success": 17,
+      "rescued": 0,
+      "harmed": 3,
+      "net": -3,
+      "delta_pp": -10.0,
+      "p": 0.25,
+      "task_cluster95_pp": [
+        -20.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 694,
+        "replans": 4586,
+        "rate": 0.1513301351940689,
+        "first_accepted": 0,
+        "episodes_ever": 26,
+        "episodes_later_trigger_only": 26
+      }
+    },
+    "Background": {
+      "n": 30,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 13,
+      "success": 12,
+      "rescued": 3,
+      "harmed": 4,
+      "net": -1,
+      "delta_pp": -3.3333333333333335,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        -26.666666666666668,
+        16.666666666666668
+      ],
+      "gate": {
+        "accepted": 4659,
+        "replans": 5319,
+        "rate": 0.8759165256627186,
+        "first_accepted": 27,
+        "episodes_ever": 30,
+        "episodes_later_trigger_only": 3
+      }
+    },
+    "Sensor": {
+      "n": 60,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 12,
+      "success": 26,
+      "rescued": 19,
+      "harmed": 5,
+      "net": 14,
+      "delta_pp": 23.333333333333332,
+      "p": 0.006610751152038574,
+      "task_cluster95_pp": [
+        -3.3333333333333335,
+        46.666666666666664
+      ],
+      "gate": {
+        "accepted": 10598,
+        "replans": 10731,
+        "rate": 0.9876060013046314,
+        "first_accepted": 60,
+        "episodes_ever": 60,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "Total": {
+      "n": 150,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 68,
+      "success": 78,
+      "rescued": 22,
+      "harmed": 12,
+      "net": 10,
+      "delta_pp": 6.666666666666667,
+      "p": 0.12144948495551944,
+      "task_cluster95_pp": [
+        -6.0,
+        19.333333333333332
+      ],
+      "gate": {
+        "accepted": 15976,
+        "replans": 24619,
+        "rate": 0.6489296884520086,
+        "first_accepted": 87,
+        "episodes_ever": 127,
+        "episodes_later_trigger_only": 40
+      }
+    }
+  },
+  "combined_per_seed": {
+    "0": {
+      "n": 50,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 23,
+      "success": 26,
+      "rescued": 8,
+      "harmed": 5,
+      "net": 3,
+      "delta_pp": 6.0,
+      "p": 0.5810546875,
+      "task_cluster95_pp": [
+        -8.0,
+        20.0
+      ],
+      "gate": {
+        "accepted": 5477,
+        "replans": 8330,
+        "rate": 0.6575030012004802,
+        "first_accepted": 29,
+        "episodes_ever": 43,
+        "episodes_later_trigger_only": 14
+      }
+    },
+    "1": {
+      "n": 50,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 23,
+      "success": 27,
+      "rescued": 8,
+      "harmed": 4,
+      "net": 4,
+      "delta_pp": 8.0,
+      "p": 0.3876953125,
+      "task_cluster95_pp": [
+        -8.0,
+        22.0
+      ],
+      "gate": {
+        "accepted": 5154,
+        "replans": 8119,
+        "rate": 0.6348072422712157,
+        "first_accepted": 29,
+        "episodes_ever": 43,
+        "episodes_later_trigger_only": 14
+      }
+    },
+    "2": {
+      "n": 50,
+      "reference": "frozen",
+      "arm": "soh",
+      "reference_success": 22,
+      "success": 25,
+      "rescued": 6,
+      "harmed": 3,
+      "net": 3,
+      "delta_pp": 6.0,
+      "p": 0.5078125,
+      "task_cluster95_pp": [
+        -6.0,
+        22.0
+      ],
+      "gate": {
+        "accepted": 5345,
+        "replans": 8170,
+        "rate": 0.6542227662178702,
+        "first_accepted": 29,
+        "episodes_ever": 41,
+        "episodes_later_trigger_only": 12
+      }
+    }
+  },
+  "raw_sha256": {
+    "s2_t02_light_asset_i1.json": "43279869bf3a9c35f8edd6a63a71c8de28b7960d97652ca545ced721582ddfaa",
+    "s0_t00_light_asset_i1.json": "2159cd5ad8303aac1c1ec1aefb0bd71f4e473b29d7c0accf7035efcbe5784cfa",
+    "s2_t01_light_asset_i1.json": "5bdbdf9c3895353d33309553e25570785a4e9f1971837168ef7780ca7800a332",
+    "s0_t01_light_asset_i1.json": "b64921e4d10abff425df4667feba489655ed539153cdb98322d79ad0725eaea3",
+    "s0_t01_clean_i2.json": "0defc705b2309b415d306ff276600ecfc51b249c60d5781557948c71f6f2b25a",
+    "s2_t07_clean_i2.json": "fbd5a955742f3ead0d1f85f973da8a6fab8434df05cba4ab702da158ef9a4ac3",
+    "s0_t02_light_asset_i1.json": "01fd43e82b734100b6380ee9e880a9852a85cc2b587824f4ccf4596cbda40e05",
+    "s0_t03_clean_i2.json": "addf02380c212368b1122f0ac32931b46906717d17f156c5993b5a12246502b5",
+    "s0_t00_clean_i2.json": "39c64b78547d4704527c000c37e7b7d5d972df051d33ce1dad767f774c237e57",
+    "s2_t02_clean_i2.json": "1da5537b77ee122ad7ad9e3621bb813a2f289fc6c5e81d29648f4c66c5c0bcad",
+    "s0_t03_light_asset_i1.json": "be30be9af239095ad2d2c44f4484e517dd3f03e59ec5dfeb011bedf55a896d5a",
+    "s0_t02_clean_i2.json": "71cf61c7dda09f1649440024e637e35aa29c3b3fd2350c03ed737333e1fa9175",
+    "s2_t05_light_asset_i1.json": "e44da7a7bf053779e54f171878f3e05a07aea20f73710310f54eaa4f1c2ec24e",
+    "s0_t04_light_asset_i1.json": "997aeba6725b9339761fc29cc1d8c0a245203864fbe24c75c7afdc78c3bfcb98",
+    "s0_t04_clean_i2.json": "705fc8088aa89bb5c46257a45614475bdba856ca3a3f463ad90904619f75a8cd",
+    "s0_t05_clean_i2.json": "1f764cf642d6b7dfc3fd0359914ade96a2dd1b647085de43532d7436a91fbebb",
+    "s2_t06_light_asset_i1.json": "e702e642a6eed4342d1c1e75bc8ac8a40ceed1e1a7d4c884a9ba06a10ced32ae",
+    "s0_t05_light_asset_i1.json": "0d7edd294d742b1c1aabb7e92510fa773293f2f558c2bae2611b4ff5a7c428ad",
+    "s0_t06_clean_i2.json": "9f000e4b5e90ba98faea87d7eac19ebc8c8a107cb430feb984b41c56441bd4a1",
+    "s2_t07_light_asset_i1.json": "f691435b62e2dfeb8ba0abded57ca1e111a6f52c90d896ca22a9c753e326dd33",
+    "s0_t06_light_asset_i1.json": "cf7923d002ef4d0a62107cc6da5279e792b4b70836ca9da592bd084d22100dc7",
+    "s0_t07_clean_i2.json": "b9d2b3e6de43d57a6d040f2618182dd6314ab725c393acfacfb866c899e1ede9",
+    "s2_t08_clean_i2.json": "62dd7333002a36ddf051a7e1e103dd587d4afc05fff43b00e257ab338610aa1e",
+    "s0_t07_light_asset_i1.json": "0233d8fb70e692ac727e5d412ee6a39d976e01f3ab3897e52784491f958538fa",
+    "s2_t08_light_asset_i1.json": "9fbf00f59fc3466192ab725b5ee784f2d406d06929f4f33a2622a093f3e7f5ee",
+    "s0_t08_light_asset_i1.json": "71cdee84681c1676562bbff116e1947c4564e59d7d8243a9c69b0e18e6c01ea6",
+    "s0_t08_clean_i2.json": "7d9cf50e0bc81e829f0535780d9481e0676f1e650c0671eda761dc7650d6874b",
+    "s0_t09_clean_i2.json": "c6c70657ef1c19a33221377c6da4d3d5fce9b133f70049c0e05b6fc8c8f87074",
+    "s1_t01_clean_i2.json": "e2416a112c1a0f89a1d28bb20fd323f70dbcc1a0539635daa70bac4febd7f11f",
+    "s2_t09_light_asset_i1.json": "993107538f3a242d00e815c3e9a113593a3a115a6b6cb92ff83a07e8eb01db70",
+    "s0_t09_light_asset_i1.json": "f2f29d1455264f603cc3869d58e61810e7a6c4c58d30cdd6adb2efc7a66fde7e",
+    "s1_t00_light_asset_i1.json": "52df07d820a0f1e31c9a33864bc188678f68e620b12b5b31e5be2552e39d8630",
+    "s1_t00_clean_i2.json": "2f176d05961e720f65123f6ad5131dbcdd1befdce8378707847efd79ac5220e4",
+    "s1_t03_clean_i2.json": "e008afa872dfbd7e41cafeb0854af85a33ed30e8af375adab1e9ae9df9f6bbd8",
+    "s1_t01_light_asset_i1.json": "239091208e8b0c29abd5317452f37ea1573e2609b0b87a23593c09a00bc149e8",
+    "s1_t05_clean_i2.json": "c6f7cc3e42373128fad85b434129b67d04150ebfaf0de7602ccf4ee060efd602",
+    "s1_t02_light_asset_i1.json": "c1a86d48e6cb9ec04e1f7e2fd6783bdeed766deadf86a2ac6dcefcb59a5a6db7",
+    "s1_t03_light_asset_i1.json": "5d47bcb426bfa1afa76093d07b927534ff60b6ba8370169d40e68c50c97b0824",
+    "s1_t07_clean_i2.json": "1e19548b1b58dec0ebaab65749177cf87ccf459c72ae241f67e9a7f0e559a14a",
+    "s1_t02_clean_i2.json": "52921148de80354b3add575b16fb42dc7c13251767adf24f17d10ee7a31c6c3d",
+    "s1_t05_light_asset_i1.json": "4692bae997ea3428b87a30a16e0210f75ff252f096b7cc2357709a0612727f48",
+    "s1_t04_light_asset_i1.json": "bba92e0de85ff0dd15a903c5b599d1b42d2c1082946faf1cfa007506bb98f038",
+    "s1_t04_clean_i2.json": "13ebca6a8f36fdde9d06c5ec95dc20094f1c46d4dec75bde62a7bdab5e9ef3b3",
+    "s1_t09_clean_i2.json": "a127ba579dd434aa8e3a1416ad0cb0e4dbf721f121164086607426e7063b3b25",
+    "s1_t06_clean_i2.json": "b59556da4fad3068a75f129e2c23315d66baa1d6ec6ca451156b644288196d9e",
+    "s1_t07_light_asset_i1.json": "95027ebfd1d9d51f9f3e166a026a62f51e4e661db781e28bac26bd7378ca6099",
+    "s2_t01_clean_i2.json": "4c136edffe7cec9f056f1c5a54458a7422f3df9ce96991771440f696c35e9d72",
+    "s1_t06_light_asset_i1.json": "b950d84e0dd5c413c477769aac039ccefd4ae52f475fd07a38c6f45fd2e26520",
+    "s2_t03_clean_i2.json": "e21a2bf4122ff77df1ec31c75def5a7a6751cc43ceb586d4b8f09249ebbee5eb",
+    "s1_t08_clean_i2.json": "9f00fb32e6809fa1a4ac8e132848fb7096a52a4e1a4a702eb9ec0cf169d1c30e",
+    "s1_t08_light_asset_i1.json": "f3dbc49c27cbd666f757972b510d99195663dd3de0f6a190028735f5c953b093",
+    "s2_t05_clean_i2.json": "571b2463f2a08bb04c001f4f5928d3389a52fb6a025c7014145c50cd57d89e63",
+    "s1_t09_light_asset_i1.json": "034a95ff4424d1b74a6d5d99a3f2307e191ad434704a418c5b7018b2846adb6d",
+    "s2_t00_light_asset_i1.json": "5f2115ce810a46fd53e38051528001a12b456551f48e924007b88540452f91ec",
+    "s2_t00_clean_i2.json": "295993acbc5a5892ede2f7e0e1dc83b7afae7084541aaef0b16881e63280faf1",
+    "s2_t09_clean_i2.json": "dda6f3f3dc9c0e95f35cac7bcec76fb95b89a89af70801ec7b4db7248595505a",
+    "s2_t04_clean_i2.json": "4705270333788b0f3b4d2608f49ce3315f4f90590c67ab9d2820e98de776f6c7",
+    "s2_t04_light_asset_i1.json": "bbe517d19b0a55c72f0dec4ad0e04f8342f040072b7b211220430005f15ac0d7",
+    "s2_t03_light_asset_i1.json": "8af3debfad9c41068f85ca7ea28315f48d1c5c12c6cb26be284e28a64cfb7053",
+    "s2_t06_clean_i2.json": "fc22a6f5a3a30fa6b6c837e74ee6b1ee925085c7a4fd3dfc244fdb7f3a5dddb6"
+  },
+  "limitations": [
+    "Previously accessed Spatial Dev; no independent confirmation.",
+    "Pointwise gate quantile is not an episode safety guarantee.",
+    "Beta checkpoints separately trained; no temporal smoothness claim from success rates.",
+    "Zero-discordance bootstrap is not equivalence proof."
+  ]
+}
