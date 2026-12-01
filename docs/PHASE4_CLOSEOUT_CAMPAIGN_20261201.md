@@ -1,6 +1,6 @@
 # Frozen SOH closeout campaign — 2026-12-01
 
-Status: **RUNNING after platform stop/start repaired compute+graphics passthrough. NVIDIA renderer verified; eight safety workers launched.**
+Status: **RUNNING after platform stop/start repaired compute+graphics passthrough. NVIDIA renderer verified; four safety workers launched.**
 
 ## Authorized order
 
@@ -8,7 +8,7 @@ Status: **RUNNING after platform stop/start repaired compute+graphics passthroug
 2. Spatial Sensor20 seed0, Frozen/SOH beta1/separately trained beta0:20 matched triplets,60 episodes. This is not an inference-only beta toggle. Equal success does not establish temporal smoothness.
 3. Object source init0 Clean10, max280 plus10 warmup; frozen Spatial SOH; new-suite task-LOTO Clean reference and deep gate. Before seeing outcomes, require at least7/10 source Clean successes to proceed to init1 Clean10 + bilateral severity3 Sensor20, Frozen/SOH,60 episodes. Otherwise retain and report weak baseline without tuning. Calibrated transfer, not fully zero-shot.
 
-All inference uses native BF16/CPU pixels,H50/E1/Euler10,noise0,EGL,EMA0. Eight workers inside each stage; stages sequential. Arms rotate in balanced order; per-pair or triplet initial state/pixels and CPU/CUDA RNG prefixes checked; bounded legacy one-LSB cache only at identical physical/render state. Atomic per-case writes and resume.
+All inference uses native BF16/CPU pixels,H50/E1/Euler10,noise0,EGL,EMA0. Four workers inside each stage; stages sequential. Arms rotate in balanced order; per-pair or triplet initial state/pixels and CPU/CUDA RNG prefixes checked; bounded legacy one-LSB cache only at identical physical/render state. Atomic per-case writes and resume.
 
 ## Frozen assets
 
@@ -28,7 +28,7 @@ Default EGL device0 fails initialization. Device1 initializes **Mesa llvmpipe**,
 
 The platform control panel restart alone retained the mismatch. After backing up diagnostics locally, stopping and starting the same instance reassigned the RTX3090 to GPU UUID `GPU-108ca366-ea8d-9f51-9ba9-074ea964722a`, PCI `0000:40:00.0`, with consistent NVIDIA minor2 and DRM226:3/130 read/write permissions. NVIDIA-only enumeration now returns one usable device. The experiment uses the currently allocated card; returning to the old GPU is unnecessary.
 
-Actual GL vendor is `NVIDIA Corporation`, renderer `NVIDIA GeForce RTX 3090/PCIe/SSE2`, version `4.6.0 NVIDIA 595.99.02`. Camera shapes256x256x3 and noise0 verified. CUDA/PyTorch remain2.10.0+cu128. Real NVIDIA safety preflight passed; beta0 damping verified exactly1. Eight safety workers launched from the ordered driver. No method or frozen weight was changed. Runtime evidence is `runtime_render_receipt.json` and `recovery_receipt.json`.
+Actual GL vendor is `NVIDIA Corporation`, renderer `NVIDIA GeForce RTX 3090/PCIe/SSE2`, version `4.6.0 NVIDIA 595.99.02`. Camera shapes256x256x3 and noise0 verified. CUDA/PyTorch remain2.10.0+cu128. Real NVIDIA safety preflight passed; beta0 damping verified exactly1. Four safety workers launched from the ordered driver. No method or frozen weight was changed. Runtime evidence is `runtime_render_receipt.json` and `recovery_receipt.json`.
 
 New startup guard forces NVIDIA EGL vendor and requires GL vendor `NVIDIA Corporation` and RTX3090 renderer before any worker starts. Never use Mesa results to fill the NVIDIA main table.
 
@@ -37,11 +37,15 @@ New startup guard forces NVIDIA EGL vendor and requires GL vendor `NVIDIA Corpor
 Server root `/hy-tmp/patch-diag`; command after platform repair:
 
 ```sh
-bash /hy-tmp/patch-diag/scripts/run_phase4_closeout_campaign.sh
+bash /hy-tmp/patch-diag/scripts/run_phase4_closeout_campaign_4workers.sh
 ```
 
-Driver automatically rechecks NVIDIA rendering before preflight and starts8 workers. Main output `runs/phase4_closeout_20261201`; Object output `runs/phase4_object_transfer_20261201`.
+Driver automatically rechecks NVIDIA rendering before preflight and starts4 workers. Main output `runs/phase4_closeout_20261201`; Object output `runs/phase4_object_transfer_20261201`.
 
 Independent new raw analyzer reproduced archived90-pair outcomes exactly:Sensor12→26/60,rescue19/harm5,p0.006610751152038574;Background13→12/30,rescue3/harm4,p1. All90 archived pairs and33,309 replans pass action/RNG/gate invariants. Historical seed0 records missing outer seed metadata are interpreted from filename in memory only; original raw JSON is unchanged.
 
 Reports include exact two-sided McNemar,10,000 task-cluster bootstrap draws,seed breakdown,subgroups,whole-episode gate acceptance and later-only activation. Zero-discordance intervals are not equivalence proofs. No scheduler or new automation was created.
+
+## Concurrency adjustment
+
+The initial8-worker attempt hit `CUBLAS_STATUS_NOT_SUPPORTED` during one BF16 matrix multiplication while device memory was near capacity. No complete scored pair was produced by that attempt. It was stopped; the immutable original driver remains retained and hashed. The separate `run_phase4_closeout_campaign_4workers.sh` resumes identical per-case work with4 workers, without changing the model, numerical path, references, thresholds or experimental conditions. Four-worker NVIDIA preflight passed.
