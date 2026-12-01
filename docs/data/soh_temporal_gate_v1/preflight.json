@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "group": "Clean",
+      "k1_action_bit_exact_original": true,
+      "k3_rejected_exact_frozen": true,
+      "k3_sequence": [
+        {
+          "score": 0.38327664136886597,
+          "threshold": 0.4818388819694519,
+          "accepted": false,
+          "encoder_calls": 2,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": false,
+          "exceedance_streak": 0
+        },
+        {
+          "score": 0.38327664136886597,
+          "threshold": 0.4818388819694519,
+          "accepted": false,
+          "encoder_calls": 2,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": false,
+          "exceedance_streak": 0
+        },
+        {
+          "score": 0.38327664136886597,
+          "threshold": 0.4818388819694519,
+          "accepted": false,
+          "encoder_calls": 2,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": false,
+          "exceedance_streak": 0
+        }
+      ]
+    },
+    {
+      "group": "Sensor",
+      "k1_action_bit_exact_original": true,
+      "k3_rejected_exact_frozen": true,
+      "k3_sequence": [
+        {
+          "score": 0.7615727633237839,
+          "threshold": 0.4818388819694519,
+          "accepted": false,
+          "encoder_calls": 2,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": true,
+          "exceedance_streak": 1
+        },
+        {
+          "score": 0.7615727633237839,
+          "threshold": 0.4818388819694519,
+          "accepted": false,
+          "encoder_calls": 2,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": true,
+          "exceedance_streak": 2
+        },
+        {
+          "score": 0.7615727633237839,
+          "threshold": 0.4818388819694519,
+          "accepted": true,
+          "encoder_calls": 4,
+          "prefix_builds": 1,
+          "decision_rule": "source_consecutive",
+          "ema_beta": 0.0,
+          "confirmation_k": 3,
+          "raw_exceeded": true,
+          "exceedance_streak": 3
+        }
+      ]
+    }
+  ],
+  "automaton_sequence": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+  ],
+  "automaton_output": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "episode_reset": true,
+  "all_weights_unchanged": true,
+  "policy_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b"
+}
