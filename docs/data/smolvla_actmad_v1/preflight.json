@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "zero_lr_action_exact": true,
+  "post_close_action_exact": true,
+  "all_parameter_bytes_restored": true,
+  "full_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "restoration": {
+    "layernorm_values_exact": true,
+    "non_layernorm_versions_unchanged": true,
+    "all_requires_grad_false": true,
+    "all_grad_none": true,
+    "optimizer_state_cleared": true,
+    "updates": 1,
+    "note": "LN version counters monotonically increase, not reset"
+  },
+  "update": {
+    "updated": true,
+    "steps": 1,
+    "lr": 0.0001,
+    "loss": 0.12917807698249817,
+    "parameter_l2": 0.005564836785197258,
+    "grad_l2": 0.15652239311190885,
+    "nonzero_grad_tensors": 48,
+    "vision_update_calls": 2,
+    "native_bf16": true,
+    "view_stats": [
+      {
+        "layer": 3,
+        "view": 0,
+        "mean_abs_error": 0.02229728177189827,
+        "std_abs_error": 0.008048998191952705
+      },
+      {
+        "layer": 6,
+        "view": 0,
+        "mean_abs_error": 0.023499183356761932,
+        "std_abs_error": 0.01090310886502266
+      },
+      {
+        "layer": 9,
+        "view": 0,
+        "mean_abs_error": 0.04595346748828888,
+        "std_abs_error": 0.021397631615400314
+      },
+      {
+        "layer": 12,
+        "view": 0,
+        "mean_abs_error": 0.19451075792312622,
+        "std_abs_error": 0.07473033666610718
+      },
+      {
+        "layer": 3,
+        "view": 1,
+        "mean_abs_error": 0.028329622000455856,
+        "std_abs_error": 0.010264590382575989
+      },
+      {
+        "layer": 6,
+        "view": 1,
+        "mean_abs_error": 0.03115282580256462,
+        "std_abs_error": 0.012951726093888283
+      },
+      {
+        "layer": 9,
+        "view": 1,
+        "mean_abs_error": 0.066771000623703,
+        "std_abs_error": 0.028365304693579674
+      },
+      {
+        "layer": 12,
+        "view": 1,
+        "mean_abs_error": 0.3057578504085541,
+        "std_abs_error": 0.14849087595939636
+      }
+    ]
+  },
+  "action_l2": 0.01602088287472725,
+  "trainable_names": [
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.0.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.1.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.2.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.3.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.4.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.5.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.6.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.7.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.8.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.9.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.10.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm1.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm1.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm2.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.encoder.layers.11.layer_norm2.bias",
+    "model.vlm_with_expert.vlm.model.vision_model.post_layernorm.weight",
+    "model.vlm_with_expert.vlm.model.vision_model.post_layernorm.bias"
+  ],
+  "trainable_scalars": 38400,
+  "BF16_parameters_unchanged_dtype": true,
+  "view_calls": {
+    "3": 2,
+    "6": 2,
+    "9": 2,
+    "12": 2
+  }
+}

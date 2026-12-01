@@ -1,0 +1,50 @@
+{
+  "original_repository": "jmiemirza/ActMAD",
+  "commit": "401544d94072c13d6c07c916bbc18d5358c0237f",
+  "file": "methods/actmad_cifar.py",
+  "sha256": "d0d8b8584a42866d2026bcc080606c2c4af128c3de01c729600c8a214e177443",
+  "original": "Location-aware activation statistics; released classification implementation uses mean/variance L1 and whole-network SGD. This experiment is not a faithful reproduction.",
+  "salt_primary": "arXiv:2610.07946v1 Appendix C and Table3, primary full text checked from retained HTML",
+  "salt_smolvla_actmad": {
+    "layers": 12,
+    "trainable": "vision encoder",
+    "optimizer": "SGD",
+    "lr": 0.00025,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "recent_frames": 8,
+    "gate": false,
+    "source_frames": 1888
+  },
+  "salt_native_execution": {
+    "H": 50,
+    "E": 8
+  },
+  "ours_requested_port": {
+    "layers": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "trainable": "vision LayerNorm affine only",
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "frames": 1,
+    "statistics": "mean/std patch-pooled independently per view",
+    "precision": "native BF16 with FP32 Adam masters",
+    "H": 50,
+    "E": 1
+  },
+  "corp_existing_port": {
+    "layers": 12,
+    "trainable": "whole backbone",
+    "optimizer": "SGD",
+    "lr": 0.00025,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "frames": 4,
+    "loss": "source-std normalized squared mean/std; not original L1"
+  },
+  "interpretation": "All three are disclosed implementation variants; sharing a method family name does not make them direct reproduction or equal-budget SALT comparison."
+}

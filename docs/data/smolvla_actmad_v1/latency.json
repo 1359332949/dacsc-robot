@@ -1,0 +1,128 @@
+{
+  "rounds": 5,
+  "rows": [
+    {
+      "round": 0,
+      "arm": "frozen",
+      "ms": 775.6121560232714,
+      "peak_mib": 1223.53125,
+      "gate_accepted": null
+    },
+    {
+      "round": 0,
+      "arm": "actmad",
+      "ms": 861.133535974659,
+      "peak_mib": 1613.3388671875,
+      "gate_accepted": null
+    },
+    {
+      "round": 0,
+      "arm": "soh",
+      "ms": 804.2665290413424,
+      "peak_mib": 1241.19580078125,
+      "gate_accepted": true
+    },
+    {
+      "round": 1,
+      "arm": "actmad",
+      "ms": 862.3244459740818,
+      "peak_mib": 1613.3681640625,
+      "gate_accepted": null
+    },
+    {
+      "round": 1,
+      "arm": "soh",
+      "ms": 799.7933219885454,
+      "peak_mib": 1241.22509765625,
+      "gate_accepted": true
+    },
+    {
+      "round": 1,
+      "arm": "frozen",
+      "ms": 778.9649380138144,
+      "peak_mib": 1223.58984375,
+      "gate_accepted": null
+    },
+    {
+      "round": 2,
+      "arm": "soh",
+      "ms": 801.1434089858085,
+      "peak_mib": 1241.25439453125,
+      "gate_accepted": true
+    },
+    {
+      "round": 2,
+      "arm": "frozen",
+      "ms": 774.1067480528727,
+      "peak_mib": 1223.619140625,
+      "gate_accepted": null
+    },
+    {
+      "round": 2,
+      "arm": "actmad",
+      "ms": 869.7207430377603,
+      "peak_mib": 1613.3388671875,
+      "gate_accepted": null
+    },
+    {
+      "round": 3,
+      "arm": "frozen",
+      "ms": 776.3862439896911,
+      "peak_mib": 1223.53125,
+      "gate_accepted": null
+    },
+    {
+      "round": 3,
+      "arm": "actmad",
+      "ms": 873.4434760408476,
+      "peak_mib": 1613.3388671875,
+      "gate_accepted": null
+    },
+    {
+      "round": 3,
+      "arm": "soh",
+      "ms": 808.8075470877811,
+      "peak_mib": 1241.19580078125,
+      "gate_accepted": true
+    },
+    {
+      "round": 4,
+      "arm": "actmad",
+      "ms": 873.0754969874397,
+      "peak_mib": 1613.3681640625,
+      "gate_accepted": null
+    },
+    {
+      "round": 4,
+      "arm": "soh",
+      "ms": 801.5659420052543,
+      "peak_mib": 1241.22509765625,
+      "gate_accepted": true
+    },
+    {
+      "round": 4,
+      "arm": "frozen",
+      "ms": 776.9542160676792,
+      "peak_mib": 1223.58984375,
+      "gate_accepted": null
+    }
+  ],
+  "summary": {
+    "frozen": {
+      "median_ms": 776.3862439896911,
+      "peak_mib": 1223.619140625,
+      "relative": 1.0
+    },
+    "actmad": {
+      "median_ms": 869.7207430377603,
+      "peak_mib": 1613.3681640625,
+      "relative": 1.1202165800471195
+    },
+    "soh": {
+      "median_ms": 801.5659420052543,
+      "peak_mib": 1241.25439453125,
+      "relative": 1.0324319218822964
+    }
+  },
+  "scope": "isolated 3090 CUDA-synchronized; update includes duplicate native image preprocessing + two vision forward/backward + Adam + normal actor.act; adapter construction/reset/restoration excluded; SOH contemporary measured, not copied historical1.044x"
+}
