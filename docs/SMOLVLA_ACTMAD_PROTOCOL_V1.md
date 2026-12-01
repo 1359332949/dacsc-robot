@@ -1,6 +1,6 @@
 # SmolVLA ActMAD-inspired baseline protocol
 
-Status: native-model preflight and isolated five-round interleaved CUDA latency PASS; contemporary three-arm Sensor20 evaluation running. No success-rate conclusion yet.
+Status: COMPLETE,2026-12-01 at19:25:50+08:00. Raw audit PASS:20 triplets/60 episodes,11,282 replans,3,781 online updates. Final results are in SMOLVLA_ACTMAD_BASELINE_V1.md.
 
 The requested baseline is explicitly named `actmad_inspired_ln_l1_adam_v1`. It adapts only SigLIP vision LayerNorm affine parameters with one Adam1e-4 update before every replan. The current frame's 1,024 patches are pooled separately per view; layer3/6/9/12 mean and standard-deviation L1 losses use frozen Spatial init0 full-trajectory task-LOTO references. No gate, labels, test success feedback, target calibration, sliding window or test hyperparameter search. The two views use identical logic with their own reference rows.
 
