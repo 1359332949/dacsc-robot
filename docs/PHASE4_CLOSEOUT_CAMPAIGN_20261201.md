@@ -1,6 +1,6 @@
 # Frozen SOH closeout campaign — 2026-12-01
 
-Status: **BLOCKED before scored episodes: container GPU graphics passthrough mismatch.**
+Status: **RUNNING after platform stop/start repaired compute+graphics passthrough. NVIDIA renderer verified; eight safety workers launched.**
 
 ## Authorized order
 
@@ -18,15 +18,17 @@ All inference uses native BF16/CPU pixels,H50/E1/Euler10,noise0,EGL,EMA0. Eight 
 - Beta0 checkpoint loader verified `damping_beta==0` and all damping entries exactly1. Both versions are separately trained30-epoch checkpoints.
 - Legacy scoring/model files and checkpoints are unchanged; new wrappers only.
 
-## Environment blocker
+## Environment blocker and verified recovery
 
 CUDA/nvidia-smi exposes assigned RTX3090 GPU UUID `GPU-76626fdf-4ab4-ceca-22b5-ca2b4cac31eb`, PCI `0000:1c:00.0`,minor0. CUDA tensor smoke passes.
 
 The container device cgroup permits NVIDIA minor0 read/write, but graphics nodes only `226:3` and `226:130`, corresponding to host GPU minor2/PCI `0000:40:00.0`. NVIDIA minor2 is not readable/writable. Assigned GPU0 graphics nodes `226:1` and `226:128` are denied `EPERM`. Creating matching node names did not change device permissions. No cgroup bypass was attempted.
 
-Default EGL device0 fails initialization. Device1 initializes **Mesa llvmpipe**, not NVIDIA. The initial preflight's reject identity/finite/encoder checks passed under Mesa, so they are retained as invalid-renderer diagnostics, not valid preflight for scored evaluation. NVIDIA-only vendor enumeration returns zero EGL devices. No scored experiment has run.
+Default EGL device0 fails initialization. Device1 initializes **Mesa llvmpipe**, not NVIDIA. The initial preflight's reject identity/finite/encoder checks passed under Mesa, so they are retained as invalid-renderer diagnostics, not valid preflight for scored evaluation. NVIDIA-only vendor enumeration returns zero EGL devices. No scored experiment ran during the invalid-renderer diagnosis.
 
-The platform must remount and authorize graphics devices corresponding to the assigned GPU0, or recreate the instance with consistent compute+graphics passthrough. Restarting Python or changing model parameters will not fix denied device access.
+The platform control panel restart alone retained the mismatch. After backing up diagnostics locally, stopping and starting the same instance reassigned the RTX3090 to GPU UUID `GPU-108ca366-ea8d-9f51-9ba9-074ea964722a`, PCI `0000:40:00.0`, with consistent NVIDIA minor2 and DRM226:3/130 read/write permissions. NVIDIA-only enumeration now returns one usable device. The experiment uses the currently allocated card; returning to the old GPU is unnecessary.
+
+Actual GL vendor is `NVIDIA Corporation`, renderer `NVIDIA GeForce RTX 3090/PCIe/SSE2`, version `4.6.0 NVIDIA 595.99.02`. Camera shapes256x256x3 and noise0 verified. CUDA/PyTorch remain2.10.0+cu128. Real NVIDIA safety preflight passed; beta0 damping verified exactly1. Eight safety workers launched from the ordered driver. No method or frozen weight was changed. Runtime evidence is `runtime_render_receipt.json` and `recovery_receipt.json`.
 
 New startup guard forces NVIDIA EGL vendor and requires GL vendor `NVIDIA Corporation` and RTX3090 renderer before any worker starts. Never use Mesa results to fill the NVIDIA main table.
 
