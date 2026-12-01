@@ -1,6 +1,6 @@
 # Frozen SOH closeout campaign — 2026-12-01
 
-Status: **RUNNING after platform stop/start repaired compute+graphics passthrough. NVIDIA renderer verified; four safety workers launched.**
+Status: **COMPLETE — all three stages finished2026-12-01 at18:09:23+08:00; reports and evidence retained.**
 
 ## Authorized order
 
@@ -49,3 +49,13 @@ Reports include exact two-sided McNemar,10,000 task-cluster bootstrap draws,seed
 ## Concurrency adjustment
 
 The initial8-worker attempt hit `CUBLAS_STATUS_NOT_SUPPORTED` during one BF16 matrix multiplication while device memory was near capacity. No complete scored pair was produced by that attempt. It was stopped; the immutable original driver remains retained and hashed. The separate `run_phase4_closeout_campaign_4workers.sh` resumes identical per-case work with4 workers, without changing the model, numerical path, references, thresholds or experimental conditions. Four-worker NVIDIA preflight passed.
+
+## Completed results
+
+Spatial combined150 pairs:Clean23→23/30 (0rescue/0harm);Lighting20→17/30 (0/3);Background13→12/30 (3/4);Sensor12→26/60 (19/5);total68→78/150 (22/12),exactp0.121449,task-cluster95%CI[-6.0,+19.33]pp. This combines historical Sensor/Background with the newly completed paired Clean/Lighting cohort, not a new simultaneous150-pair run.
+
+Beta seed0 Sensor20 matched triplets:contemporary Frozen4/20,beta1=9/20,beta0=6/20. Beta1 vs beta0 rescue4/harm1,p0.375,task-clusterCI[-10,+40]pp. Historical seed0 Frozen was3/20;do not substitute that historical denominator into this new ablation. A one-case rerun difference is retained, not silently merged. Separate trained checkpoints do not establish a pure inference-time causal damping effect or temporal smoothness.
+
+Object init0 source Clean10/10. Calibrated transfer init1 seed0:Clean10→9/10 (0rescue/1harm);Sensor3→7/20 (4rescue/0harm),exactp0.125,task-cluster95%CI[+5,+35]pp. Single-seed exploratory positive Sensor signal with Clean harm, not proof of broadly safe transfer or zero-shot performance. The two uncertainty procedures have different behavior at this small sample size; report both.
+
+Object independent raw audit PASS:30pairs,13,576 replans,1,014 same-input rejected-gate exact-action checks,zero RGB cache rounding events;task/sourcefold and checkpoint hashes verified. The executed Object runner retained legacy filename `PHASE4_LIBERO10_TRANSFER.md`;its content and protocol explicitly say libero_object. Exported report is `docs/PHASE4_SOH_OBJECT_TRANSFER.md`. Collector mapping was corrected without changing any experiment code or result.

@@ -31,9 +31,9 @@ def collect(name,d,doc):
         copy(d+'/manifest.json',dest/'manifest.json')
     else:
         copy(d+'/summary.json',dest/'summary.json')
-        copy(d+('/PHASE4_OBJECT_TRANSFER.md' if name=='object' else '/REPORT.md'),ROOT/'docs'/doc)
+        copy(d+('/PHASE4_LIBERO10_TRANSFER.md' if name=='object' else '/REPORT.md'),ROOT/'docs'/doc)
         if name=='object':
-            for f in ('baseline_gate.json','manifest.json','calibration_audit.json','preflight.json'):
+            for f in ('baseline_gate.json','manifest.json','calibration_audit.json','preflight.json','independent_audit.json'):
                 copy(d+'/'+f,dest/f)
     archive='/hy-tmp/phase4_closeout_'+name+'_20261201.tar.gz'
     r=run(SSH+[f'tar -czf {archive} -C {REMOTE} {d}'],timeout=180)
