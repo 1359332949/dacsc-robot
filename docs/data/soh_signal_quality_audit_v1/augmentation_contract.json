@@ -1,0 +1,13 @@
+{
+  "gaussian_white_input": {
+    "center": 0.9999997615814209,
+    "edge": 0.5530577301979065,
+    "corner": 0.30587273836135864,
+    "interpretation": "Zero padding creates edge darkening, not a wholly black seven-pixel output border."
+  },
+  "zero_displacement_grid": {
+    "max_abs_from_identity": 0.75,
+    "corner": 0.25,
+    "interpretation": "linspace(-1,1) identity grid is inconsistent with align_corners=False; even zero displacement is not identity."
+  }
+}

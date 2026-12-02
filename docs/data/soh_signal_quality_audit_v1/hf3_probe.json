@@ -1,0 +1,34 @@
+{
+  "comparison": "10Spatial init0 first cached frames vs10already-used Object init0 fresh initial observations;not new held-out evaluation",
+  "views": [
+    {
+      "view": 0,
+      "spatial_initial_mean": 1.4729350805282593,
+      "object_initial_mean": 1.5356535911560059,
+      "source_within_rms_l2": 0.6124205589294434,
+      "between_suite_mean_l2": 2.614763021469116,
+      "between_over_source_within": 4.269554611360396,
+      "spatial_full_trajectory_mean": 1.4843703508377075,
+      "full_source_within_rms_l2": 0.840451717376709,
+      "object_mean_to_full_source_mean_l2": 2.3580803871154785,
+      "object_shift_over_full_source_within": 2.805729750277296
+    },
+    {
+      "view": 1,
+      "spatial_initial_mean": 1.3979724645614624,
+      "object_initial_mean": 1.4863853454589844,
+      "source_within_rms_l2": 0.729530394077301,
+      "between_suite_mean_l2": 3.097625732421875,
+      "between_over_source_within": 4.246054390015792,
+      "spatial_full_trajectory_mean": 1.418300747871399,
+      "full_source_within_rms_l2": 2.0616893768310547,
+      "object_mean_to_full_source_mean_l2": 2.5386416912078857,
+      "object_shift_over_full_source_within": 1.2313405306040508
+    }
+  ],
+  "limitations": [
+    "No phase mismatch in initial-vs-initial comparison, but tasks/objects/scene differ together.",
+    "Magnitude shift does not establish intervention harm or benefit of source centering.",
+    "hf3 is already scaled by per-frame channel std; uncentered does not mean unnormalized."
+  ]
+}
