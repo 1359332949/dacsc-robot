@@ -24,7 +24,7 @@ Clean identity currently supervises Layer12 features,not an additional direct un
 
 ## hf3: measured shift and interpretation
 
-hf3 is not source-centered,but is divided by per-frame channel std. It is therefore uncentered,not unnormalized. Train and inference use the same definition;the absence of centering alone is not a train/deploy contract violation.
+hf3 is not source-centered,but is divided by per-frame channel std. It is therefore uncentered,not unnormalized. Train and inference use the same definition;the absence of centering alone is not a train/deploy contract violation. hf3 is an input to the repair hypernetwork,not the DeepGate mean/std score;gate acceptance rates alone cannot identify an hf3 effect. Earlier repairs can affect later observations,which is a different indirect feedback path.
 
 Compare10cached Spatial init0 first frames against10already-used Object init0 freshly rendered initial observations,per camera. This is source calibration analysis,not a new target-score test. No actions,rewards or success labels are used for the HF comparison.
 
