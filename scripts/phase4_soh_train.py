@@ -329,6 +329,22 @@ def main(args):
                               'l_id': float(arr[:, 2].mean()), 'b_basis_norm': float(soh.b_basis.norm()),
                               'scale': float(soh.scale), 'lr': lr}), flush=True)
         scheduler.step()
+        if getattr(args, 'checkpoint_every', 0):
+            if (epoch + 1) % int(args.checkpoint_every) == 0:
+                ckpt = dict(epoch=epoch + 1, state_dict=soh.state_dict(),
+                            optimizer=opt.state_dict(), scheduler=scheduler.state_dict(),
+                            rank=args.rank, num_bases=args.num_bases,
+                            damping_beta=getattr(soh, 'damping_beta', 1.0),
+                            arch='v2' if args.v2 else 'v1',
+                            u_geo=soh.u_geo.cpu() if soh.u_geo.numel() else None,
+                            v_basis=soh.v_basis.cpu() if soh.v_basis.numel() else None,
+                            eigenvalues=torch.as_tensor(z['eigenvalues']) if 'eigenvalues' in z.files else None,
+                            schema='phase4_soh_ckpt_v1')
+                d = Path(args.out).parent; d.mkdir(parents=True, exist_ok=True)
+                tmp = d / (Path(args.out).stem + '.pending')
+                torch.save(ckpt, tmp)
+                tmp.replace(d / (Path(args.out).stem + f'_epoch{epoch+1}.pt'))
+                print(json.dumps({'checkpoint_epoch': epoch+1}), flush=True)
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

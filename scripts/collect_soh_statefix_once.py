@@ -6,7 +6,7 @@ D='runs/soh_statefix_v1';DEST=ROOT/'docs/data/soh_statefix_v1';ART=ROOT.parent/'
 def remote(cmd,timeout=180):return run(SSH+[cmd],timeout=timeout)
 if __name__=='__main__':
  deadline=time.monotonic()+12*3600;transport_errors=0
- command="if test -f /hy-tmp/patch-diag/"+D+"/COMPLETE; then echo COMPLETE; elif pgrep -f '^bash scripts/run_soh_statefix_v1.sh' >/dev/null; then echo RUNNING; elif test -f /hy-tmp/patch-diag/"+D+"/COMPLETE; then echo COMPLETE; else echo STOPPED; fi"
+ command="if test -f /hy-tmp/patch-diag/"+D+"/COMPLETE; then echo COMPLETE; elif pgrep -f '^bash scripts/(run|finish)_soh_statefix_v1.sh' >/dev/null; then echo RUNNING; elif test -f /hy-tmp/patch-diag/"+D+"/COMPLETE; then echo COMPLETE; else echo STOPPED; fi"
  while time.monotonic()<deadline:
   status=remote(command)
   if status.returncode:
@@ -25,9 +25,9 @@ if __name__=='__main__':
  assert json.loads((DEST/'independent_audit.json').read_text())['status']=='PASS'
  copy(D+'/REPORT.md',ROOT/'docs/SOH_STATEFIX_V1.md')
  ART.mkdir(parents=True,exist_ok=True);archive='/hy-tmp/soh_statefix_v1_evidence.tar.gz'
- result=remote('tar -czf '+archive+' -C /hy-tmp/patch-diag '+D)
+ result=remote('tar -czf '+archive+' -C /hy-tmp/patch-diag '+D,timeout=600)
  if result.returncode:raise RuntimeError(result.stderr)
- result=run(SCP+['root@i-1.gpushare.com:'+archive,str(ART/Path(archive).name)],timeout=300)
+ result=run(SCP+['root@i-1.gpushare.com:'+archive,str(ART/Path(archive).name)],timeout=1800)
  if result.returncode:raise RuntimeError(result.stderr)
  (DEST/'evidence_receipt.json').write_text(json.dumps(dict(archive=Path(archive).name,sha256=hashlib.sha256((ART/Path(archive).name).read_bytes()).hexdigest()),indent=2)+'\n')
  bundle=DEST/'SOH_statefix_reports_v1.zip'

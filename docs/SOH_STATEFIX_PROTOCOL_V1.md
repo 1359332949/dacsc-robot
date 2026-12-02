@@ -19,3 +19,7 @@ User-specified100episodes=50existing Spatial Dev conditions x2arms:oldSOH versus
 Reports:group/subgroup success,rescue/harm/net,exact two-sided McNemar,10000task-cluster bootstrap95%CI,gate rates. All negative outcomes retained. Raw audit checks source cache/hashes,input equality,checkpoint/subspace locks,paired initial pixels and CPU/CUDA RNG prefixes,finite actions and gate formulas. No Blind/Object samples entered training. Previous source-data/train-seed uncertainty must remain explicit.
 
 A finite driver follows source collection/training then evaluation;no recurring automation. Small report package includes code diff,protocol,summary and audits;weights and raw trajectory/source batches remain in a separate evidence archive.
+
+## Execution recovery,2026-12-02
+
+Server training was restarted with per-epoch optimizer/scheduler snapshots (`checkpoint_every=1`);the only additional executed source changes are checkpoint I/O and the corresponding runner argument. Local published source is synchronized to the archived executed files. Current manifest hashes match every executed file. All30 snapshots plus the final checkpoint exist;final checkpoint SHA256871569bfd2e96522f47e5d18dcd9fb1a35354f6275b1ccfe2cdade5064b04044. The existing workers were manually launched; a finite finalizer now waits for those same workers,then runs report/audit. No workers or training are duplicated. Full evidence includes source caches and per-epoch snapshots,so transfer timeouts allow this larger archive;user delivery remains a small reports ZIP.

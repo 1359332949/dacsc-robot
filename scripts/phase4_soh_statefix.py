@@ -93,7 +93,7 @@ def training():
   if task==9:write(OUT/'source_cache_receipt.json',dict(total=sum(r['n'] for r in rows),tasks=rows,historical_pixelwise_identity_proven=False,limitation='Original training saved frame counts but no input hashes; matching counts is not proof of exact original frames.'))
   return batches
  train.collect_frames=collect
- args=argparse.Namespace(subspace=BASIS,calib=source.CALIB,out=NEW,tasks=10,frames_per_task=32,epochs=30,steps=0,rank=16,num_bases=8,v2=True,damping_beta=1.,num_perturb_modes=6,lr=1e-3,id_weight=.5,act_weight=1.,seed=0)
+ args=argparse.Namespace(subspace=BASIS,calib=source.CALIB,out=NEW,tasks=10,frames_per_task=32,epochs=30,steps=0,rank=16,num_bases=8,v2=True,damping_beta=1.,num_perturb_modes=6,lr=1e-3,id_weight=.5,act_weight=1.,seed=0,checkpoint_every=1)
  try:train.main(args)
  finally:train.collect_frames=original_collect
  assert sha(BASIS)==json.loads((OUT/'manifest.json').read_text())['subspace_sha256']
