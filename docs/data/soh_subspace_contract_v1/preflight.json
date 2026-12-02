@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "arm": "raw_basis",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "raw_basis",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "raw_basis",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "raw_basis",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "normalized_basis",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "normalized_basis",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "normalized_basis",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "normalized_basis",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    }
+  ],
+  "weights_unchanged": true,
+  "old_sha256": "47236921682666d66a8ff469724b9a378470fec2aa2efa3e147db0789f3c2381",
+  "new_sha256": "358bd2a4d105bc93b8c5d30bcf64a4eecaab00bf4ccf4efd81c68ea982bf824d"
+}

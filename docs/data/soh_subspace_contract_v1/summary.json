@@ -1,0 +1,456 @@
+{
+  "pairs": 50,
+  "episodes": 100,
+  "tables": {
+    "Total50": {
+      "n": 50,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 26,
+      "success": 26,
+      "rescued": 4,
+      "harmed": 4,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        -8.0,
+        8.0
+      ],
+      "gate": {
+        "accepted": 5722,
+        "replans": 8436,
+        "rate": 0.6782835467045993,
+        "first_accepted": 29,
+        "episodes_ever": 42,
+        "episodes_later_trigger_only": 13
+      }
+    },
+    "Clean": {
+      "n": 10,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 8,
+      "success": 8,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 69,
+        "replans": 1300,
+        "rate": 0.05307692307692308,
+        "first_accepted": 0,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 4
+      }
+    },
+    "Lighting": {
+      "n": 10,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 6,
+      "success": 7,
+      "rescued": 1,
+      "harmed": 0,
+      "net": 1,
+      "delta_pp": 10.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        30.0
+      ],
+      "gate": {
+        "accepted": 211,
+        "replans": 1479,
+        "rate": 0.14266396213657878,
+        "first_accepted": 0,
+        "episodes_ever": 8,
+        "episodes_later_trigger_only": 8
+      }
+    },
+    "Background": {
+      "n": 10,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 3,
+      "success": 5,
+      "rescued": 2,
+      "harmed": 0,
+      "net": 2,
+      "delta_pp": 20.0,
+      "p": 0.5,
+      "task_cluster95_pp": [
+        0.0,
+        50.0
+      ],
+      "gate": {
+        "accepted": 1612,
+        "replans": 1804,
+        "rate": 0.893569844789357,
+        "first_accepted": 9,
+        "episodes_ever": 10,
+        "episodes_later_trigger_only": 1
+      }
+    },
+    "Sensor": {
+      "n": 20,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 9,
+      "success": 6,
+      "rescued": 1,
+      "harmed": 4,
+      "net": -3,
+      "delta_pp": -15.0,
+      "p": 0.375,
+      "task_cluster95_pp": [
+        -35.0,
+        5.0
+      ],
+      "gate": {
+        "accepted": 3830,
+        "replans": 3853,
+        "rate": 0.9940306254866338,
+        "first_accepted": 20,
+        "episodes_ever": 20,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "fog": {
+      "n": 4,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 2,
+      "success": 2,
+      "rescued": 1,
+      "harmed": 1,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        -75.0,
+        75.0
+      ],
+      "gate": {
+        "accepted": 675,
+        "replans": 678,
+        "rate": 0.995575221238938,
+        "first_accepted": 4,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "gaussian_blur": {
+      "n": 4,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 1,
+      "success": 1,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 785,
+        "replans": 785,
+        "rate": 1.0,
+        "first_accepted": 4,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "glass_blur": {
+      "n": 4,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 2,
+      "success": 0,
+      "rescued": 0,
+      "harmed": 2,
+      "net": -2,
+      "delta_pp": -50.0,
+      "p": 0.5,
+      "task_cluster95_pp": [
+        -100.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 880,
+        "replans": 880,
+        "rate": 1.0,
+        "first_accepted": 4,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "motion_blur": {
+      "n": 4,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 4,
+      "success": 3,
+      "rescued": 0,
+      "harmed": 1,
+      "net": -1,
+      "delta_pp": -25.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        -75.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 610,
+        "replans": 630,
+        "rate": 0.9682539682539683,
+        "first_accepted": 4,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "scene_texture": {
+      "n": 5,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 2,
+      "success": 2,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 815,
+        "replans": 935,
+        "rate": 0.8716577540106952,
+        "first_accepted": 4,
+        "episodes_ever": 5,
+        "episodes_later_trigger_only": 1
+      }
+    },
+    "table_texture": {
+      "n": 5,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 1,
+      "success": 3,
+      "rescued": 2,
+      "harmed": 0,
+      "net": 2,
+      "delta_pp": 40.0,
+      "p": 0.5,
+      "task_cluster95_pp": [
+        0.0,
+        80.0
+      ],
+      "gate": {
+        "accepted": 797,
+        "replans": 869,
+        "rate": 0.9171461449942463,
+        "first_accepted": 5,
+        "episodes_ever": 5,
+        "episodes_later_trigger_only": 0
+      }
+    },
+    "zoom_blur": {
+      "n": 4,
+      "reference": "raw_basis",
+      "arm": "normalized_basis",
+      "reference_success": 0,
+      "success": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "net": 0,
+      "delta_pp": 0.0,
+      "p": 1.0,
+      "task_cluster95_pp": [
+        0.0,
+        0.0
+      ],
+      "gate": {
+        "accepted": 880,
+        "replans": 880,
+        "rate": 1.0,
+        "first_accepted": 4,
+        "episodes_ever": 4,
+        "episodes_later_trigger_only": 0
+      }
+    }
+  },
+  "protocol": {
+    "sole_variable": "Normalization in source action-Jacobian subspace estimation;paired old raw-state vs native normalized-state path",
+    "matched_control": "Both bases re-estimated on exact same214cached frames. Historical old77cd basis used only as reference,not a causally matched control.",
+    "basis_estimator": "all214 frames;times(.25,.75);same paired Gaussian noise and random7DOF probes;per-view G=gTg streaming mean;full768 eigendecomposition;beta1 spectral damping;no fallback",
+    "training": "two fresh matched SOHModuleV2,rank16,bases8,seed0,6modes,30epochs,6420updates,AdamW1e-3,cosine30,act1,id.5;native-normalized training helper unchanged",
+    "fixed": "same hashed214 inputs,initial learned parameters,epoch shuffle order,source stats,gate,K1,EMA0,Flow random-t initial-noise surrogate;no new source tasks or target labels",
+    "eval": "50existing Spatial Dev conditions,seed0,two contemporaneous arms,100episodes;no new Frozen",
+    "H": 50,
+    "E": 1,
+    "Euler": 10,
+    "max_steps": 220,
+    "precision": "native BF16/CPU pixels",
+    "renderer": "NVIDIA EGL RTX3090",
+    "noise": 0,
+    "source_frames": 214
+  },
+  "bases": {
+    "source_frames": 214,
+    "gradient_views_per_arm": 856,
+    "flow_times": [
+      0.25,
+      0.75
+    ],
+    "paired_rng": true,
+    "all_native_no_fallback": true,
+    "source": [
+      {
+        "task": 0,
+        "frames": 15,
+        "cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9"
+      },
+      {
+        "task": 1,
+        "frames": 19,
+        "cache_sha256": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30"
+      },
+      {
+        "task": 2,
+        "frames": 32,
+        "cache_sha256": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d"
+      },
+      {
+        "task": 3,
+        "frames": 15,
+        "cache_sha256": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae"
+      },
+      {
+        "task": 4,
+        "frames": 22,
+        "cache_sha256": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a"
+      },
+      {
+        "task": 5,
+        "frames": 32,
+        "cache_sha256": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b"
+      },
+      {
+        "task": 6,
+        "frames": 22,
+        "cache_sha256": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5"
+      },
+      {
+        "task": 7,
+        "frames": 19,
+        "cache_sha256": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2"
+      },
+      {
+        "task": 8,
+        "frames": 17,
+        "cache_sha256": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1"
+      },
+      {
+        "task": 9,
+        "frames": 21,
+        "cache_sha256": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee"
+      }
+    ],
+    "basis_sha256": {
+      "raw_basis": "9cbe6e7474baeebd949ff9ab7f1608c97333f675ba6198c1bd8edb432efa95a9",
+      "normalized_basis": "b6293f896d4931910e27dd9ae6b4a48db344e34759873da10eba69a23c19ce48"
+    },
+    "energy_prefix": {
+      "raw_basis": {
+        "16": 0.2517789602279663,
+        "64": 0.4499213397502899,
+        "128": 0.5857251882553101,
+        "256": 0.7471631765365601,
+        "384": 0.8485625982284546,
+        "768": 1.0
+      },
+      "normalized_basis": {
+        "16": 0.24912682175636292,
+        "64": 0.44793835282325745,
+        "128": 0.5849087834358215,
+        "256": 0.7470667362213135,
+        "384": 0.8486441969871521,
+        "768": 1.0
+      }
+    },
+    "relative_damping_operator_difference": 0.061849698424339294,
+    "historical_basis_sha256": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+    "historical_basis_not_overwritten": true
+  },
+  "training_pair": {
+    "status": "PASS",
+    "same_source_inputs": true,
+    "same_initial_learned_parameters": true,
+    "same30epoch_shuffles": true,
+    "updates_per_arm": 6420
+  },
+  "raw_sha256": {
+    "t08_table_texture_i1.json": "1b442e375107251202c23ef8efaaa93747f0e31a436c6cd672c992e874fdd177",
+    "t00_light_asset_i1.json": "a355406ff905a9c7abd13628388fd8f34e00da2b9a9685c826cfc16804be9237",
+    "t00_clean_i2.json": "706598b519ec396946bf4327229ff4ce717b45fa5eefe31977c8c39e08174b6d",
+    "t09_scene_texture_i1.json": "9b280e597b624e446988e4c1487331641edaba944bc12441ecb273c35c501043",
+    "t00_motion_blur_i1.json": "16347a70eb2e43cd6ceb9775c11783c4e0eb85307983fcf32d9ad0cddf6d67c6",
+    "t00_gaussian_blur_i1.json": "ac62bd5f1a2b2687314db9efa39193b624a9fa9368c40a408eeef9a7fde774be",
+    "t01_clean_i2.json": "78c7f0b336e34578a05299c68d32b5e9372cb527fe4396e593c4af2fc415b0c4",
+    "t09_light_asset_i1.json": "9437a0dcb455a325dd4309aad4ced80f9521105e1790c3aba2d45e5b10ebb918",
+    "t01_gaussian_blur_i1.json": "7edceb28296f4959fefa2c3927ff7035b49eb172ba6d65bcc3ec8a0c244c3387",
+    "t01_zoom_blur_i1.json": "8c998d24027a591d4d4f939e95939332698e245eebeddae8126c0e2dd890b094",
+    "t00_table_texture_i1.json": "d0bdb5ae3b1d2f2811db3b815b221edd53ba619b27c316bfd321da1b1a2da3e3",
+    "t01_table_texture_i1.json": "87f3fc8e73c4bb1880b2671e5d4668c20a6a42ec8029900c0978b02c7a4ace47",
+    "t02_clean_i2.json": "227059f9f45730f1e8741dfe3b332bee62e02ed2944b970f4608ebea930e67db",
+    "t02_light_asset_i1.json": "c27c964c78cb7263a5661332bbd38ce28abbd3e225cf43568929f328bc54b1b2",
+    "t01_light_asset_i1.json": "e45f616d00350488b93cb94be6f482d71b5cb5c701c42b74b1e9533ac749e09b",
+    "t02_fog_i1.json": "9bcb59bd6e99d5e94fec2e4867bc208cede824a67be112334ec33ad3f95cf1a1",
+    "t02_table_texture_i1.json": "cccbd7332685bdfaded0f7c5becdffea7fa0fbfade9116b570287d34e9478495",
+    "t02_zoom_blur_i1.json": "c34d73af5c3d273e27c91c1f231434e2d794a5584125a389d91857cc32b85ebb",
+    "t03_glass_blur_i1.json": "60b59c981fc66dfbd67ee1b83742f24e092f0f1a7cb15145112ed9821d7c1007",
+    "t03_fog_i1.json": "c5f3ef270a06a16ab657ddbd3bfa8397367f8d2e69db5d05e0e4d251412f69b9",
+    "t03_clean_i2.json": "cc5e09b43076158b4faf01247138da72f8e2b520a9921947c486d52733fc9c3e",
+    "t03_light_asset_i1.json": "0266d63fe35e7febb23fdf44d189d75c5780dbbbc519d6a77807d0ed24e997c1",
+    "t04_clean_i2.json": "62cca6a07c762fa594ff8a16a16c6f0a2b73d51728dab5b9db52a7db43e9c17c",
+    "t03_table_texture_i1.json": "9f16d4ccac71a37334c85854dbf7463a90c03c45cc1ef076473fc3da9aabd9f1",
+    "t04_glass_blur_i1.json": "4c27b9c35f55bf5b0a00e9fcf6c7673d029092e2158dbc8d50bd8bd7b644f0d2",
+    "t04_scene_texture_i1.json": "a0201c6db45f2e398be5fb2769766fe00343f41f4f366517ef6110d62bf3782f",
+    "t04_light_asset_i1.json": "edaf9983c145e4a63cff9a6079a8d963f1d3c81a1ccc66ac22b747b78de48527",
+    "t04_motion_blur_i1.json": "d5aea6dac50f9d4da994787aa97c4a02e9ff852bbfa0f8fcbf836d86cb348dbd",
+    "t05_clean_i2.json": "d32d9e843f4d811d2c05764273aba5d93cb213afcd137e56d0953f4f31edae25",
+    "t05_motion_blur_i1.json": "5d2ee96b7a053b00d963e7871f28c7a5f8fbf0639de6f117e9b8d7219b8805f7",
+    "t05_light_asset_i1.json": "c93276badf0a4ef42788f1e4867d7e9692df2518e533f372c1ecb00d94f982a4",
+    "t05_gaussian_blur_i1.json": "e4fa30464f6b5efaf389758a7d006a449fd9c4ce64e23ff20ae686814ac60067",
+    "t06_clean_i2.json": "5844ed981d79427f74502e5280f984d66c16f7575ad146a850799fc459040181",
+    "t05_scene_texture_i1.json": "9ec510beca1d88492a45b02a74f203def8de3d61ae92b4880f4921ae31f0d167",
+    "t06_gaussian_blur_i1.json": "52e422e9ffe6711e751e36530df5d628fbca514febef12fed3718d0d2e746f16",
+    "t06_zoom_blur_i1.json": "82670080daee346fb8d06de3d5c0b4f7e40b3fa9df505366453dfcf578fccdf2",
+    "t06_scene_texture_i1.json": "9523eab49606d132ec6772952b1da1fbfd112b90a8f202fd7fe32e18738984e3",
+    "t06_light_asset_i1.json": "d591f1223f7c8a16685e274ee5a4138a1d9c8c272277c44c67b0994fb8e0f010",
+    "t07_clean_i2.json": "b674c11092d481ec3153837a5b9dd9b713b33fddf91ba1090dbb509def89ae98",
+    "t07_light_asset_i1.json": "94f481ccf0e4d7cc46befa8f010291cabbefbdcc698ee545b5d0e4950a1ee509",
+    "t07_scene_texture_i1.json": "c7cc967ac3266a6d1a11039a0c6971c94f7277db0d64508f8a0980c28900ff75",
+    "t07_fog_i1.json": "237b388dbac3cad7c3b11d4710815135eb09a1e898caf0547a99ca8f256bb29f",
+    "t08_light_asset_i1.json": "1051f492014d574cea0a29c7cece4e154972f45abc4b988e0d15323531aae038",
+    "t07_zoom_blur_i1.json": "272bea8eaedebce5e7d6a71f792764ec9d8e411cece7160eceb861f62ffe9dbf",
+    "t08_glass_blur_i1.json": "70ff97cac10c06287c59547760bfcda9ec00cee591ff951d5cf2c121c383cd9c",
+    "t08_clean_i2.json": "a2be998ad5d31c0f57de14efca311d44c46064b69ebd3e495c094467f22a19c5",
+    "t08_fog_i1.json": "8e19de09d0658bd952630f8202482097818b500e3bd920a60027967e53394810",
+    "t09_motion_blur_i1.json": "72286d8080d1ea390b54e339b8f28645c48dfee3c2604b75423da74805fb2aac",
+    "t09_glass_blur_i1.json": "7b705bf8a4db40e1ad9a77cf2947342fb985cd3549d0b8c7fb23bcc48ff553f1",
+    "t09_clean_i2.json": "b189557fb3635e5ea895af2a8a39252a167973ed205706b9048ad771f9f3a170"
+  }
+}
