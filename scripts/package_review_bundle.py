@@ -12,8 +12,8 @@ REPORTS={
  'docs/CORP_MAIN_TABLE_V2.md','docs/PHASE4_CLOSEOUT.md','docs/PHASE4_CLOSEOUT_CAMPAIGN_20261201.md',
  'docs/PHASE4_SOH_SPATIAL_COMPLETE.md','docs/PHASE4_SOH_BETA_CLOSEDLOOP.md','docs/PHASE4_SOH_OBJECT_TRANSFER.md',
  'docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md','docs/SMOLVLA_ACTMAD_BASELINE_V1.md','docs/DELIVERY_GUIDE.md',
- 'docs/LEGACY_EVIDENCE_STORAGE.md','docs/SOH_TEMPORAL_GATE_V1.md','docs/SOH_TEMPORAL_GATE_PROTOCOL_V1.md'}
-DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/')
+ 'docs/LEGACY_EVIDENCE_STORAGE.md','docs/SOH_TEMPORAL_GATE_V1.md','docs/SOH_TEMPORAL_GATE_PROTOCOL_V1.md','docs/SOH_STATEFIX_V1.md','docs/SOH_STATEFIX_PROTOCOL_V1.md','docs/SOH_STATEFIX_STAGE_REVIEW.md'}
+DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/')
 
 def choose(path,profile):
  report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
