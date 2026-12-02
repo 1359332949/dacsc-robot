@@ -24,6 +24,32 @@ def soh_hash(m):
  for k,v in m.state_dict().items():h.update(k.encode());h.update(v.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes())
  return h.hexdigest()
 
+def augmentation_check():
+ from unittest.mock import patch
+ x=torch.ones(1,3,256,256,device='cuda');kernel=train._gaussian_kernel(15,4.,x.device,x.dtype)[None,None]
+ y=F.conv2d(x,kernel.expand(3,1,15,15),padding=7,groups=3)
+ original_randint=torch.randint;original_randn=torch.randn;original_grid=F.grid_sample;calls=[]
+ def force_mode(low,high,size,**kw):
+  if low==0 and high==6 and size==(1,):return torch.tensor([4],device=kw.get('device'))
+  return original_randint(low,high,size,**kw)
+ def zero_displacement(*shape,**kw):return torch.zeros(*shape,device=kw.get('device'),dtype=kw.get('dtype'))
+ def record_grid(*args,**kw):calls.append(dict(align_corners=kw.get('align_corners'),mode=kw.get('mode')));return original_grid(*args,**kw)
+ gen=torch.Generator(device='cuda').manual_seed(0)
+ with patch.object(torch,'randint',new=force_mode),patch.object(torch,'randn',new=zero_displacement),patch.object(F,'grid_sample',new=record_grid):
+  production=train.generic_perturb(x,gen,6)
+ assert len(calls)==1 and calls[0]['align_corners'] is True
+ assert float((production-x).abs().max())<1e-5
+ axis=torch.linspace(-1,1,256,device='cuda');yy,xx=torch.meshgrid(axis,axis,indexing='ij');grid=torch.stack([xx,yy],-1)[None]
+ negative=original_grid(x,grid,align_corners=False,mode='bilinear')
+ result=dict(gaussian_white_input=dict(center=float(y[0,0,128,128]),edge=float(y[0,0,0,128]),corner=float(y[0,0,0,0])),
+ production_zero_displacement=dict(captured_calls=calls,max_abs_from_identity=float((production-x).abs().max()),corner=float(production[0,0,0,0]),no_grid_alignment_bug=True),
+ negative_control_only=dict(align_corners=False,corner=float(negative[0,0,0,0]),not_production=True),
+ correction='Previous manual audit incorrectly used align_corners=False;that production-bug claim is withdrawn. Production uses True and matching linspace grid.')
+ write('augmentation_contract.json',result)
+ if (OUT/'summary.json').exists():
+  summary=json.loads((OUT/'summary.json').read_text());summary['augmentations']=result;write('summary.json',summary)
+ print('PRODUCTION_AUGMENTATION_RECHECK',json.dumps(result),flush=True)
+
 def main():
  began=time.monotonic();actor=load_actor();model=actor._model;vision=model.model.vlm_with_expert.vlm.model.vision_model;original_hash=param_hash(model)
  image_checks=[];hf_all=[];first_hf=[];selected={};counts=[]
@@ -65,12 +91,7 @@ def main():
   result=json.loads((OUT/'summary.json').read_text());result['hf3']=json.loads((OUT/'hf3_probe.json').read_text());write('summary.json',result)
   assert param_hash(model)==original_hash
   print('HF_FULL_SOURCE_RECHECK_COMPLETE',json.dumps(hf_summary),flush=True);return
- # Synthetic boundary-contract probes; do not change production augmentation.
- x=torch.ones(1,3,256,256,device='cuda');kernel=train._gaussian_kernel(15,4.,x.device,x.dtype)[None,None]
- y=F.conv2d(x,kernel.expand(3,1,15,15),padding=7,groups=3)
- axis=torch.linspace(-1,1,256,device='cuda');yy,xx=torch.meshgrid(axis,axis,indexing='ij');grid=torch.stack([xx,yy],-1)[None]
- zero_jitter=F.grid_sample(x,grid,align_corners=False,mode='bilinear')
- write('augmentation_contract.json',dict(gaussian_white_input=dict(center=float(y[0,0,128,128]),edge=float(y[0,0,0,128]),corner=float(y[0,0,0,0]),interpretation='Zero padding creates edge darkening, not a wholly black seven-pixel output border.'),zero_displacement_grid=dict(max_abs_from_identity=float((zero_jitter-x).abs().max()),corner=float(zero_jitter[0,0,0,0]),interpretation='linspace(-1,1) identity grid is inconsistent with align_corners=False; even zero displacement is not identity.')))
+ augmentation_check()
  rows=[]
  for epoch in (1,15,30):
   path=ROOT/f'runs/soh_statefix_v1/soh_statefix_epoch{epoch}.pt';soh=source.load_soh(path).requires_grad_(True);params=list(soh.parameters());before=soh_hash(soh)
@@ -108,4 +129,7 @@ def main():
  assert param_hash(model)==original_hash
  write('summary.json',dict(images=json.loads((OUT/'image_contract.json').read_text()),hf3=json.loads((OUT/'hf3_probe.json').read_text()),gradients=json.loads((OUT/'gradient_probe.json').read_text()),augmentations=json.loads((OUT/'augmentation_contract.json').read_text()),old_logged_scalar_losses=log,statefix_last_epoch_loss=dict(min=min(losses),max=max(losses),ratio=max(losses)/min(losses)),source_frame_weight=dict(task2_and5_frames=64,total=214,fraction=64/214,reference_uniform_task_fraction=.2,historical_calibration_outcomes=source_outcomes,limitation='Cached training trajectories do not preserve terminal outcome labels;failed final rollout does not make all earlier clean features erroneous.'),all_backbone_weights_unchanged=True,seconds=time.monotonic()-began))
  print('AUDIT_COMPLETE',round(time.monotonic()-began,1),flush=True)
-if __name__=='__main__':torch.set_num_threads(1);main()
+if __name__=='__main__':
+ torch.set_num_threads(1)
+ if '--augmentation-only' in sys.argv:augmentation_check()
+ else:main()

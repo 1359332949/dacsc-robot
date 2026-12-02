@@ -39,7 +39,7 @@ These ratios compare768-dimensional mean-vector distances with within-source RMS
 
 For a constant-white256x256image,Gaussian kernel15/sigma4 with zero padding produces center~1.000,edge~0.553,corner~0.306. The edge darkening is real;the output does not contain an entirely black7pixel-wide frame.
 
-An additional definite coordinate-grid detail was found:mode4 constructs a linspace[-1,1] grid but uses `grid_sample(...align_corners=False)` with default zero padding. Even when displacement is zero,this is not an identity sampling grid. Constant-white input has corner0.25 and maximum absolute error0.75. This is more specific than saying coordinate jitter is weak. A future boundary/grid fix should be isolated and tested;it has not been applied here and has no measured rollout effect yet.
+CORRECTION:the earlier manual audit incorrectly used `align_corners=False`;production actually uses `align_corners=True` with a matching linspace[-1,1] grid. The claim of a production coordinate-grid bug is withdrawn. A new test calls the production `generic_perturb` directly,forcing mode4 and zero displacement while recording the actual grid_sample kwargs. It confirms True and a white-input corner1. The corner0.25 result is retained only as an intentionally mismatched negative control. No production augmentation code was changed.
 
 ## Source weighting,perturbations and reproducibility
 
@@ -55,7 +55,7 @@ Statefix final214loss values span0.038932–1.414727,ratio36.34. Different sourc
 
 1. Preserve corrected training state normalization. The retained subspace state path still bypasses it;repairing that path alone is a defensible next contract comparison,using the same saved214inputs and leaving Flow sampling unchanged.
 2. Teacher-integrated x_t versus initial Gaussian at intermediate t is a separate surrogate-objective comparison. Do not combine it with subspace changes and call that one variable.
-3. Augmentation boundary/grid behavior has direct numerical tests; any fix is another isolated training change.
+3. Gaussian zero-padding edge darkening is measured. The claimed mode4 grid bug was an audit error and is withdrawn;no grid correction is warranted in production.
 4. hf3 centering,identity weighting/Clean action identity,task weighting,bilateral-mode scheduling and gradient accumulation remain design hypotheses. No automatic winner or promised success gain is inferred from this audit.
 
 No new training or scored rollout was started.

@@ -2,12 +2,23 @@
   "gaussian_white_input": {
     "center": 0.9999997615814209,
     "edge": 0.5530577301979065,
-    "corner": 0.30587273836135864,
-    "interpretation": "Zero padding creates edge darkening, not a wholly black seven-pixel output border."
+    "corner": 0.30587273836135864
   },
-  "zero_displacement_grid": {
-    "max_abs_from_identity": 0.75,
+  "production_zero_displacement": {
+    "captured_calls": [
+      {
+        "align_corners": true,
+        "mode": "bilinear"
+      }
+    ],
+    "max_abs_from_identity": 0.0,
+    "corner": 1.0,
+    "no_grid_alignment_bug": true
+  },
+  "negative_control_only": {
+    "align_corners": false,
     "corner": 0.25,
-    "interpretation": "linspace(-1,1) identity grid is inconsistent with align_corners=False; even zero displacement is not identity."
-  }
+    "not_production": true
+  },
+  "correction": "Previous manual audit incorrectly used align_corners=False;that production-bug claim is withdrawn. Production uses True and matching linspace grid."
 }
