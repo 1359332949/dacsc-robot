@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "arm": "old_soh",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "old_soh",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "old_soh",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "old_soh",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "statefix_soh",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "statefix_soh",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "statefix_soh",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "statefix_soh",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    }
+  ],
+  "weights_unchanged": true,
+  "old_sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+  "new_sha256": "871569bfd2e96522f47e5d18dcd9fb1a35354f6275b1ccfe2cdade5064b04044"
+}
