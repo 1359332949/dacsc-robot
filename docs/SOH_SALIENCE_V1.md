@@ -9,3 +9,7 @@ Completed: all214source frames,2views,1024patches,4probes/frame. Salience weight
 Uniform-weight check: complete feature loss difference0;input-gradient maximum absolute difference1.8189894035458565e-12.
 
 The initially announced1.5–2.5hour completion estimate no longer applies. A diagnostic is comparing the original cached collector, including native-input checks, with the new replay wrapper. Do not bypass the guard or publish historical28/50as a contemporary matched baseline.
+
+## Recovery
+
+The completed original-collector diagnostic also failed exact historical epoch1 reproduction (all immutable subspace buffers match;learned tensors differ). Its first diagnostic-only reduction over an empty buffer was fixed. No evidence identifies a unique historical random-state or numerical cause. See SOH_SALIENCE_MATCHED_PROTOCOL_V2.md:the repaired study saves a shared initialization and verifies all fresh training streams;it retains historical871 as a fourth contemporary evaluation reference. Failed-v1 artifacts are preserved.
