@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "pairs": 50,
+  "episodes": 200,
+  "source_frames": 214,
+  "matched_training_updates_per_arm": 6420,
+  "same_serialized_initial_weights": true,
+  "same_all_training_inputs": true,
+  "raw_audit": {
+    "status": "PASS",
+    "replans": 33389,
+    "same_input_rejected_exact_checks": 4236,
+    "parameter_versions": "asserted inside code-hash-locked rollout and per-arm backbone hash checks"
+  },
+  "historical_checkpoint_is_reference_only": true
+}

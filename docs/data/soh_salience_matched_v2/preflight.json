@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "arm": "matched_unweighted",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "matched_unweighted",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "matched_unweighted",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "matched_unweighted",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "salience_soh",
+      "group": "Clean",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "salience_soh",
+      "group": "Clean",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    },
+    {
+      "arm": "salience_soh",
+      "group": "Sensor",
+      "accept": false,
+      "finite": true,
+      "reject_exact": true
+    },
+    {
+      "arm": "salience_soh",
+      "group": "Sensor",
+      "accept": true,
+      "finite": true,
+      "reject_exact": false
+    }
+  ],
+  "weights_unchanged": true,
+  "old_sha256": "35cc5ae20f32949e14def6736e3f8d0159c3bbb337e5e2dd6ffd5cfd29624738",
+  "new_sha256": "12486af1e8da75845bf37b771cd581f4a752a179bb4c305afe254b5644db3498"
+}

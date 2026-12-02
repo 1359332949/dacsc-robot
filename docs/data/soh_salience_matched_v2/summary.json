@@ -1,0 +1,2430 @@
+{
+  "pairs": 50,
+  "episodes": 200,
+  "tables": {
+    "Total50": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 50,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 27,
+        "success": 23,
+        "rescued": 3,
+        "harmed": 7,
+        "net": -4,
+        "delta_pp": -8.0,
+        "p": 0.34375,
+        "task_cluster95_pp": [
+          -20.0,
+          6.0
+        ],
+        "gate": {
+          "accepted": 5768,
+          "replans": 8570,
+          "rate": 0.6730455075845975,
+          "first_accepted": 29,
+          "episodes_ever": 42,
+          "episodes_later_trigger_only": 13
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 50,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 24,
+        "success": 23,
+        "rescued": 4,
+        "harmed": 5,
+        "net": -1,
+        "delta_pp": -2.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -8.0,
+          4.0
+        ],
+        "gate": {
+          "accepted": 5768,
+          "replans": 8570,
+          "rate": 0.6730455075845975,
+          "first_accepted": 29,
+          "episodes_ever": 42,
+          "episodes_later_trigger_only": 13
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 50,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 24,
+        "success": 27,
+        "rescued": 6,
+        "harmed": 3,
+        "net": 3,
+        "delta_pp": 6.0,
+        "p": 0.5078125,
+        "task_cluster95_pp": [
+          -4.0,
+          16.0
+        ],
+        "gate": {
+          "accepted": 5508,
+          "replans": 8340,
+          "rate": 0.660431654676259,
+          "first_accepted": 29,
+          "episodes_ever": 42,
+          "episodes_later_trigger_only": 13
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 50,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 24,
+        "success": 28,
+        "rescued": 6,
+        "harmed": 2,
+        "net": 4,
+        "delta_pp": 8.0,
+        "p": 0.2890625,
+        "task_cluster95_pp": [
+          0.0,
+          16.0
+        ],
+        "gate": {
+          "accepted": 5520,
+          "replans": 8078,
+          "rate": 0.6833374597672691,
+          "first_accepted": 29,
+          "episodes_ever": 42,
+          "episodes_later_trigger_only": 13
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 50,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 28,
+        "success": 23,
+        "rescued": 0,
+        "harmed": 5,
+        "net": -5,
+        "delta_pp": -10.0,
+        "p": 0.0625,
+        "task_cluster95_pp": [
+          -18.0,
+          -2.0
+        ],
+        "gate": {
+          "accepted": 5768,
+          "replans": 8570,
+          "rate": 0.6730455075845975,
+          "first_accepted": 29,
+          "episodes_ever": 42,
+          "episodes_later_trigger_only": 13
+        }
+      }
+    },
+    "Clean": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 10,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 66,
+          "replans": 1310,
+          "rate": 0.050381679389312976,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 66,
+          "replans": 1310,
+          "rate": 0.050381679389312976,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 63,
+          "replans": 1308,
+          "rate": 0.0481651376146789,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 64,
+          "replans": 1309,
+          "rate": 0.04889228418640183,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 10,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 66,
+          "replans": 1310,
+          "rate": 0.050381679389312976,
+          "first_accepted": 0,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 4
+        }
+      }
+    },
+    "Lighting": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 10,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 6,
+        "success": 6,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -30.0,
+          30.0
+        ],
+        "gate": {
+          "accepted": 236,
+          "replans": 1537,
+          "rate": 0.15354586857514638,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -20.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -50.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 236,
+          "replans": 1537,
+          "rate": 0.15354586857514638,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -20.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -50.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 276,
+          "replans": 1614,
+          "rate": 0.17100371747211895,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 8,
+        "success": 8,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 259,
+          "replans": 1319,
+          "rate": 0.19636087945413191,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 10,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -20.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -50.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 236,
+          "replans": 1537,
+          "rate": 0.15354586857514638,
+          "first_accepted": 0,
+          "episodes_ever": 8,
+          "episodes_later_trigger_only": 8
+        }
+      }
+    },
+    "Background": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 10,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 5,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -20.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -50.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 1689,
+          "replans": 1924,
+          "rate": 0.8778586278586279,
+          "first_accepted": 9,
+          "episodes_ever": 10,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 4,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -10.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -30.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 1689,
+          "replans": 1924,
+          "rate": 0.8778586278586279,
+          "first_accepted": 9,
+          "episodes_ever": 10,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 4,
+        "success": 5,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 10.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          30.0
+        ],
+        "gate": {
+          "accepted": 1619,
+          "replans": 1851,
+          "rate": 0.8746623446785521,
+          "first_accepted": 9,
+          "episodes_ever": 10,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 10,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 4,
+        "success": 4,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -30.0,
+          30.0
+        ],
+        "gate": {
+          "accepted": 1676,
+          "replans": 1912,
+          "rate": 0.8765690376569037,
+          "first_accepted": 9,
+          "episodes_ever": 10,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 10,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 4,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -10.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -30.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 1689,
+          "replans": 1924,
+          "rate": 0.8778586278586279,
+          "first_accepted": 9,
+          "episodes_ever": 10,
+          "episodes_later_trigger_only": 1
+        }
+      }
+    },
+    "Sensor": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 20,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 2,
+        "harmed": 4,
+        "net": -2,
+        "delta_pp": -10.0,
+        "p": 0.6875,
+        "task_cluster95_pp": [
+          -30.0,
+          10.0
+        ],
+        "gate": {
+          "accepted": 3777,
+          "replans": 3799,
+          "rate": 0.9942090023690445,
+          "first_accepted": 20,
+          "episodes_ever": 20,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 20,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 4,
+        "success": 6,
+        "rescued": 4,
+        "harmed": 2,
+        "net": 2,
+        "delta_pp": 10.0,
+        "p": 0.6875,
+        "task_cluster95_pp": [
+          0.0,
+          25.0
+        ],
+        "gate": {
+          "accepted": 3777,
+          "replans": 3799,
+          "rate": 0.9942090023690445,
+          "first_accepted": 20,
+          "episodes_ever": 20,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 20,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 4,
+        "success": 8,
+        "rescued": 5,
+        "harmed": 1,
+        "net": 4,
+        "delta_pp": 20.0,
+        "p": 0.21875,
+        "task_cluster95_pp": [
+          5.0,
+          35.0
+        ],
+        "gate": {
+          "accepted": 3550,
+          "replans": 3567,
+          "rate": 0.9952340902719372,
+          "first_accepted": 20,
+          "episodes_ever": 20,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 20,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 4,
+        "success": 8,
+        "rescued": 5,
+        "harmed": 1,
+        "net": 4,
+        "delta_pp": 20.0,
+        "p": 0.21875,
+        "task_cluster95_pp": [
+          5.0,
+          35.0
+        ],
+        "gate": {
+          "accepted": 3521,
+          "replans": 3538,
+          "rate": 0.9951950254381006,
+          "first_accepted": 20,
+          "episodes_ever": 20,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 20,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 8,
+        "success": 6,
+        "rescued": 0,
+        "harmed": 2,
+        "net": -2,
+        "delta_pp": -10.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          -25.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 3777,
+          "replans": 3799,
+          "rate": 0.9942090023690445,
+          "first_accepted": 20,
+          "episodes_ever": 20,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "fog": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 4,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 539,
+          "replans": 547,
+          "rate": 0.9853747714808044,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 539,
+          "replans": 547,
+          "rate": 0.9853747714808044,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 512,
+          "replans": 519,
+          "rate": 0.9865125240847784,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 3,
+        "success": 4,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 423,
+          "replans": 426,
+          "rate": 0.9929577464788732,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 4,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 4,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 539,
+          "replans": 547,
+          "rate": 0.9853747714808044,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "gaussian_blur": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 4,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 792,
+          "replans": 792,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 779,
+          "replans": 779,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 4,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "glass_blur": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 4,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 1,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 783,
+          "replans": 783,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 783,
+          "replans": 783,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 797,
+          "replans": 797,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 0,
+        "success": 1,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          75.0
+        ],
+        "gate": {
+          "accepted": 794,
+          "replans": 794,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 4,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 783,
+          "replans": 783,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "motion_blur": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 4,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 3,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -25.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -75.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 695,
+          "replans": 709,
+          "rate": 0.9802538787023978,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 0,
+        "success": 2,
+        "rescued": 2,
+        "harmed": 0,
+        "net": 2,
+        "delta_pp": 50.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          0.0,
+          100.0
+        ],
+        "gate": {
+          "accepted": 695,
+          "replans": 709,
+          "rate": 0.9802538787023978,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 0,
+        "success": 3,
+        "rescued": 3,
+        "harmed": 0,
+        "net": 3,
+        "delta_pp": 75.0,
+        "p": 0.25,
+        "task_cluster95_pp": [
+          25.0,
+          100.0
+        ],
+        "gate": {
+          "accepted": 569,
+          "replans": 579,
+          "rate": 0.9827288428324698,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 0,
+        "success": 2,
+        "rescued": 2,
+        "harmed": 0,
+        "net": 2,
+        "delta_pp": 50.0,
+        "p": 0.5,
+        "task_cluster95_pp": [
+          0.0,
+          100.0
+        ],
+        "gate": {
+          "accepted": 645,
+          "replans": 659,
+          "rate": 0.9787556904400607,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 4,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 2,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 695,
+          "replans": 709,
+          "rate": 0.9802538787023978,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "scene_texture": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 5,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 3,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -60.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 810,
+          "replans": 930,
+          "rate": 0.8709677419354839,
+          "first_accepted": 4,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 3,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -60.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 810,
+          "replans": 930,
+          "rate": 0.8709677419354839,
+          "first_accepted": 4,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 3,
+        "success": 3,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 755,
+          "replans": 877,
+          "rate": 0.8608893956670467,
+          "first_accepted": 4,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 3,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -60.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 806,
+          "replans": 935,
+          "rate": 0.8620320855614974,
+          "first_accepted": 4,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 1
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 5,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 2,
+        "success": 2,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 810,
+          "replans": 930,
+          "rate": 0.8709677419354839,
+          "first_accepted": 4,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 1
+        }
+      }
+    },
+    "table_texture": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 5,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 2,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -60.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 879,
+          "replans": 994,
+          "rate": 0.8843058350100603,
+          "first_accepted": 5,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 1,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 879,
+          "replans": 994,
+          "rate": 0.8843058350100603,
+          "first_accepted": 5,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 1,
+        "success": 2,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          60.0
+        ],
+        "gate": {
+          "accepted": 864,
+          "replans": 974,
+          "rate": 0.8870636550308009,
+          "first_accepted": 5,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 5,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 1,
+        "success": 2,
+        "rescued": 1,
+        "harmed": 0,
+        "net": 1,
+        "delta_pp": 20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          60.0
+        ],
+        "gate": {
+          "accepted": 870,
+          "replans": 977,
+          "rate": 0.8904810644831116,
+          "first_accepted": 5,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 5,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 2,
+        "success": 1,
+        "rescued": 0,
+        "harmed": 1,
+        "net": -1,
+        "delta_pp": -20.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          -60.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 879,
+          "replans": 994,
+          "rate": 0.8843058350100603,
+          "first_accepted": 5,
+          "episodes_ever": 5,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    },
+    "zoom_blur": {
+      "salience_soh_vs_matched_unweighted": {
+        "n": 4,
+        "reference": "matched_unweighted",
+        "arm": "salience_soh",
+        "reference_success": 0,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "salience_soh",
+        "reference_success": 0,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "matched_unweighted_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "matched_unweighted",
+        "reference_success": 0,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "historical_statefix_vs_frozen": {
+        "n": 4,
+        "reference": "frozen",
+        "arm": "historical_statefix",
+        "reference_success": 0,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      },
+      "salience_soh_vs_historical_statefix": {
+        "n": 4,
+        "reference": "historical_statefix",
+        "arm": "salience_soh",
+        "reference_success": 0,
+        "success": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "net": 0,
+        "delta_pp": 0.0,
+        "p": 1.0,
+        "task_cluster95_pp": [
+          0.0,
+          0.0
+        ],
+        "gate": {
+          "accepted": 880,
+          "replans": 880,
+          "rate": 1.0,
+          "first_accepted": 4,
+          "episodes_ever": 4,
+          "episodes_later_trigger_only": 0
+        }
+      }
+    }
+  },
+  "manifest": {
+    "cases": [
+      {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_gaussian_blur_i1",
+        "group": "Sensor",
+        "subgroup": "gaussian_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "ed5cf38905f9db5484277efc8cb25b2e24b2acf0d1e3108ef7a0bdd0c5c91855",
+        "dev_case_id": "6b142b87741e2537ff1f11b4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_120",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_120.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "58682765adb0a091114a861647a433beed4f06020a0ed0300d3fe93b58eb5faf",
+        "scored": true
+      },
+      {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_table_texture_i1",
+        "group": "Background",
+        "subgroup": "table_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_table_12.bddl",
+        "bddl_sha256": "d7990d85e6ca77eec5b023d0833aa1a81f3d745cfc49ec3bbeb21ff044c6062e",
+        "dev_case_id": "1f80bb87b8b30a1a90c033fb",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CarbonFiber001_GLOSS_6K",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop250/tabletop_table_CarbonFiber001_GLOSS_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "39e28fbec63d44b2336d336962b0623f2ba6d284ab0e69a1934c04100d9495e8",
+        "scored": true
+      },
+      {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_gaussian_blur_i1",
+        "group": "Sensor",
+        "subgroup": "gaussian_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_zoom_blur_i1",
+        "group": "Sensor",
+        "subgroup": "zoom_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "76e44f8cfcf7984ae5aff7dd00e82c4ab2e7a6e83a1f3cef0cb434c12194747d",
+        "dev_case_id": "48c5f5e426f8006a5c08d586",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_300",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_300.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "b2d06d8bb53167eac79bbd140fe8eb300eb722f84394faf0093cc54395716bff",
+        "scored": true
+      },
+      {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_table_texture_i1",
+        "group": "Background",
+        "subgroup": "table_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_table_9.bddl",
+        "bddl_sha256": "424c5234cbfb3af1af85bbd625fad1591c380ffbc971353eab4047fa0570b51f",
+        "dev_case_id": "59e33e7a354085f721bae4a6",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricLeatherBlack001_REFL_6K",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop250/tabletop_table_FabricLeatherBlack001_REFL_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "1db86f7012cd89c193d03e9b06aea30199d047f82cb4efbdfaf7a873201c733e",
+        "scored": true
+      },
+      {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_zoom_blur_i1",
+        "group": "Sensor",
+        "subgroup": "zoom_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_fog_i1",
+        "group": "Sensor",
+        "subgroup": "fog",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+        "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+        "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b",
+        "scored": true
+      },
+      {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_table_texture_i1",
+        "group": "Background",
+        "subgroup": "table_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_table_5.bddl",
+        "bddl_sha256": "98743f3aceacf7ed935a4406c1799ae30dfcde5c1acd52c06d9cbb711ee3a015",
+        "dev_case_id": "0148badb05249d5c6f02efea",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricLinen001_REFL_6K",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop250/tabletop_table_FabricLinen001_REFL_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "42e16f4330fd8036df3d9e148bb3ee3e7e1ee5a8a57164baa92f3378c50efe3b",
+        "scored": true
+      },
+      {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_fog_i1",
+        "group": "Sensor",
+        "subgroup": "fog",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_glass_blur_i1",
+        "group": "Sensor",
+        "subgroup": "glass_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_21.bddl",
+        "bddl_sha256": "6d461011524d86653baf392253cd9f3b3a1b20d60d316ebea5d4c4aad751d346",
+        "dev_case_id": "c03e1a782928638880efb08d",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_455",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_455.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "becf7a10e2c69a9ca3c40886632bde0c1dc2bc0456c68718d8b0bb169dd5a568",
+        "scored": true
+      },
+      {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_table_texture_i1",
+        "group": "Background",
+        "subgroup": "table_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_table_11.bddl",
+        "bddl_sha256": "7aa14622e482c4f9a88e11c22637ece309d6708db3cb2138e6c01a18686de9da",
+        "dev_case_id": "e67548ff2cbebe1ca8a7b35e",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricWeaveRug001_GLOSS_6K",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop250/tabletop_table_FabricWeaveRug001_GLOSS_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "f59e8887bec5d921e4afdde79e99dd6ae70e6bea7bac28f5762dfa929161e1f4",
+        "scored": true
+      },
+      {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_glass_blur_i1",
+        "group": "Sensor",
+        "subgroup": "glass_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12.bddl",
+        "bddl_sha256": "3d695605a5143a606fa2557f3a613e25e967161931dd49fc11df2678effbbeeb",
+        "dev_case_id": "734d3d4af8d6b04b33187f95",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_401",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_401.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "1d453b5acf5b20746f8eed09ff3ed4e1db8b42acb5f5a7fc2e4180172e31cdc8",
+        "scored": true
+      },
+      {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_scene_texture_i1",
+        "group": "Background",
+        "subgroup": "scene_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_tb_1.bddl",
+        "bddl_sha256": "b52e3befa52d1556c3d16b76567cac4571145c82d7b3ef84f055e544aedddf57",
+        "dev_case_id": "c71fb60309bb3abd27edef73",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_Cobblestone01_COL_VAR2_6K_Wall_dark_gray_plaster",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop_table_Cobblestone01_COL_VAR2_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "dark-gray-plaster"
+          }
+        },
+        "scene_sha256": "d613eb39c9695a9d1144081425f70f54cd5cb639826e22afc9c3cac0fa33469e",
+        "scored": true
+      },
+      {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_gaussian_blur_i1",
+        "group": "Sensor",
+        "subgroup": "gaussian_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_15.bddl",
+        "bddl_sha256": "ea3b1f7a75d638cbaf972d9403c0df3b625e3f29a839d6f668829c5f64b0d085",
+        "dev_case_id": "36f206329f1c1c5275cdfc66",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_224",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_224.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "76509dafbce5ef6e16cd56969e3eebdc0a67184b255cfdccdf43a6e6f9a828af",
+        "scored": true
+      },
+      {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_scene_texture_i1",
+        "group": "Background",
+        "subgroup": "scene_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_tb_17.bddl",
+        "bddl_sha256": "386873311c415dc41f09f2e5dbdbdb166eb943c031ea36304ef7682abd871275",
+        "dev_case_id": "19e130adbbfed3d5a48b12a8",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CliffDesert006_DISP_VAR1_HIRES_Wall_gray",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "gray"
+          }
+        },
+        "scene_sha256": "cda7cc4006aaa55c6c2113f546bcdc5fd491f1c1e7bddab67d4e36c8af1ff860",
+        "scored": true
+      },
+      {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_gaussian_blur_i1",
+        "group": "Sensor",
+        "subgroup": "gaussian_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_zoom_blur_i1",
+        "group": "Sensor",
+        "subgroup": "zoom_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_26.bddl",
+        "bddl_sha256": "e3e2d76e5325d2851d48a9adadc46cb7f4bd2427eadf5e63cb3d71bc95dfeaf7",
+        "dev_case_id": "32c1ebe6e4d6cb178bfb0a0b",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_144",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_144.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "13281d01c93cd95e048c8f1fbd61576d6e22c474dde70d4ae7b854a82522359a",
+        "scored": true
+      },
+      {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_scene_texture_i1",
+        "group": "Background",
+        "subgroup": "scene_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_tb_2.bddl",
+        "bddl_sha256": "7acd3853dd268da050b1ba73e563a220f206e1920bd55fee795f3df1314c144c",
+        "dev_case_id": "34f60c2ad49319e81d18c70b",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_Bricks02_NRM_6K_Wall_gray_ceramic",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop_table_Bricks02_NRM_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "gray-ceramic"
+          }
+        },
+        "scene_sha256": "44a4402106f156d3e766c0f895b2d9a0ce3a0bec2b9f32120681088205962326",
+        "scored": true
+      },
+      {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_zoom_blur_i1",
+        "group": "Sensor",
+        "subgroup": "zoom_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_fog_i1",
+        "group": "Sensor",
+        "subgroup": "fog",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_37.bddl",
+        "bddl_sha256": "82a8e7f0b2fa89a14546a4218caa6781812705dbfb6cf314e7161e0b3381cfa2",
+        "dev_case_id": "58374a4e57b5316b75daa5a8",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_514",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_514.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "ad5902b0fefe5081c835d6d7588a7a0ac4a53a31f6365efd795f0176513dee7f",
+        "scored": true
+      },
+      {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_scene_texture_i1",
+        "group": "Background",
+        "subgroup": "scene_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_tb_20.bddl",
+        "bddl_sha256": "deb9a336c9a0d70a124227dedadd551e6b892a8bc00586fcd362d6eae187ad7a",
+        "dev_case_id": "451d4d5283da4bf94b611a95",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_WoodFine001_GLOSS_6K_Wall_light_blue",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop_table_WoodFine001_GLOSS_6K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-blue"
+          }
+        },
+        "scene_sha256": "bbc132df914a4b3ef64a985fd8403b2b2dd39265aad0f944f470627d5e9ada80",
+        "scored": true
+      },
+      {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_fog_i1",
+        "group": "Sensor",
+        "subgroup": "fog",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_glass_blur_i1",
+        "group": "Sensor",
+        "subgroup": "glass_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_11.bddl",
+        "bddl_sha256": "0d73085c5f5b39134d6a2d4136dd8e9bdf75c924f576b685b884eadbc9319918",
+        "dev_case_id": "4dfb95e2a8d148b52ea21f18",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_356",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_356.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "26d9f29ff24c8affac388910761116ea9f64bb9fcb2ed16a9bf84468e9266e7c",
+        "scored": true
+      },
+      {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_table_texture_i1",
+        "group": "Background",
+        "subgroup": "table_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_table_1.bddl",
+        "bddl_sha256": "8fd213a1fae415951129150053fb811401770a1ab1552ebd0f5fcc2a18cf4e4d",
+        "dev_case_id": "05f7d8f8b9e140d46dcbf95e",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricModeledWool001_REFL_3K",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop250/tabletop_table_FabricModeledWool001_REFL_3K.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "41a0e05d8eaff42575818087f8bc8ef067d535c60d2f210d0e3cdd37692b5f0e",
+        "scored": true
+      },
+      {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_glass_blur_i1",
+        "group": "Sensor",
+        "subgroup": "glass_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5.bddl",
+        "bddl_sha256": "7c8029a55c08beb91f0c409da213770b8c97f06e9aad0fc0121f5801a1de9ff4",
+        "dev_case_id": "83326bf78cf7e67f0fc7696c",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_170",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_170.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "4eba7d8c28aad2613108f80ee12745efd47680b6211e18e6fe35b2826105f36f",
+        "scored": true
+      },
+      {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_scene_texture_i1",
+        "group": "Background",
+        "subgroup": "scene_texture",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_tb_2.bddl",
+        "bddl_sha256": "ddd6a3de2ed1e95b58b0187813c488b8a86b428a72bd4b556d0be2fd6697e0de",
+        "dev_case_id": "127d45f4df2db7bc96805eba",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CliffDesert006_AO_HIRES_Wall_canvas",
+        "scene_settings": {
+          "scene_xml": "scenes/tabletop_table_CliffDesert006_AO_HIRES.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "canvas"
+          }
+        },
+        "scene_sha256": "dbab68c6cc518c7fa71d45ff7967a60e804d7cf5b95d64d0b97026721936bdec",
+        "scored": true
+      }
+    ],
+    "source_cache": {
+      "0": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+      "1": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30",
+      "2": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d",
+      "3": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae",
+      "4": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a",
+      "5": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b",
+      "6": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5",
+      "7": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2",
+      "8": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1",
+      "9": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee"
+    },
+    "basis_sha256": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+    "historical_sha256": "871569bfd2e96522f47e5d18dcd9fb1a35354f6275b1ccfe2cdade5064b04044",
+    "map_sha256": "18c40b0a8dedeead3fad83dc5a43bf2115f9674e620ac7cabaf240d88b8c1ad3",
+    "calib_sha256": "e573729434d6cdba404d887dc3f685d33b6c67fd6901cd487c512a18fa0ef606",
+    "gate_sha256": "4004de56f94edae4e2db8468f5fc3d4d80feb5021ce29ce5664925382e896d5f",
+    "code_sha256": {
+      "scripts/phase4_soh_salience_matched.py": "82d61fd919bec645c940edc5aadc6e514c816349e95dfeace64fae68a439b672",
+      "scripts/phase4_soh_salience.py": "eec26407bc877e1ee10a774c26c5fb2f497d68d2698d16e2697b1e5175c09b5c",
+      "scripts/phase4_soh_train.py": "ae14c143990da665a2826778a944bdcc64433d9d6b8dab82527e4d39a7497322",
+      "scripts/phase4_soh_statefix.py": "146814954e4e4c597c2d339715dec9f770c0ba49cd44d83d1bcb5db0c353b703",
+      "scripts/phase4_smolvla_actmad.py": "895990a6fe5f34b2f4ce1f86cc0b2f0e2484cb8d0c1a76b0dea9ef4add5af975",
+      "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+      "scripts/analyze_phase4_closeout_campaign.py": "e0a01bf918431f6439cfd501fec142f62f576ba9af73852dd6da62126e360442",
+      "dacsc/smolvla_soh.py": "f8abc27224704c3a82c3294484afd942e1f0b39a8d72b0f71b7110ae5e484c3e",
+      "scripts/audit_soh_salience_matched.py": "f3a9d06f2dfb78539bcd254a5b03f1d7878bc1c9ec9253c76bd56dfe9f681a73"
+    },
+    "protocol": {
+      "sole_method_variable": "spatial weighting of feature MSE and original whole-image cosine;production SOH unchanged",
+      "training": "2fresh matched arms:shared serialized initial state,214cached Spatial init0 frames,30epochs,6modes,rank16,bases8,AdamW1e-3,act1,id.5,seed0;historical77cd basis and Flow surrogate unchanged",
+      "rng": "restore shared training-start RNG after actor load;restore per-task archived source RNG;record every epoch shuffle,dual-camera perturbation pixels,Flow noise/time,and batch hash;must match between arms",
+      "evaluation": "50previously accessed Spatial Dev conditions,seed0,4contemporary arms,200episodes;Frozen,fresh unweighted,salience,historical871reference;K1,EMA0,nativeBF16/CPU,EGL,H50/E1/Euler10,max220",
+      "limitation": "historical871 initialization/order not archived;failed historical replay retained;primary causal comparison is fresh salience versus fresh unweighted,not historical871",
+      "scope": "source-only sensitivity proxy;not segmentation,no guaranteed latency or success benefit,no language1B"
+    }
+  },
+  "training_pair": {
+    "status": "PASS",
+    "same_serialized_initial_weights": true,
+    "same214source_inputs": true,
+    "same30shuffles": true,
+    "same6420perturbation_pairs_flow_noises_times": true,
+    "sole_change": "L_feat weighting"
+  },
+  "raw_sha256": {
+    "t09_light_asset_i1.json": "574a6861e4e4033dbc923d9347531376ba1c679e87b7a664a4df5e7209f0cd31",
+    "t00_light_asset_i1.json": "0d0929d0247485dad4c00e81629ddc8ea99a27fef2b249ddb0db29fbd24e0583",
+    "t09_scene_texture_i1.json": "0a99e0205b38188972628c302d8047b3058d7ec11c3e9f5f88700fabb8675865",
+    "t00_motion_blur_i1.json": "ca23b543f05d5aac22aba4ccf97458b61db19078243cf138f2c15af86878f0c5",
+    "t00_gaussian_blur_i1.json": "b0e811370475aef1ad0c372636b9da558ffb48941206c395a453c32a14aa99b1",
+    "t00_clean_i2.json": "8861658be54393615c1c4b6d1819c00c052d119b6eaeb7e73f20c36624de3009",
+    "t01_clean_i2.json": "0848b72da5fdaa11b46eba49cdb0845a39e6f7bf9b8de2b45f32771f9a8a613d",
+    "t09_glass_blur_i1.json": "484e96adf14fff62e51752dc91137a646b1ff06472b43bfdfbaeeb4a78363951",
+    "t01_gaussian_blur_i1.json": "77828029cbf12093e28977135094db9004a621e4e833c9300b1bdb2149b825f7",
+    "t00_table_texture_i1.json": "06b2b0cc454eea72edaec74265d334703ae24f2c2ea4b911a8308997f12ef0de",
+    "t01_zoom_blur_i1.json": "1066b61d7796320034a302c81cf40b9ba7208575c0e15f8ae5104954909e4f3f",
+    "t01_table_texture_i1.json": "a428c7c26e13eabf6362b0ad0fc7de4f640a0d6ce30424b32d5a869016243a13",
+    "t02_clean_i2.json": "595b85379eb6991c1a7ae5996ec4c598511204549b6f9c0ec7c63bd22d118a54",
+    "t01_light_asset_i1.json": "10430a5597798f17dbc3b2e7e1967537023eb61b093e17ad86423c4cab0437a0",
+    "t02_light_asset_i1.json": "2d26076e2ed9e80748182b199987185cf6241fc468ea88725196bd70c5050528",
+    "t02_fog_i1.json": "4c302647e51c24b9c3955c10367e302675064a719fa3c202d9d3f762ea1b1bb2",
+    "t02_table_texture_i1.json": "0320505db49af8b19c4d0cdab5e30bb68f9d97c4df41dc9522d676872d95bc76",
+    "t03_fog_i1.json": "c87b898ec53bfb0f95dc3f7c0e86a702d0da782184c3b525a9f4261f1a22104e",
+    "t02_zoom_blur_i1.json": "45a622e4cf4003f562965df93a299a06901e9e4acaa69fce3ff1827b85700216",
+    "t03_glass_blur_i1.json": "00e211ab553da2067ea63ad76e08b000f60965a0fed572c1ebd9fc50a1f6d114",
+    "t03_clean_i2.json": "b8f3d3d44cebd9847a00790b8aa2f5a41d33f656a6fd75f2111e70e2cb3c8ce0",
+    "t04_clean_i2.json": "119d421f6914bc533aea9e7d936807865598c8a630d0d8611fe934b691a3d033",
+    "t03_light_asset_i1.json": "0f2a317ffa872971e11623dc1d8c19ea35625097d13df434bac150396f4b5f17",
+    "t04_scene_texture_i1.json": "9422883f69c79aaaf5b7c9c251ba3af51025676942c00ceeec99e0f1b24176c4",
+    "t04_glass_blur_i1.json": "361c0f3aa00b72bb83e85ba85b765229c14d06efb3a9a9eaf74009c93eaac512",
+    "t03_table_texture_i1.json": "ebaedffb558f8b53260896333c56923d33089d8beceaa0483b4d172ba199c037",
+    "t04_light_asset_i1.json": "64f20cf33cfaff751c16877a7a5233e1d555b1b23b13dba3dd67ab794bb8777a",
+    "t04_motion_blur_i1.json": "4b80147d6578d072a7148e33cdce0277c92848cd8f4c4f884c3147a91ea02ae8",
+    "t05_light_asset_i1.json": "cb2e9ec49c1d7616e04f8f7cb2e1724f412f39cdc6b6e219b4567eb008e89384",
+    "t05_clean_i2.json": "1fa5490ceee371dbe1744b1571ba41a7c7ac877a659994a51fdd3a091e95828c",
+    "t05_gaussian_blur_i1.json": "d9e23c6c822fe8680d5a646707644a507d64817b22c1bf29416b15b728dfaf7e",
+    "t05_motion_blur_i1.json": "52d7d1dbc75396b4047a5d82ae15cfae8ad6c17415d768580aed15c1fa5f7df0",
+    "t05_scene_texture_i1.json": "ad75fd02aaf0e1a124b4f29ec57b8a05248e1eb72a29e904f82e7499d2781ad6",
+    "t06_zoom_blur_i1.json": "a389169005c7af7b7c170310116fb9e99da8f0c60e1b800bdbc4b3ffa7a3694d",
+    "t06_clean_i2.json": "b88cc008a25d979e201a911334127e30e1fd78a690ae95d43cb6f2ffbd49c72c",
+    "t06_gaussian_blur_i1.json": "0979fdfddd205cc4a3fed6fbe5abe90b9cc3b62c421cb5afd366702ee55f184e",
+    "t06_light_asset_i1.json": "4a80eade08c051021b2ae32695a890f6636f51a7e04f7261a0a1ec24f95bff21",
+    "t07_clean_i2.json": "876b890cf79689b452555b5d1391fce8d88a8de28cbfcfb857eef911de5c5c7f",
+    "t07_zoom_blur_i1.json": "7f8714b31f459eb2047402d6a00123f40c4e4a2a8c9f08d1619865789e0157b1",
+    "t06_scene_texture_i1.json": "c4506528134c8de7a4ce709017ee635eff5ee2e7ba25cc2a6a44a477249e6fa5",
+    "t07_scene_texture_i1.json": "350d5811365857d04570e57020ff19e37a0c5a745c59639cb606100bcb86d669",
+    "t08_clean_i2.json": "a9709e6750c0c63c74fbe2d1c4831304924c8c832a370117f66ae7f63bf20eba",
+    "t07_fog_i1.json": "95a2724bce3ce6e6ed375956578fef3f5e9d7c87a748d700ea3b89d90367e5c0",
+    "t07_light_asset_i1.json": "496adb5a9b51e9790dfd3d94c04dd3edd7c2fa5572f5321b6a74a837027bd93b",
+    "t08_light_asset_i1.json": "7726a01aeb1477ea3b74f29daecabb913848e9160a4be3abeb9966001485b53e",
+    "t08_fog_i1.json": "835cda18a2ea8749fe063bcf4ea5bb44ad4ffbd1ab60dc0e627f0a80e5702ec3",
+    "t08_table_texture_i1.json": "311c1efeb27e46a6ead81e205ed7023518427ac0837a7706e08393e7ae35f7cd",
+    "t08_glass_blur_i1.json": "db11576c4180aaa3de74cd2fd2048645761bf406a6ca1aff2db1ae4bc2777474",
+    "t09_motion_blur_i1.json": "224989cadc69c3c70e508a675c3e7451cece2b2116a99f284846199f377b137a",
+    "t09_clean_i2.json": "ebe6e153754ec8f8838b6d47ed0e2f5bf5e15a97c2f13f355f9574fa4917df16"
+  }
+}
