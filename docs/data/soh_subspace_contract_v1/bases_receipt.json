@@ -1,0 +1,87 @@
+{
+  "source_frames": 214,
+  "gradient_views_per_arm": 856,
+  "flow_times": [
+    0.25,
+    0.75
+  ],
+  "paired_rng": true,
+  "all_native_no_fallback": true,
+  "source": [
+    {
+      "task": 0,
+      "frames": 15,
+      "cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9"
+    },
+    {
+      "task": 1,
+      "frames": 19,
+      "cache_sha256": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30"
+    },
+    {
+      "task": 2,
+      "frames": 32,
+      "cache_sha256": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d"
+    },
+    {
+      "task": 3,
+      "frames": 15,
+      "cache_sha256": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae"
+    },
+    {
+      "task": 4,
+      "frames": 22,
+      "cache_sha256": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a"
+    },
+    {
+      "task": 5,
+      "frames": 32,
+      "cache_sha256": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b"
+    },
+    {
+      "task": 6,
+      "frames": 22,
+      "cache_sha256": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5"
+    },
+    {
+      "task": 7,
+      "frames": 19,
+      "cache_sha256": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2"
+    },
+    {
+      "task": 8,
+      "frames": 17,
+      "cache_sha256": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1"
+    },
+    {
+      "task": 9,
+      "frames": 21,
+      "cache_sha256": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee"
+    }
+  ],
+  "basis_sha256": {
+    "raw_basis": "9cbe6e7474baeebd949ff9ab7f1608c97333f675ba6198c1bd8edb432efa95a9",
+    "normalized_basis": "b6293f896d4931910e27dd9ae6b4a48db344e34759873da10eba69a23c19ce48"
+  },
+  "energy_prefix": {
+    "raw_basis": {
+      "16": 0.2517789602279663,
+      "64": 0.4499213397502899,
+      "128": 0.5857251882553101,
+      "256": 0.7471631765365601,
+      "384": 0.8485625982284546,
+      "768": 1.0
+    },
+    "normalized_basis": {
+      "16": 0.24912682175636292,
+      "64": 0.44793835282325745,
+      "128": 0.5849087834358215,
+      "256": 0.7470667362213135,
+      "384": 0.8486441969871521,
+      "768": 1.0
+    }
+  },
+  "relative_damping_operator_difference": 0.061849698424339294,
+  "historical_basis_sha256": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+  "historical_basis_not_overwritten": true
+}

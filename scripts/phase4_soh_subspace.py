@@ -87,6 +87,8 @@ def flow_velocity_gradient(actor, batch, generator: torch.Generator, flow_time: 
     from lerobot.common.policies.smolvla.modeling_smolvla import make_att_2d_masks
 
     policy = actor._model
+    # Source batches are raw actor observations; match native select_action.
+    batch = policy._prepare_batch(dict(batch))
     flow = policy.model
     vision = flow.vlm_with_expert.vlm.model.vision_model
     images, img_masks = policy.prepare_images(batch)
