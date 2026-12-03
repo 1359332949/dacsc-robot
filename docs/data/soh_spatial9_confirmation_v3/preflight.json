@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "scope": "Technical inference checks on old Dev,not historical-blindness admission",
+  "manifest_sha256": "a57679e65aa0c33a29f3a20d232649b00cbbf17efdddb8cc0382d84c992022e8",
+  "checks": [
+    {
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      "forced_accept": false,
+      "reject_exact": true,
+      "finite": true,
+      "native_calls": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_clean_i2",
+        "group": "Clean",
+        "subgroup": "Clean",
+        "init_index": 2,
+        "scored": true
+      },
+      "forced_accept": true,
+      "reject_exact": false,
+      "finite": true,
+      "native_calls": {
+        "encoder": 4,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      "forced_accept": false,
+      "reject_exact": true,
+      "finite": true,
+      "native_calls": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_motion_blur_i1",
+        "group": "Sensor",
+        "subgroup": "motion_blur",
+        "init_index": 1,
+        "severity": 3,
+        "scored": true
+      },
+      "forced_accept": true,
+      "reject_exact": false,
+      "finite": true,
+      "native_calls": {
+        "encoder": 4,
+        "prefill": 1,
+        "flow": 10
+      }
+    }
+  ],
+  "renderers": [
+    {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2",
+      "gl_version": "4.6.0 NVIDIA 595.99.02",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "agent_shape": [
+        256,
+        256,
+        3
+      ],
+      "wrist_shape": [
+        256,
+        256,
+        3
+      ],
+      "noise": 0
+    },
+    {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2",
+      "gl_version": "4.6.0 NVIDIA 595.99.02",
+      "gpu": "NVIDIA GeForce RTX 3090",
+      "agent_shape": [
+        256,
+        256,
+        3
+      ],
+      "wrist_shape": [
+        256,
+        256,
+        3
+      ],
+      "noise": 0
+    }
+  ],
+  "base_model_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "soh_module_sha256": "81a59da9082546e86c5c2ddc7407630d25ac5381369bbc2adb45d1fd27c6d4ed",
+  "parameter_versions_unchanged": true,
+  "CPU_numpy_pixel_scaling_verified": true,
+  "native_tensor_devices": {
+    "observation.images.image": "cuda:0",
+    "observation.images.image2": "cuda:0",
+    "observation.state": "cuda:0"
+  },
+  "state_normalization_devices": [
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    },
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    },
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    },
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    },
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    },
+    {
+      "input_device": "cuda:0",
+      "output_device": "cuda:0"
+    }
+  ]
+}
