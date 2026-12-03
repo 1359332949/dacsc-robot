@@ -15,6 +15,7 @@ import phase4_smolvla_actmad as runtime
 from phase3_smolvla_common import load_actor,reference_for,seed_torch,sha
 from dacsc.smolvla_soh import SmolVLASOHAdapter
 ROOT=Path('/hy-tmp/patch-diag');OUT=ROOT/'runs/soh_spatial9_confirmation_v1';AUDIT=ROOT/'runs/soh_spatial9_heldout_v1';TASKS=(0,1,2,4,5,6,7,8,9);ARMS=('frozen','soh')
+SOURCE_BINDINGS={'scripts/phase4_soh_clean5_eval.py':'scripts/runtime_snapshots/phase4_soh_clean5_eval_server_20261203.py'}
 EXPECTED_BASE='2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b'
 ASSETS={
  'soh':('runs/phase4_soh/soh_v2_ckpt.pt','b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb'),
@@ -24,7 +25,7 @@ ASSETS={
 read=lambda p:json.loads(Path(p).read_text())
 write=runtime.write
 SOH=ROOT/ASSETS['soh'][0]
-CODE=('scripts/phase4_soh_spatial9_confirmation.py','scripts/collect_soh_spatial9_confirmation_once.py','scripts/collect_phase4_closeout_once.py','scripts/package_review_bundle.py','scripts/audit_soh_spatial9_confirmation.py','scripts/run_soh_spatial9_confirmation_v1.sh','scripts/phase4_smolvla_actmad.py','scripts/phase4_soh_clean5_eval.py','scripts/phase3_smolvla_common.py','scripts/phase3_smolvla_shift.py','scripts/phase3_smolvla_deepgate_closedloop.py','scripts/analyze_phase4_closeout_campaign.py','dacsc/smolvla_soh.py','dacsc/smolvla_actmad.py','dacsc/smolvla_v1_hook.py','dacsc/plus_glass_exact.py','dacsc/static_visual_v2.py')
+CODE=('scripts/runtime_snapshots/phase4_soh_clean5_eval_server_20261203.py','scripts/phase4_soh_spatial9_confirmation.py','scripts/collect_soh_spatial9_confirmation_once.py','scripts/collect_phase4_closeout_once.py','scripts/package_review_bundle.py','scripts/audit_soh_spatial9_confirmation.py','scripts/run_soh_spatial9_confirmation_v1.sh','scripts/phase4_smolvla_actmad.py','scripts/phase4_soh_clean5_eval.py','scripts/phase3_smolvla_common.py','scripts/phase3_smolvla_shift.py','scripts/phase3_smolvla_deepgate_closedloop.py','scripts/analyze_phase4_closeout_campaign.py','dacsc/smolvla_soh.py','dacsc/smolvla_actmad.py','dacsc/smolvla_v1_hook.py','dacsc/plus_glass_exact.py','dacsc/static_visual_v2.py')
 def module_hash(m):
  h=hashlib.sha256()
  for n,v in m.state_dict().items():h.update(n.encode());h.update(str(v.dtype).encode());h.update(str(tuple(v.shape)).encode());h.update(v.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes())
@@ -38,11 +39,11 @@ def prepare(commit):
  for f in ('motion_blur','gaussian_blur','zoom_blur','glass_blur','fog'):assert sum(c['subgroup']==f for c in cases)==18
  for t in TASKS:assert sorted(c['init_index'] for c in cases if c['task_id']==t and c['group']=='Sensor')==list(range(10,20))
  assets={k:dict(path=p,sha256=sha(ROOT/p),expected=h) for k,(p,h) in ASSETS.items()};assert all(a['sha256']==a['expected'] for a in assets.values())
- value=dict(schema='soh_spatial9_confirmation_v1',native_model_parameter_sha256=EXPECTED_BASE,native_revision='6721902bc4d61e50a3bfdb11dfb4cb626f05d102',corruption_source_sha256=sha(shift.PLUS/'libero/libero/envs/env_wrapper.py'),git_commit=commit,cases=cases,arms=ARMS,assets=assets,code_sha256={f:sha(ROOT/f) for f in CODE},state_fingerprints_sha256=sha(AUDIT/'initial_state_fingerprints.json'),case_table_sha256=sha(AUDIT/'candidate_conditions.json'),preregistration_date='2026-12-03',
+ value=dict(schema='soh_spatial9_confirmation_v1',execution_source_bindings=SOURCE_BINDINGS,native_model_parameter_sha256=EXPECTED_BASE,native_revision='6721902bc4d61e50a3bfdb11dfb4cb626f05d102',corruption_source_sha256=sha(shift.PLUS/'libero/libero/envs/env_wrapper.py'),git_commit=commit,cases=cases,arms=ARMS,assets=assets,code_sha256={f:sha(ROOT/f) for f in CODE},state_fingerprints_sha256=sha(AUDIT/'initial_state_fingerprints.json'),case_table_sha256=sha(AUDIT/'candidate_conditions.json'),preregistration_date='2026-12-03',
  historical_qualification=dict(original_zero_exposure_audit_status='FAIL',original_audit_sha256=sha(AUDIT/'overlap_audit.json'),unresolved_source_fit_fields=failed['unresolved_source_fit_fields'],confirmed_target_execution_scope_overlap=0,zero_historical_exposure_claim=False,legacy_capture_manifest_missing='c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5',limitation='Legacy source-fit task identity is incomplete;this is not a100%unseen project-history blind test'),
  revision_basis=dict(user_direction='可能丢了，你自己决定吧',decision='Proceed with a preregistered paired confirmation and disclose historical source-provenance gap. Preserve failed admission audit;do not relabel it PASS.',method_unchanged=True,case_table_unchanged=True),
  protocol=dict(suite='libero_spatial',task_ids=list(TASKS),excluded_task=3,pairs=135,episodes=270,Clean45=45,Sensor90=90,Sensor_family_n=18,seed=0,H=50,E=1,Euler=10,max_steps=220,warmup=10,precision='native BF16 / CPU observation normalization',renderer='NVIDIA RTX3090EGL;reject Mesa',noise=0,K=1,ema_beta=0.,reference='original10task init0 LOTO references retained,including Task3as source;no refitting',gate='unmodified source deep score>threshold',order='Frozen/SOH if case_index%2==0,reverse if odd',workers=4,bootstrap='10000task-cluster draws,seed2026120101,nine task clusters',statistics='exact two-sided binomtest on paired discordances;no p-value target stopping',pixel_cache='existing same physical+render state only;<=64pixels/view,<=1uint8LSB;both cameras',preflight='unscored previously used Dev task0Clean init2 and Sensor init1;no target-outcome screening',claim_scope='Prespecified frozen-method paired confirmation with incomplete legacy source provenance;not untouched full benchmark or zero-exposure blindness'))
- OUT.mkdir(parents=True,exist_ok=True);submitted=read(OUT/'submitted_code_receipt.json');assert submitted['git_commit']==commit and submitted['code_sha256']==value['code_sha256'];value['submitted_code_receipt_sha256']=sha(OUT/'submitted_code_receipt.json');p=OUT/'manifest.json'
+ OUT.mkdir(parents=True,exist_ok=True);submitted=read(OUT/'submitted_code_receipt.json');assert submitted['git_commit']==commit and submitted['code_sha256']==value['code_sha256'] and submitted['execution_source_bindings']==SOURCE_BINDINGS;value['submitted_code_receipt_sha256']=sha(OUT/'submitted_code_receipt.json');p=OUT/'manifest.json'
  if p.exists():assert read(p)==json.loads(json.dumps(value))
  else:write(p,value)
  print('PREREGISTERED',sha(p),flush=True)
@@ -50,6 +51,7 @@ def lock():
  m=read(OUT/'manifest.json');assert m['native_model_parameter_sha256']==EXPECTED_BASE and sha(shift.PLUS/'libero/libero/envs/env_wrapper.py')==m['corruption_source_sha256'];assert m['historical_qualification']['original_zero_exposure_audit_status']=='FAIL' and not m['historical_qualification']['zero_historical_exposure_claim']
  for r in m['assets'].values():assert sha(ROOT/r['path'])==r['sha256']==r['expected']
  for f,h in m['code_sha256'].items():assert sha(ROOT/f)==h,f
+ for active,snapshot in SOURCE_BINDINGS.items():assert sha(ROOT/active)==sha(ROOT/snapshot)
  assert sha(OUT/'submitted_code_receipt.json')==m['submitted_code_receipt_sha256']
  assert sha(AUDIT/'initial_state_fingerprints.json')==m['state_fingerprints_sha256'] and sha(AUDIT/'candidate_conditions.json')==m['case_table_sha256']
  assert sha(AUDIT/'overlap_audit.json')==m['historical_qualification']['original_audit_sha256'];return m
