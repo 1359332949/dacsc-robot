@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "scope": "mechanical execution plus summary recomputation;not historical blindness",
+  "pairs": 405,
+  "episodes": 810,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "per_seed_pairs": {
+    "0": 135,
+    "1": 135,
+    "2": 135
+  },
+  "task3_count": 0,
+  "recomputed_tables": [
+    "Total405",
+    "Clean135",
+    "Sensor270",
+    "motion_blur",
+    "gaussian_blur",
+    "zoom_blur",
+    "glass_blur",
+    "fog"
+  ],
+  "mechanical": {
+    "status": "PASS",
+    "pairs": 405,
+    "replans": 139817,
+    "same_input_rejected_exact_checks": 14102
+  },
+  "manifest_sha256": "a57679e65aa0c33a29f3a20d232649b00cbbf17efdddb8cc0382d84c992022e8",
+  "historical_zero_exposure_audit_status": "FAIL",
+  "zero_historical_exposure_claim": false
+}
