@@ -1,0 +1,32 @@
+{
+  "git_commit": "ec9817bdff9b034d9ee191c5ad85ba1ea9dbc4d7",
+  "code_sha256": {
+    "scripts/phase4_soh_object_heldout.py": "ee1afba0728578f64fa6ed14ba67c96e6dae37bee1b097c201ad3b60fb56f2f8"
+  },
+  "assets": {
+    "soh": {
+      "path": "runs/phase4_soh/soh_v2_ckpt.pt",
+      "sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+      "expected": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+      "status": "PASS"
+    },
+    "calibration": {
+      "path": "runs/phase4_object_transfer_20261201/object_init0_calib.npz",
+      "sha256": "ebc105cb83129783eb5f81babb05659b98da468a350d610a2d92df342f546d55",
+      "expected": "ebc105cb83129783eb5f81babb05659b98da468a350d610a2d92df342f546d55",
+      "status": "PASS"
+    },
+    "source_gate": {
+      "path": "runs/phase4_object_transfer_20261201/object_source_gate.json",
+      "sha256": "7581fee558fe092796206d60dc221449f5b9884618f3d5f2fda559c5c38bab60",
+      "expected": "7581fee558fe092796206d60dc221449f5b9884618f3d5f2fda559c5c38bab60",
+      "status": "PASS"
+    },
+    "subspace": {
+      "path": "runs/phase4_soh/subspace_7dof_init0.npz",
+      "sha256": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+      "expected": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+      "status": "PASS"
+    }
+  }
+}

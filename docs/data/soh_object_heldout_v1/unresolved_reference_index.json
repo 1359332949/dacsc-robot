@@ -1,0 +1,659 @@
+{
+  "files": [
+    "docs/data/clean_screen_s8888.json",
+    "docs/data/clean_screen_s9999.json",
+    "docs/data/clean_screening_fresh.json",
+    "docs/data/clean_screening_fresh2.json",
+    "docs/data/closed_loop_alpha05.json",
+    "docs/data/closed_loop_clean5.json",
+    "docs/data/closed_loop_clean_first.json",
+    "docs/data/closed_loop_diag_smoke.json",
+    "docs/data/closed_loop_online_a05_clean.json",
+    "docs/data/closed_loop_online_a05_shift.json",
+    "docs/data/closed_loop_paired_fixed.json",
+    "docs/data/closed_loop_paired_pilot.json",
+    "docs/data/closed_loop_paired_smoke.json",
+    "docs/data/closed_loop_shift_pilot.json",
+    "docs/data/cohort_clean.json",
+    "docs/data/cohort_shift.json",
+    "docs/data/e12_clean_baseline.json",
+    "docs/data/e12_variance.json",
+    "docs/data/e6_clean_baseline.json",
+    "docs/data/e6_clean_selection.json",
+    "docs/data/e6_shift_selection.json",
+    "docs/data/e6_variance.json",
+    "docs/data/goal20_clean.json",
+    "docs/data/leftover_select_clean.json",
+    "docs/data/leftover_select_shift.json",
+    "docs/data/leftover_smoke.json",
+    "docs/data/paired_gap_check2.json",
+    "docs/data/protocol_align_bf16.json",
+    "docs/data/protocol_align_fp32.json",
+    "docs/data/protocol_clean_bf16_multiseed.json",
+    "docs/data/protocol_clean_dev5.json",
+    "docs/data/protocol_clean_fp32_multiseed.json",
+    "docs/data/salt20_clean.json",
+    "docs/data/salt20_frozen_first_clean.json",
+    "docs/data/salt20_frozen_first_shift.json",
+    "docs/data/salt20_shift.json",
+    "docs/data/spatial20_clean.json",
+    "docs/data/spatial20_shift.json",
+    "docs/data/spatial_dev_multiseed_ff.json",
+    "docs/data/spatial_target_dev_clean_ff.json",
+    "docs/data/spatial_target_dev_shift_ff.json",
+    "docs/data/spatial_target_test_clean_ff.json",
+    "docs/data/spatial_target_test_shift_ff.json",
+    "docs/data/spatial_target_test_shift_online.json",
+    "docs/data/style_mean025_clean.json",
+    "docs/data/style_mean025_shift.json",
+    "docs/data/style_mean_clean.json",
+    "docs/data/style_mean_shift.json",
+    "docs/data/style_mean_smoke.json",
+    "docs/data/style_norm_clean.json",
+    "docs/data/style_norm_shift.json",
+    "docs/data/style_norm_smoke.json"
+  ],
+  "references": [
+    {
+      "file": "docs/data/clean_screen_s8888.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screen_s8888.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screen_s9999.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screen_s9999.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screening_fresh2.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/clean_screening_fresh2.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_clean_first.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_clean_first.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_diag_smoke.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_diag_smoke.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_online_a05_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_online_a05_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_online_a05_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_online_a05_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_fixed.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_fixed.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_pilot.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_pilot.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_smoke.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/closed_loop_paired_smoke.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/cohort_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/cohort_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/cohort_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/cohort_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e12_clean_baseline.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e12_clean_baseline.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e12_variance.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e12_variance.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_clean_baseline.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_clean_baseline.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_clean_selection.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_clean_selection.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_shift_selection.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_shift_selection.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_variance.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/e6_variance.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/goal20_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/goal20_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_select_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_select_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_select_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_select_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_smoke.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/leftover_smoke.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/paired_gap_check2.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/paired_gap_check2.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_align_bf16.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_align_bf16.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_align_fp32.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_align_fp32.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_bf16_multiseed.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_bf16_multiseed.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_dev5.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_dev5.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_fp32_multiseed.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/protocol_clean_fp32_multiseed.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_frozen_first_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_frozen_first_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_frozen_first_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_frozen_first_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/salt20_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_dev_multiseed_ff.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_dev_multiseed_ff.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_dev_clean_ff.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_dev_clean_ff.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_dev_shift_ff.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_dev_shift_ff.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "761043f50301c33de98e0be1ca13205d3d24a5ffcd9c066f1b58b3b88db6a8e8",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean025_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean025_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean025_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean025_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_smoke.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_mean_smoke.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_clean.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_clean.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_shift.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_shift.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_smoke.json",
+      "field": "capture_manifest_sha256",
+      "sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+      "matches_in_scanned_history": []
+    },
+    {
+      "file": "docs/data/style_norm_smoke.json",
+      "field": "matrix_sha256",
+      "sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+      "matches_in_scanned_history": []
+    }
+  ],
+  "note": "A missing referenced artifact is not evidence that a run was foreign or unused. A multi-suite matrix alone does not identify which suite a legacy command selected."
+}

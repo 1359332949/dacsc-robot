@@ -1,0 +1,33 @@
+{
+  "status": "NOT_ADMITTED_PENDING_PROVENANCE",
+  "proposal": "Spatial9tasks_init10..19_135pairs",
+  "task_ids": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "confirmed_overlap_in_these_tasks": null,
+  "completed_pairs": 0,
+  "completed_episodes": 0,
+  "reason": "Source-fit task identity cannot be independently bound for a legacy capture whose original manifest is not recovered",
+  "concrete_blocker": {
+    "result_file": "docs/data/closed_loop_paired_smoke.json",
+    "result_sha256": "b41dadfe064629c1b19b1420fe95cbfc1595dcff6a86f02c98a69f2ce7c32f21",
+    "source_fit_indices_in_target_range": [
+      18
+    ],
+    "recorded_script_sha256": "33911bc08cfb8ab02487bef6c80b3eb412087d0c0a4898e319abc3f72748273a",
+    "runner_source_recovered_in_registry": false,
+    "capture_manifest_sha256": "c78729ac5c2ed5bfbf75f361f9dade13558391678aa974a2835a18240f3a27f5",
+    "capture_manifest_recovered_in_scanned_history": false,
+    "matrix_sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+    "note": "Result has executed target index5,but a source-fit field18. The multi-suite target matrix does not establish the identity of the separate source capture. This is unresolved provenance,not a confirmed overlap in Spatial9."
+  },
+  "decision": "Do not auto-switch to Spatial9rollouts. Recover source capture/provenance or revise admission protocol before any new evaluation."
+}

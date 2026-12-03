@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "admission_status": "FAIL",
+  "stop_verified": true,
+  "history_files_rehashed": 8592,
+  "initial_state_vectors_rehashed": 100,
+  "base_audit_sha256": "632efd207d9c6595f857447053de3695e8436a86265354a8f8d514d1d92aece8",
+  "final_audit_sha256": "24c9306fc2be34c6a6b6aa80d7c111adf0b523f8e8d943f3ef17c948cdc7cdbf",
+  "witness": {
+    "file": "docs/data/salt20_clean.json",
+    "file_sha256": "bf71254081610f3b7fb5508c662e2e614dd923250d599d3164bab156918b96ae",
+    "runner_sha256": "7ff5f3bf9fe96620d03471e8cba97eb51c8fc192df27c5be429188e90ac53669",
+    "runner_git_commit": "2fc6f2c6aa223496f9553b2f368e9d0dd4fc62e8",
+    "runner_git_blob": "bd22bd348c5c1487eb4f8701e4d7bee7bc00a05a",
+    "selector_line": 367,
+    "selected_suite": "libero_object",
+    "task_id": 0,
+    "base_task": "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+    "matrix_sha256": "d51806a933d82ac5d78e7e9ab310cbe7a888fa6ef49ceace0438df95052db205",
+    "init_file_sha256": "b9023e5546b239cacb2aaa3c76df3b73c3de6f97500fea5e27a0db9827002a19",
+    "executed_overlap_indices": [
+      11,
+      12,
+      15,
+      16,
+      19
+    ]
+  },
+  "new_closed_loop_episodes": 0,
+  "new_policy_forwards": 0,
+  "new_rendered_observations": 0,
+  "verification_code_sha256": "e961df6d3ed87d8fa7d38e788ce8da9c40995a9a44f2215add45a3afdc8def06"
+}
