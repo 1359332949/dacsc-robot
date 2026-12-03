@@ -116,7 +116,7 @@ def report():
         lines.append(f"| {g} | {r['reference_success']}/{r['n']} | {r['success']}/{r['n']} | {r['rescued']}/{r['harmed']} | {r['delta_pp']:+.2f} | {r['p']:.6g} | {r['task_cluster95_pp']} | {r['gate']['rate']:.2%} |")
     lines+=['','Per seed:','', '| Seed | Total135 | Clean45 | Sensor90 |','|---|---:|---:|---:|']
     for s in (0,1,2): lines.append(f"| {s} | {per[s]['Total135']['reference_success']}/135 -> {per[s]['Total135']['success']}/135 | {per[s]['Clean45']['reference_success']}/45 -> {per[s]['Clean45']['success']}/45 | {per[s]['Sensor90']['reference_success']}/90 -> {per[s]['Sensor90']['success']}/90 |")
-    lines+=['','Task3 excluded; historical source-fit provenance incomplete; single policy seed per new evaluation. Do not call this zero-exposure or full 10-task Spatial.']
+    lines+=['','Task3 excluded; historical source-fit provenance incomplete; three policy seeds (0,1,2) over one pre-registered condition table. Do not call this zero-exposure or full 10-task Spatial.']
     (OUT/'REPORT.md').write_text('\n'.join(lines)+'\n'); print('REPORT_COMPLETE',flush=True)
 
 def independent_audit():

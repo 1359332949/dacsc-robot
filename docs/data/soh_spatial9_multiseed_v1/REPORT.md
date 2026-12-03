@@ -21,4 +21,4 @@ Per seed:
 | 1 | 48/135 -> 71/135 | 34/45 -> 33/45 | 14/90 -> 38/90 |
 | 2 | 46/135 -> 68/135 | 30/45 -> 31/45 | 16/90 -> 37/90 |
 
-Task3 excluded; historical source-fit provenance incomplete; single policy seed per new evaluation. Do not call this zero-exposure or full 10-task Spatial.
+Task3 excluded; historical source-fit provenance incomplete; three policy seeds (0,1,2) over one pre-registered condition table. Do not call this zero-exposure or full 10-task Spatial.
