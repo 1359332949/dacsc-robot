@@ -46,3 +46,7 @@
 v1在旧Dev的首个输入设备断言处停止，尚未调用新目标策略、没有访问ledger或pair输出。新增断言误把CPU像素预处理当作Torch张量必须CPU；原生roboeval._build_observation明确先用NumPy/CPU缩放，再.to(self.device)到CUDA，normalize_inputs按原生CUDA运行。
 
 v2修正断言，逐像素比较CPU缩放结果与原生输入张量，并用hook记录实际状态归一化输入/输出设备。没有把任何推理操作搬到CPU或GPU，没有改变normalizer、权重、阈值、参考、执行步长或候选条件。v1失败清单和manifest保留。新目标闭环仍必须在v2技术预检通过、manifest公开锁定后启动。
+
+## v3测量更正（SOH仍是同一v2权重）
+
+v2旧Dev预检发现vision_model最外层hook会把cached_forward的缓存返回也算成视觉编码器计算。v3把计数hook移至vision.encoder本体，只统计真正的ViT计算；外壳的缓存返回不计为编码器计算。prefill和Flow计数位置不变。该修正不改变任何推理计算、权重、门控或条件。v2同样在新目标访问前停止。所有技术预检失败记录保留，方法版本仍为冻结的SOH v2 b4fe。
