@@ -1,0 +1,28 @@
+{
+  "git_commit": "8856c5f89e19f49db8158e28b1934b6b4ca3d58f",
+  "assets": {
+    "soh": {
+      "path": "runs/phase4_soh/soh_v2_ckpt.pt",
+      "sha256": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb",
+      "expected": "b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb"
+    },
+    "calibration": {
+      "path": "runs/phase3_smolvla/spatial_init0_calib.npz",
+      "sha256": "e573729434d6cdba404d887dc3f685d33b6c67fd6901cd487c512a18fa0ef606",
+      "expected": "e573729434d6cdba404d887dc3f685d33b6c67fd6901cd487c512a18fa0ef606"
+    },
+    "source_gate": {
+      "path": "runs/phase3_smolvla_unified_diag_v1/source_gate.json",
+      "sha256": "b046038cbbaee77fe23a4d20d639b5c54f8728b1ff27444aa0a57977737655c1",
+      "expected": "b046038cbbaee77fe23a4d20d639b5c54f8728b1ff27444aa0a57977737655c1"
+    },
+    "subspace": {
+      "path": "runs/phase4_soh/subspace_7dof_init0.npz",
+      "sha256": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34",
+      "expected": "77cd50012ffe62a75cb990c96f790159c76e8e59e0ca9c49ce14813077392c34"
+    }
+  },
+  "code_sha256": {
+    "scripts/phase4_soh_spatial9_heldout.py": "2fc1a4de07fca46e28aaff923826499ca2a005073acf61fefb848db27a7baf46"
+  }
+}

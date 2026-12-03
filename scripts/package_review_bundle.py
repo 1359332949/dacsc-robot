@@ -12,8 +12,8 @@ REPORTS={
  'docs/CORP_MAIN_TABLE_V2.md','docs/PHASE4_CLOSEOUT.md','docs/PHASE4_CLOSEOUT_CAMPAIGN_20261201.md',
  'docs/PHASE4_SOH_SPATIAL_COMPLETE.md','docs/PHASE4_SOH_BETA_CLOSEDLOOP.md','docs/PHASE4_SOH_OBJECT_TRANSFER.md',
  'docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md','docs/SMOLVLA_ACTMAD_BASELINE_V1.md','docs/DELIVERY_GUIDE.md',
- 'docs/LEGACY_EVIDENCE_STORAGE.md','docs/SOH_TEMPORAL_GATE_V1.md','docs/SOH_TEMPORAL_GATE_PROTOCOL_V1.md','docs/SOH_STATEFIX_V1.md','docs/SOH_STATEFIX_PROTOCOL_V1.md','docs/SOH_STATEFIX_STAGE_REVIEW.md','docs/SOH_SUBSPACE_CONTRACT_V1.md','docs/SOH_SUBSPACE_CONTRACT_PROTOCOL_V1.md','docs/SOH_SPATIAL_HELDOUT_STAGE0_V1.md','docs/SOH_OBJECT_HELDOUT_STAGE0_V1.md'}
-DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/')
+ 'docs/LEGACY_EVIDENCE_STORAGE.md','docs/SOH_TEMPORAL_GATE_V1.md','docs/SOH_TEMPORAL_GATE_PROTOCOL_V1.md','docs/SOH_STATEFIX_V1.md','docs/SOH_STATEFIX_PROTOCOL_V1.md','docs/SOH_STATEFIX_STAGE_REVIEW.md','docs/SOH_SUBSPACE_CONTRACT_V1.md','docs/SOH_SUBSPACE_CONTRACT_PROTOCOL_V1.md','docs/SOH_SPATIAL_HELDOUT_STAGE0_V1.md','docs/SOH_OBJECT_HELDOUT_STAGE0_V1.md','docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md','docs/SOH_SPATIAL9_CONFIRMATION_V1.md','docs/SOH_SPATIAL9_ADMISSION_V1.md'}
+DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/','docs/data/soh_spatial9_heldout_v1/','docs/data/soh_spatial9_confirmation_v1/')
 
 def choose(path,profile):
  report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
@@ -43,7 +43,7 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFor admission audits read docs/SOH_OBJECT_HELDOUT_STAGE0_V1.md and docs/SOH_SPATIAL_HELDOUT_STAGE0_V1.md; use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
+   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFor Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle. Use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
  with zipfile.ZipFile(tmp) as z:
