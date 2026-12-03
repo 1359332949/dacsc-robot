@@ -1,0 +1,272 @@
+{
+  "map_sha256": "18c40b0a8dedeead3fad83dc5a43bf2115f9674e620ac7cabaf240d88b8c1ad3",
+  "config_sha256": "e346a63094732ea28e05b08302a218306cf6541960b663a3cb4b6948e4efe6e0",
+  "selection_policy": "global maximum frame plus task0first/task3middle/task9last;each shown in both cameras;no outcome-based selection",
+  "global_peak": {
+    "global_frame": 149,
+    "task": 6,
+    "local_source_frame": 14,
+    "view": 1,
+    "patch": 710,
+    "patch_xy_zero_based": [
+      6,
+      22
+    ],
+    "value": 20.445375442504883
+  },
+  "geometry": "32x32 row-major token grid over source256x256 RGB. Native input resizes square256 to square512 without crop or aspect-ratio padding; intensity affine transform does not change coordinates. Each raw patch spans8x8pixels.",
+  "color_scale": {
+    "kind": "shared absolute logarithmic",
+    "vmin": 0.057326942682266235,
+    "vmax": 20.445375442504883,
+    "overlay_alpha": 0.6,
+    "interpolation": "nearest",
+    "per_panel_normalization": false
+  },
+  "frames": [
+    {
+      "global_frame": 149,
+      "task": 6,
+      "local_source_frame": 14,
+      "selection": "global-max frame",
+      "frame_sha256": "ebde7aec410f077398c20521db382d45ee1346f3c47994d4f4287ec4c00e9b7f",
+      "cache_sha256": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "views": [
+        {
+          "view": 0,
+          "camera": "agent",
+          "max": 13.855396270751953,
+          "mean": 1.0,
+          "patch_index": 6,
+          "patch_xy_zero_based": [
+            6,
+            0
+          ],
+          "raw_pixel_center": [
+            52.0,
+            4.0
+          ],
+          "top103_mass": 0.37582308053970337,
+          "top205_mass": 0.5412898063659668
+        },
+        {
+          "view": 1,
+          "camera": "wrist",
+          "max": 20.445375442504883,
+          "mean": 1.0,
+          "patch_index": 710,
+          "patch_xy_zero_based": [
+            6,
+            22
+          ],
+          "raw_pixel_center": [
+            52.0,
+            180.0
+          ],
+          "top103_mass": 0.4322119653224945,
+          "top205_mass": 0.5997822880744934
+        }
+      ]
+    },
+    {
+      "global_frame": 0,
+      "task": 0,
+      "local_source_frame": 0,
+      "selection": "fixed source control",
+      "frame_sha256": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3",
+      "cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "views": [
+        {
+          "view": 0,
+          "camera": "agent",
+          "max": 8.52851676940918,
+          "mean": 1.0,
+          "patch_index": 927,
+          "patch_xy_zero_based": [
+            31,
+            28
+          ],
+          "raw_pixel_center": [
+            252.0,
+            228.0
+          ],
+          "top103_mass": 0.3407408595085144,
+          "top205_mass": 0.5014223456382751
+        },
+        {
+          "view": 1,
+          "camera": "wrist",
+          "max": 9.977863311767578,
+          "mean": 1.0,
+          "patch_index": 927,
+          "patch_xy_zero_based": [
+            31,
+            28
+          ],
+          "raw_pixel_center": [
+            252.0,
+            228.0
+          ],
+          "top103_mass": 0.33048126101493835,
+          "top205_mass": 0.49303412437438965
+        }
+      ]
+    },
+    {
+      "global_frame": 73,
+      "task": 3,
+      "local_source_frame": 7,
+      "selection": "fixed source control",
+      "frame_sha256": "aeff37d6a98b3180dbdad543e3fd02f5c92e83a0f8c8b79e0a810d66391b3be9",
+      "cache_sha256": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "views": [
+        {
+          "view": 0,
+          "camera": "agent",
+          "max": 9.692144393920898,
+          "mean": 1.0000001192092896,
+          "patch_index": 136,
+          "patch_xy_zero_based": [
+            8,
+            4
+          ],
+          "raw_pixel_center": [
+            68.0,
+            36.0
+          ],
+          "top103_mass": 0.35890135169029236,
+          "top205_mass": 0.5228239893913269
+        },
+        {
+          "view": 1,
+          "camera": "wrist",
+          "max": 10.488040924072266,
+          "mean": 1.0,
+          "patch_index": 927,
+          "patch_xy_zero_based": [
+            31,
+            28
+          ],
+          "raw_pixel_center": [
+            252.0,
+            228.0
+          ],
+          "top103_mass": 0.37425920367240906,
+          "top205_mass": 0.5345649123191833
+        }
+      ]
+    },
+    {
+      "global_frame": 213,
+      "task": 9,
+      "local_source_frame": 20,
+      "selection": "fixed source control",
+      "frame_sha256": "613040cc1b095bd6ba31fd72a73e2049f1caa1b65e9c474f785e64d9547214f0",
+      "cache_sha256": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "views": [
+        {
+          "view": 0,
+          "camera": "agent",
+          "max": 7.633228302001953,
+          "mean": 1.0,
+          "patch_index": 959,
+          "patch_xy_zero_based": [
+            31,
+            29
+          ],
+          "raw_pixel_center": [
+            252.0,
+            236.0
+          ],
+          "top103_mass": 0.35356682538986206,
+          "top205_mass": 0.5207703113555908
+        },
+        {
+          "view": 1,
+          "camera": "wrist",
+          "max": 8.512664794921875,
+          "mean": 1.0,
+          "patch_index": 658,
+          "patch_xy_zero_based": [
+            18,
+            20
+          ],
+          "raw_pixel_center": [
+            148.0,
+            164.0
+          ],
+          "top103_mass": 0.38850200176239014,
+          "top205_mass": 0.564568281173706
+        }
+      ]
+    }
+  ],
+  "interpretation": "A Layer12 output-token index is mapped to its input patch anchor;global attention means this is not a localized input-pixel gradient or foreground mask. Image inspection alone cannot establish register-token behavior or causal performance loss.",
+  "all_source_maps": {
+    "min": 0.057326942682266235,
+    "median": 0.653449296951294,
+    "max": 20.445375442504883,
+    "top103_mass_mean": 0.3535226881504059
+  },
+  "all_source_positional_diagnostics": [
+    {
+      "view": 0,
+      "most_frequent_argmax": [
+        {
+          "patch": 927,
+          "frames": 92
+        },
+        {
+          "patch": 959,
+          "frames": 20
+        },
+        {
+          "patch": 7,
+          "frames": 15
+        },
+        {
+          "patch": 841,
+          "frames": 14
+        },
+        {
+          "patch": 201,
+          "frames": 12
+        }
+      ],
+      "outer_one_cell_border_patch_fraction": 0.12109375,
+      "outer_one_cell_border_weight_fraction_mean": 0.1537434607744217
+    },
+    {
+      "view": 1,
+      "most_frequent_argmax": [
+        {
+          "patch": 927,
+          "frames": 131
+        },
+        {
+          "patch": 657,
+          "frames": 14
+        },
+        {
+          "patch": 681,
+          "frames": 13
+        },
+        {
+          "patch": 721,
+          "frames": 8
+        },
+        {
+          "patch": 903,
+          "frames": 5
+        }
+      ],
+      "outer_one_cell_border_patch_fraction": 0.12109375,
+      "outer_one_cell_border_weight_fraction_mean": 0.17627476155757904
+    }
+  ],
+  "code_sha256": "f23a4573ef2aace02877775912adff2d1bbfd71f1a55238d9c9fb1c9f8a1f024"
+}
