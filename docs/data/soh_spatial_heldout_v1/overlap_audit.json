@@ -1,0 +1,1071 @@
+{
+  "schema": "soh_spatial_heldout_stage0_v1",
+  "status": "FAIL",
+  "admitted_for_preflight": false,
+  "started_utc": "2026-12-03T02:16:24.827162+00:00",
+  "git_commit": "3248960d351258ca16ac81adbaad0f6dd061dec9",
+  "planned_init_indices": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "historical_spatial_init_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "overlap_indices": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "executed_overlap_indices": [
+    11,
+    12,
+    15,
+    16,
+    19
+  ],
+  "overlap_evidence_count": 118,
+  "executed_overlap_evidence_count": 50,
+  "compact_overlap_evidence": [
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/records/5/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/records/6/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/records/7/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/records/5/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/records/6/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/records/7/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "json_pointer": "/records/5/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "json_pointer": "/records/6/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "json_pointer": "/records/7/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_clean.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "json_pointer": "/records/5/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "json_pointer": "/records/6/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "json_pointer": "/records/7/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial20_shift.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/records/10/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/records/12/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/records/14/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/records/16/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/records/10/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/records/12/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/records/14/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/records/16/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/records/8/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/records/10/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/records/12/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/records/14/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/records/16/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/frozen_predict_dev_s2014.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_clean_v2.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:env_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_first.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 10,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_first.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 13,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_first.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 14,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_first.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 17,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_first.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_frozen.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_v2.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 10,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_v2.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 13,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_v2.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 14,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_v2.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 17,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_dev_v2.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:base_bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_test_clean.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/perturb_test_shift.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_action_oracle_shift.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_e12_clean.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_e12_shift.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_e6_clean.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_e6_shift.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_first_chunk_oracle.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_fixed_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 10,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_fixed_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 13,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_fixed_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 14,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_fixed_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 17,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_fixed_ff.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_multiseed_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_dev_oracle_shift.json",
+      "json_pointer": "/source_validation_state_ids",
+      "field": "source_validation_state_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [
+        3
+      ],
+      "scope_evidence": "asset_sha256:bddl_sha256,asset_sha256:initial_state_file_sha256",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_target_dev_clean_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_target_dev_shift_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_target_test_clean_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_ff.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/spatial_target_test_shift_online.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "spatial",
+      "task_ids": [],
+      "scope_evidence": "filename_spatial_hint",
+      "usage": "source_use"
+    }
+  ],
+  "unresolved_target_range_count": 203,
+  "unresolved_examples": [
+    {
+      "file": "docs/data/clean_screen_s8888.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/clean_screen_s8888.json",
+      "json_pointer": "/records/0/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/clean_screen_s8888.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/clean_screen_s9999.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/clean_screen_s9999.json",
+      "json_pointer": "/records/0/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/clean_screen_s9999.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/records/0/init_index",
+      "field": "init_index",
+      "init_index": 15,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/records/1/init_index",
+      "field": "init_index",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/records/2/init_index",
+      "field": "init_index",
+      "init_index": 19,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 15,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 16,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 19,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/clean_screening_fresh2.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "json_pointer": "/fit_ids",
+      "field": "fit_ids",
+      "init_index": 18,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "source_use"
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "json_pointer": "/records/5/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/closed_loop_alpha05.json",
+      "json_pointer": "/init_indices",
+      "field": "init_indices",
+      "init_index": 12,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "historical_declaration"
+    },
+    {
+      "file": "docs/data/closed_loop_clean5.json",
+      "json_pointer": "/records/3/init_index",
+      "field": "init_index",
+      "init_index": 11,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    },
+    {
+      "file": "docs/data/closed_loop_clean5.json",
+      "json_pointer": "/records/4/init_index",
+      "field": "init_index",
+      "init_index": 12,
+      "scope": "unknown",
+      "task_ids": [],
+      "scope_evidence": "unresolved",
+      "usage": "executed_record"
+    }
+  ],
+  "parse_errors": [],
+  "physical_state_collisions": [],
+  "historical_json_files": 8592,
+  "appledouble_sidecars_skipped": 436,
+  "numeric_index_field_counts": {
+    "fit_ids": 500,
+    "init_index": 8694,
+    "init_indices": 530,
+    "source_validation_state_ids": 150,
+    "init_state_index": 200
+  },
+  "history_inventory_sha256": "9b15567cfec0d73ecb00a57d8ce1ec3fd79fcdc242d4c3420bf7860308af4173",
+  "full_init_evidence_sha256": "96b54986ec54025e41ebca48e21d6f9c7a7532397b6de2ad95414b9940a6d018",
+  "initial_state_fingerprints_sha256": "369f2734b2180feb83bc1b721b4d794019f855887da9b96e66bc2596ca6c5a24",
+  "assets_all_pass": true,
+  "new_closed_loop_episodes": 0,
+  "new_policy_forwards": 0,
+  "new_rendered_observations": 0,
+  "claim_scope": "\u672c\u9879\u76ee\u5f00\u53d1\u8fc7\u7a0b\u7559\u51fa\u7684\u521d\u6001\uff1b\u4e0d\u5ba3\u79f0\u5e95\u5ea7\u9884\u8bad\u7ec3\u672a\u89c1",
+  "decision": "STOP;do not change indices or relabel as unseen without a revised protocol"
+}

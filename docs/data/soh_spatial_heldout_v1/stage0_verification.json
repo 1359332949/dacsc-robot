@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "admission_status": "FAIL",
+  "stop_verified": true,
+  "stage0_audit_sha256": "4d3662534fd00edd8d9c347f508e7370dc091afd61be560830ecc41658af38fb",
+  "history_files_rehashed": 8592,
+  "initial_vectors_rehashed": 100,
+  "strong_asset_bound_witness": {
+    "file": "docs/data/perturb_test_clean.json",
+    "sha256": "c797749945851c9c18d567444290737281d0212cc084f02e06989d29c631ef1c",
+    "task_id": 3,
+    "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+    "bddl_sha256": "3d4ccf070c3d9883ae0676f2d888588f98c696ddad71b7694f47c379fc99ef36",
+    "init_file_sha256": "0627f5f5ce3ef23be546571012be8ef603d93bcb4032bc80feb34937ba580140",
+    "executed_overlap_indices": [
+      11,
+      12,
+      15,
+      16,
+      19
+    ]
+  },
+  "new_closed_loop_episodes": 0,
+  "verification_code_sha256": "cb5601c68af5292ab0b1edaf5135bfaf317407a5215ee407f37e666fd501088d"
+}
