@@ -1,0 +1,12 @@
+{
+  "status": "FAILED_TECHNICAL_PREFLIGHT",
+  "reason": "Harness assertion incorrectly required CPU observation tensors;native actor scales pixels in NumPy CPU then moves tensors to CUDA",
+  "failed_at": "2026-12-03T11:51:11+08:00",
+  "manifest_sha256": "2ab1701d3a62cdb52fdcbbf9ff7733b01319c17a55f999d784fd038c03edd343",
+  "preflight_log_sha256": "30c7228e18bba87b830771e83225a76eca1b43caac168ca6d7585fd151863706",
+  "completed_pairs": 0,
+  "completed_episodes": 0,
+  "new_target_policy_access": 0,
+  "old_Dev_only": true,
+  "method_or_weights_changed": false
+}
