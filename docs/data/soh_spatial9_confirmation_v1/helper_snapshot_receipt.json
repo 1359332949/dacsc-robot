@@ -1,0 +1,13 @@
+{
+  "executed_path": "scripts/phase4_soh_clean5_eval.py",
+  "git_snapshot": "scripts/runtime_snapshots/phase4_soh_clean5_eval_server_20261203.py",
+  "executed_snapshot_sha256": "6b74e7bbecfc13578f54229753e7e10edbfa240aba127f22a40a934bb31954cb",
+  "current_local_path": "scripts/phase4_soh_clean5_eval.py",
+  "current_local_sha256": "49f9fefcc8ad485961a317b66fdc1aecfdc34d8f108e27b16a3bfdbfde1fa834",
+  "used_functions_ast_equal": [
+    "load_soh",
+    "manifest"
+  ],
+  "difference": "Only an unused old worker policy_seed metadata assignment differs;the new runner never invokes that old worker.",
+  "historical_server_file_overwritten": false
+}
