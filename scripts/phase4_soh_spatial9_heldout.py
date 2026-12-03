@@ -98,7 +98,7 @@ def stage0(commit):
     if key in aliases:
      for idx in value if isinstance(value,list) else [value]:
       if type(idx) is not int or idx not in TARGET:continue
-      c=candidates;explanation=reason;kind='target_execution' if 'action_sha256' in x or 'trace' in x or x.get('steps',0)>0 else 'historical_declaration'
+      c=candidates;explanation=reason;kind='target_execution' if 'action_sha256' in x or 'trace' in x or (type(x.get('steps')) is int and x['steps']>0) else 'historical_declaration'
       if key=='fit_ids':c,explanation=source_identity(file,root);kind='source_fit'
       elif key=='source_validation_state_ids':kind='source_role_declaration'
       overlap=bool(c&PAIR_SCOPE);unknown=not c
