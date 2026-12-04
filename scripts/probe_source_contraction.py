@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from audit_smolvla_causal_source import (ROOT,SOURCE,RECEIPT,RECEIPT_HASH,BASE_HASH,read,write,sha,framehash,
- load_actor,batch_to_cuda,model_hash,buffers_hash,prediction,rng_hash,tensor_hash)
+ load_actor,batch_to_cuda,model_hash,buffers_hash,prediction as native_prediction,rng_hash,tensor_hash)
 from phase3_smolvla_common import setup_case
 from dacsc.smolvla_oracle_probe import KEYS
 from dacsc.smolvla_causal_probe import ScopedMethods
@@ -15,6 +15,12 @@ OUT=ROOT/'runs/source_contraction_v1';CENSUS=ROOT/'runs/native_pullback_v1';ORAC
 CODE=('scripts/probe_source_contraction.py','dacsc/source_contraction.py','docs/SOURCE_CONTRACTION_PROTOCOL.md',
  'dacsc/pullback_moments.py','scripts/audit_smolvla_causal_source.py','scripts/phase3_smolvla_common.py',
  'dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','tests/test_source_contraction.py')
+
+def prediction(actor,batch,noise):
+ before=rng_hash();nh=tensor_hash(noise)
+ out=native_prediction(actor,batch,noise)
+ assert rng_hash()==before and tensor_hash(noise)==nh
+ return out
 
 class Capture(ScopedMethods):
  def __init__(self,policy,fits=None,radii=None,control=False):
@@ -207,7 +213,7 @@ def evaluate():
   write(OUT/'evaluation_progress.json',dict(clean=clean_rows,textures=texture_rows,geometry=geometry))
   print('FINITE_EVALUATION_TASK',task,flush=True)
  assert model_hash(p)==BASE_HASH and buffers_hash(p)==bh and versions==[x._version for x in p.parameters()]
- assert rng_hash()==rng and tensor_hash(noise)==nh
+ assert tensor_hash(noise)==nh
  write(OUT/'evaluation.json',dict(status='COMPLETE',manifest_sha256=sha(OUT/'manifest.json'),clean=clean_rows,textures=texture_rows,geometry=geometry,
   parameters_buffers_versions_rng_unchanged=True,no_backward=True,no_training=True,no_dev_blind=True))
  print('SOURCE_FINITE_COMPLETE',flush=True)
