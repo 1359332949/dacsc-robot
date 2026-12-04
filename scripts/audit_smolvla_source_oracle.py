@@ -47,6 +47,7 @@ def prepare():
    oracle_interpretation='privileged mediation controls,not deployable adaptation;negative partial hybrid does not disprove all routers',
    noise='private CPU seed0;same cloned z0 for every arm;native BF16 H50/E1/Euler10;no post-reset environment step',
    sequence='capture all source clean features first;wrong-task donor=(task+1)%10;no outcome-dependent selection'))
+ if (OUT/'technical_revision.json').exists():m['technical_revision']=read(OUT/'technical_revision.json')
  p=OUT/'manifest.json'
  if p.exists():assert read(p)==m
  else:write(p,m)
@@ -78,7 +79,15 @@ def run():
    from OpenGL.GL import glGetString,GL_VENDOR,GL_RENDERER
    renderer=dict(vendor=glGetString(GL_VENDOR).decode(),renderer=glGetString(GL_RENDERER).decode())
    assert renderer['vendor']=='NVIDIA Corporation' and 'RTX 3090' in renderer['renderer']
-   phys=physical(suite);clean_obs,masks,orientation=render_pair_base(suite,obs)
+   phys=physical(suite)
+   reset_observation=snapshot(suite,obs)
+   fresh=suite._env.env._get_observations(force_update=True)
+   refreshed=dict(obs,**fresh)
+   assert physical(suite)==phys,'sensor refresh changed physical state'
+   refresh_delta={key:dict(max_channel_error=int(np.abs(refreshed[key].astype(int)-obs[key].astype(int)).max()),
+                  differing_pixels=int(np.count_nonzero(np.any(refreshed[key]!=obs[key],axis=-1)))) for key in KEYS}
+   obs=refreshed
+   clean_obs,masks,orientation=render_pair_base(suite,obs)
    clean_batch=actor._build_observation(clean_obs)
    before=rng_hash()
    with VisualCache(policy) as capture,FeatureCapture(policy) as feats:
@@ -139,6 +148,7 @@ def run():
    assert versions==[p._version for p in policy.parameters()]
    write(complete,dict(task=task,init_index=0,manifest_sha256=sha(OUT/'manifest.json'),renderer=renderer,physics_sha256=phys,
     clean_action=clean[0].tolist(),clean_first10=clean[:10].tolist(),orientation=orientation,
+    reset_observation_snapshot=reset_observation,force_refreshed_snapshot=snapshot(suite,clean_obs),sensor_refresh_delta=refresh_delta,physical_unchanged_by_refresh=True,
     foreground_count_fine=[int(x.sum()) for x in fine_fg],foreground_count_coarse=[int(x.sum()) for x in coarse_fg],
     fg_fine=[x[0].cpu().tolist() for x in fine_fg],fg_coarse=[x[0].cpu().tolist() for x in coarse_fg],
     results=results,raw_sha256=sha(rawdir/f'task{task}.npz'),noise_sha256=nh,no_post_reset_environment_step=True))

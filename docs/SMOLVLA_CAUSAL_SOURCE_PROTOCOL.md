@@ -73,6 +73,16 @@ render alignment or full-swap checks fail, stop that stage and retain evidence.
 
 ## Decision boundaries
 
+Technical amendment before any Oracle result: the initial render-alignment
+guard stopped at task0. A source-only investigation found that reset's cached
+camera observations differed from a new render (main36pixels/max23, wrist2103/
+max46); force-updating sensors produced bit-exact RGB alignment without any
+physical-state change. Oracle capture therefore refreshes observations using
+_get_observations(force_update=True), checks unchanged physics, and records
+reset-to-refresh differences. No guard was relaxed, no old cached frame was
+edited, and Experiments1–2 remain on their original hash-locked cached frames.
+The stopped manifest/log and investigation are retained in the Oracle lineage.
+
 No strong yes/no field-wide theorem is available from these ten frames.
 Report dependence alignment, text sensitivity and selective-swap recovery as
 separate measurements; do not merge them into a new algorithm's success.
