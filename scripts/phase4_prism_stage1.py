@@ -78,6 +78,8 @@ def prepare():
     for task,r in enumerate(receipts):
         assert r['task']==task and r['n']==EXPECTED[task] and r['init_index']==0
         assert sha(CACHE/f'task{task}.pt')==r['cache_sha256']
+    submitted=read(OUT/'submitted_code_receipt.json')
+    assert submitted['code_sha256']=={p:sha(ROOT/p) for p in CODE},'local/server execution code mismatch'
     m=read(DEV/'manifest.json');cases=m['cases']
     assert len(cases)==50 and all(c['init_index'] in (1,2) for c in cases)
     assert {g:sum(c['group']==g for c in cases) for g in diag.GROUPS}==dict(Clean=10,Lighting=10,Background=10,Sensor=20)
