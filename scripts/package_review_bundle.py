@@ -16,6 +16,12 @@ REPORTS={
 DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/','docs/data/soh_spatial9_heldout_v1/','docs/data/soh_spatial9_confirmation_v1/','docs/data/soh_spatial9_confirmation_v2/','docs/data/soh_spatial9_confirmation_v3/')
 
 def choose(path,profile,focus='all'):
+ if focus=='pixel-canon':
+  reports=path in ('docs/PIXEL_CANON_STAGE1_PROTOCOL.md','docs/PIXEL_CANON_STAGE1_FINDINGS.md') or (path.startswith('docs/data/pixel_canon_stage1_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
+  code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/pixel_canon_probe.py','scripts/probe_pixel_canon_stage1.py',
+   'tests/test_pixel_canon_probe.py','scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py',
+   'scripts/phase3_smolvla_common.py','dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','dacsc/smolvla_v1_hook.py')
+  return reports or (profile=='review' and code)
  if focus=='source-contraction':
   reports=path in ('docs/SOURCE_CONTRACTION_PROTOCOL.md','docs/SOURCE_CONTRACTION_FINDINGS.md','docs/NATIVE_PULLBACK_CENSUS_PROTOCOL.md') or (path.startswith('docs/data/source_contraction_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/source_contraction.py','dacsc/pullback_moments.py',
@@ -50,12 +56,13 @@ def choose(path,profile,focus='all'):
  report=report or choose(path,'reports','ameb-spec')
  report=report or choose(path,'reports','native-census')
  report=report or choose(path,'reports','source-contraction')
+ report=report or choose(path,'reports','pixel-canon')
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
  return code or report
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec','native-census','source-contraction'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec','native-census','source-contraction','pixel-canon'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
  rev=subprocess.check_output(['git','rev-parse',a.ref+'^{commit}'],cwd=ROOT,text=True).strip()
  tree=subprocess.check_output(['git','ls-tree','-rz',rev],cwd=ROOT).split(b'\0');chosen=[]
  for entry in tree:
@@ -75,7 +82,8 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,focus=a.focus,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   latest = ('Read docs/SOURCE_CONTRACTION_FINDINGS.md for the source-only finite-intervention gate; audit PASS is not candidate admission.\n' if any(r['path']=='docs/SOURCE_CONTRACTION_FINDINGS.md' for r in records) else '')
+   latest = ('Read docs/PIXEL_CANON_STAGE1_FINDINGS.md: all pixel arms still use privileged geometry masks; screen results are not task success.\n' if any(r['path']=='docs/PIXEL_CANON_STAGE1_FINDINGS.md' for r in records) else '')
+   latest += ('Read docs/SOURCE_CONTRACTION_FINDINGS.md for the source-only finite-intervention gate; audit PASS is not candidate admission.\n' if any(r['path']=='docs/SOURCE_CONTRACTION_FINDINGS.md' for r in records) else '')
    latest += ('Start with docs/NATIVE_PULLBACK_CENSUS_FINDINGS.md for the214-source-frame native executed-action spectral census;no repair policy or success-rate experiment.\n' if any(r['path']=='docs/NATIVE_PULLBACK_CENSUS_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/AMEB_SPEC_AUDIT_V1.md. The earlier pre-model mathematical gate is BLOCKED;tests PASS means that counterexample audit ran correctly,not that AMEB passed.\n' if any(r['path']=='docs/AMEB_SPEC_AUDIT_V1.md' for r in records) else '')
    latest += ('Read docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md for source-init0 token dependence, language sensitivity and privileged source-render mediator controls;not task correctness or policy success.\n' if any(r['path']=='docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md' for r in records) else '')
@@ -85,6 +93,7 @@ def main():
    guide=('This focused bundle covers literal AMEB mathematical counterexamples and historical-source attribution only. It contains no new covariance/native-action G,adapter or policy result.\n' if a.focus=='ameb-spec' else ('This focused bundle covers source-init0 token dependence, text sensitivity and privileged known-style oracle controls only. No task-correctness labels or new policy-success claim.\n' if a.focus=='source-audit' else 'For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\n'))
    if a.focus=='native-census':guide='Source-only descriptive measurement:214frames,three cuts,two views,two physical command components,two aggregation definitions,ten task-LOTO folds. No trained adapter or Blind/Dev evaluation.\n'
    if a.focus=='source-contraction':guide='Source-only fixed contraction candidate, nested LOTO calibration and known-style finite diagnostics. No Dev, Blind, new training or policy-success result.\n'
+   if a.focus=='pixel-canon':guide='Source-only uint8 RGB diagnostic with true simulator masks, source-task LOTO donor-free references and explicit privileged Clean-donor positive control. No depth model,training,Dev/Blind or closed-loop success result.\n'
    z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFocus: {a.focus}\n{latest}{guide}Use BUNDLE_MANIFEST.json for exact included files. Model weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
