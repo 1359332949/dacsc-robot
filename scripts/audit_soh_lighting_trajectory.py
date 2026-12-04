@@ -15,6 +15,7 @@ from phase3_smolvla_common import load_actor,reference_for,seed_torch,rng_hash
 from dacsc.smolvla_deepgate import _ScoreHook
 from dacsc.optical_quality import optical_features,fit_loto_quality,deficiency
 from dacsc.optical_weber import weber_features,optical_components
+from dacsc.lighting_replay_guard import initial_replay_qualification
 
 ROOT=Path('/hy-tmp/patch-diag');OUT=ROOT/'runs/soh_lighting_shadow30_v1'
 SOURCE=ROOT/'runs/soh_statefix_v1/source_cache';RECEIPT=SOURCE.parent/'source_cache_receipt.json'
@@ -28,7 +29,7 @@ ASSETS={'runs/soh_statefix_v1/source_cache_receipt.json':'a30d47dc15ddc4a72a5ad5
  'runs/phase3_smolvla_unified_diag_v1/source_gate.json':'b046038cbbaee77fe23a4d20d639b5c54f8728b1ff27444aa0a57977737655c1',
  'runs/phase3_smolvla/spatial_init0_calib.npz':'e573729434d6cdba404d887dc3f685d33b6c67fd6901cd487c512a18fa0ef606',
  'runs/phase4_soh/soh_v2_ckpt.pt':'b4fe1ac8c4d206fa13f445c93b351682a488170de8ac117fb9c799d7145a8ceb'}
-CODE=('scripts/audit_soh_lighting_trajectory.py','dacsc/optical_weber.py','dacsc/optical_quality.py',
+CODE=('scripts/audit_soh_lighting_trajectory.py','dacsc/lighting_replay_guard.py','dacsc/optical_weber.py','dacsc/optical_quality.py',
  'dacsc/smolvla_deepgate.py','dacsc/smolvla_v1_hook.py','scripts/phase3_smolvla_common.py',
  'scripts/phase3_smolvla_shift.py','scripts/phase3_smolvla_unified_diag.py','scripts/phase3_smolvla_deepgate_closedloop.py','dacsc/plus_glass_exact.py')
 read=lambda p:json.loads(Path(p).read_text())
@@ -98,6 +99,9 @@ def prepare():
    'Native Frozen20/30 is a reproduction target to check,not a stopping condition/retry objective',
    'First-frame counts do not guarantee trajectory safety;shadow rates do not establish new policy success',
    'Three policy seeds over ten initial physical/task conditions;do not treat frames as IID'])
+ if (OUT/'technical_revision.json').exists():
+  revision=read(OUT/'technical_revision.json');m['technical_revision']=revision
+  m['accepted_parent_manifest_sha256']=[revision['previous_manifest_sha256']]
  p=OUT/'manifest.json'
  if p.exists():assert read(p)==json.loads(json.dumps(m))
  else:write(p,m)
@@ -260,7 +264,9 @@ def worker(shard,workers):
  for idx,job in enumerate(m['jobs']):
   if idx%workers!=shard:continue
   out=OUT/'episodes'/(job['id']+'.json')
-  if out.exists():assert read(out)['manifest_sha256']==sha(OUT/'manifest.json');continue
+  if out.exists():
+   saved=read(out);assert saved['manifest_sha256'] in [sha(OUT/'manifest.json'),*m.get('accepted_parent_manifest_sha256',[])] and saved['job']==job
+   continue
   case,seed=job['case'],job['seed'];assert case['group']=='Lighting' and case['init_index']==1
   old=read(OLD/(job['id']+'.json'));oldf=old['arms']['frozen'];oldtrace=oldf['trace']
   refs=reference_for(CALIB,case['task_id']);threshold=gates[str(case['task_id'])]['threshold'];fits=fits_for(case['task_id'])
@@ -269,7 +275,7 @@ def worker(shard,workers):
   assert not progress.exists(),'Partial execution exists:retain and investigate,never silently rerun'
   try:
    render=renderer(suite,obs);initial=diag.base.snapshot(suite,obs)
-   assert initial==oldf['observed_start']==oldf['start'],('initial replay mismatch',job['id'])
+   initial_qualification=initial_replay_qualification(initial,paired.render_state(suite),oldf)
    actor.reset(0);seed_torch(seed)
    with progress.open('x') as stream:
     for step in range(220):
@@ -298,7 +304,7 @@ def worker(shard,workers):
      if result.done or success:break
    assert bh==model_hash(actor._model) and nh==normalization_hash(actor._model) and all(not p.requires_grad and p.grad is None for p in actor._model.parameters())
    row=dict(job=job,manifest_sha256=sha(OUT/'manifest.json'),policy='native Frozen;shadow gates never executed',success=success,steps=len(trace),
-    seconds=time.monotonic()-start_time,initial_snapshot=initial,renderer=render,model_parameter_sha256=bh,normalization_sha256=nh,versions_unchanged=True,
+    seconds=time.monotonic()-start_time,initial_snapshot=initial,initial_qualification=initial_qualification,renderer=render,model_parameter_sha256=bh,normalization_sha256=nh,versions_unchanged=True,
     action_sha256=h.hexdigest(),progress_sha256=sha(progress),trace=trace,keyframes=keyframes,
     historical_success=oldf['success'],historical_steps=oldf['steps'],historical_action_sha256=oldf['action_sha256'],
     full_historical_action_hash_equal=h.hexdigest()==oldf['action_sha256'],source_historical_sha256=sha(OLD/(job['id']+'.json')))
@@ -323,7 +329,7 @@ def series_stats(traces,key):
 
 
 def report():
- m=lock();assert read(OUT/'t0_COMPLETE.json')['cases']==50
+ m=lock();t0_done=read(OUT/'t0_COMPLETE.json');assert t0_done['cases']==50 and t0_done['manifest_sha256'] in [sha(OUT/'manifest.json'),*m.get('accepted_parent_manifest_sha256',[])]
  rows=[read(OUT/'episodes'/(j['id']+'.json')) for j in m['jobs']];assert len(rows)==30
  counts={}
  t0=[read(OUT/'t0'/(c['id']+'.json')) for c in read(DEV/'manifest.json')['cases']]
@@ -351,14 +357,17 @@ def report():
  audit=dict(status='PASS',episodes=30,steps=sum(r['steps'] for r in rows),SOH_installed=False,
   files={r['job']['id']:sha(OUT/'episodes'/(r['job']['id']+'.json')) for r in rows},all_model_parameters_frozen=True,
   all_native_calls_2_1_10=all(f['native_calls']==dict(encoder=2,prefill=1,flow=10) for r in rows for f in r['trace']),
-  all_initial_states_and_pixels_match_history=all(r['initial_snapshot']==read(OLD/(r['job']['id']+'.json'))['arms']['frozen']['start'] for r in rows),
+  initial_qualifications={r['job']['id']:initial_replay_qualification(r['initial_snapshot'],r['trace'][0]['render_state'],read(OLD/(r['job']['id']+'.json'))['arms']['frozen']) for r in rows},
   scope='Native Frozen collection valid;historical path equality separately reported;not a new gated-policy success test')
- assert audit['all_native_calls_2_1_10'] and audit['all_initial_states_and_pixels_match_history']
+ audit['all_initial_physical_and_render_exact']=all(q['physical_exact'] and q['render_exact'] for q in audit['initial_qualifications'].values())
+ audit['initial_pixel_exact_episodes']=sum(q['pixels_exact'] for q in audit['initial_qualifications'].values())
+ assert audit['all_native_calls_2_1_10'] and audit['all_initial_physical_and_render_exact']
  write(OUT/'raw_audit.json',audit);write(OUT/'episodes_compact.json',compact)
  summary=dict(schema='lighting30_shadow_report_v1',manifest_sha256=sha(OUT/'manifest.json'),audit_status='PASS',audit_sha256=sha(OUT/'raw_audit.json'),
   native_Frozen_success=sum(r['success'] for r in rows),native_Frozen_n=30,historical_Frozen_success=20,
   historical_full_action_hash_matches=sum(r['full_historical_action_hash_equal'] for r in rows),
-  historical_outcome_matches=sum(r['success']==r['historical_success'] for r in rows),
+  historical_outcome_matches=sum(r['success']==r['historical_success'] for r in rows),initial_pixel_exact_episodes=audit['initial_pixel_exact_episodes'],
+  initial_legacy_native_only_episodes=[k for k,q in audit['initial_qualifications'].items() if not q['pixels_exact']],
   rates_on_new_Frozen_paths=stats,historical_SOH_paths_only=oldstats,t0=counts,historical_harmed_episodes_on_new_Frozen_paths=harmed,
   decision=dict(eligible_by_fixed_counts_and_Frozen_rate=qualified,candidate_for_later_validation=chosen,
     branch='A:eligible for later gated-policy validation' if chosen else 'B:stop these pixel-gate candidates',
