@@ -50,10 +50,10 @@ def main():
    active_views=sum(not g['passthrough'] for r in e['textures'] for g in r['candidate']['gate']))
  valid=[r for r in e['geometry'] if r['status']=='VALID'];responses=[r['responses']['candidate']['xyz'] for r in valid]
  defined=[r for r in responses if r['cosine'] is not None and r['amplitude'] is not None]
- geo=dict(total=len(e['geometry']),valid=len(valid),excluded=len(e['geometry'])-len(valid),defined_xyz=len(defined),
+ geo=dict(total=len(e['geometry']),valid=len(valid),excluded=len(e['geometry'])-len(valid),defined_xyz=len(defined),valid_tasks=sorted(set(r['task'] for r in valid)),
   minimum_cosine=min((r['cosine'] for r in defined),default=None),amplitude_range=[min((r['amplitude'] for r in defined),default=None),max((r['amplitude'] for r in defined),default=None)])
  gates=dict(clean=source['candidate']['full_chunk_bit_exact']==214,
-  geometry=len(valid)>0 and len(defined)==len(valid) and all(r['cosine']>.99 and .99<=r['amplitude']<=1.01 for r in defined),
+  geometry=set(r['task'] for r in valid)==set(range(10)) and len(defined)==len(valid) and all(r['cosine']>.99 and .99<=r['amplitude']<=1.01 for r in defined),
   texture=texture['xyz']['candidate_recovery']>0 and texture['xyz']['advantage_ci95'][0]>0)
  audit=dict(status='PASS',scope='independent saved-evidence consistency,not a second rollout',manifest_sha256=sha(OUT/'manifest.json'),
   evaluation_sha256=sha(OUT/'evaluation.json'),calibration_sha256=sha(OUT/'calibration.json'),native_census_first_actions_bit_exact=len(primal),
