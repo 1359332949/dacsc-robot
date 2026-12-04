@@ -15,8 +15,8 @@ CODE=('scripts/measure_native_pullback.py','scripts/preflight_native_pullback.py
 
 def prepare():
  OUT.mkdir(parents=True,exist_ok=True);assert sha(RECEIPT)==RECEIPT_HASH
-    pre=read(OUT/'preflight.json');assert pre['status']=='PASS' and all(r['all_six_cut_features_bit_exact'] for r in pre['records'])
-    assert all(sha(ROOT/p)==h for p,h in pre['code_sha256'].items())
+ pre=read(OUT/'preflight.json');assert pre['status']=='PASS' and all(r['all_six_cut_features_bit_exact'] for r in pre['records'])
+ assert all(sha(ROOT/p)==h for p,h in pre['code_sha256'].items())
  receipt=read(OUT/'submitted_code_receipt.json');assert receipt['code_sha256']=={p:sha(ROOT/p) for p in CODE}
  from robosuite.controllers import load_controller_config
  controller=load_controller_config(default_controller='OSC_POSE')
