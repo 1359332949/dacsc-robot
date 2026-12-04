@@ -1,0 +1,904 @@
+{
+  "schema": "smolvla_border_probe_v1",
+  "source_commit": "fe4eac663e1dbbe7488cc8d0b838110fe46b2f2c",
+  "code_sha256": {
+    "dacsc/smolvla_border_router.py": "ed08b455ce10d75fa28ba540d0f2ac1247f61bd68ecc75428de1320a4ae8ddff",
+    "scripts/probe_smolvla_border.py": "6b30837f6b8f6068199e8ab40f1a529bbe76e0766d2eebf9dc05c8916a48b012",
+    "tests/test_smolvla_border_router.py": "0349cd1c7a060f3a94caa3430974ce900f584da4cc29b2541351ba069b98d115",
+    "scripts/phase3_smolvla_unified_diag.py": "f0597abe16b618621e70c49cd11e40fdf39814087b4c318bf7141340c88b4652",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "scripts/phase3_smolvla_shift.py": "6774b71d8be173de9fb52610ec47ba7ed6e52fc39027ac394051cf8ba062d0ae",
+    "dacsc/plus_glass_exact.py": "f7737aadd9794acfecb7068672171444d74edd81f5876026a8a6f08ca4c271c1",
+    "scripts/audit_soh_lighting_trajectory.py": "79f1e265f9cf4a85f10093be116fb551f1b2cd9e0b6313f4acac27c889f9f5bd"
+  },
+  "dev_manifest_sha256": "4004de56f94edae4e2db8468f5fc3d4d80feb5021ce29ce5664925382e896d5f",
+  "cases": [
+    {
+      "task_id": 0,
+      "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t00_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 0,
+      "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t00_motion_blur_i1",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 0,
+      "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t00_gaussian_blur_i1",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 0,
+      "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t00_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+      "bddl_sha256": "ed5cf38905f9db5484277efc8cb25b2e24b2acf0d1e3108ef7a0bdd0c5c91855",
+      "dev_case_id": "6b142b87741e2537ff1f11b4",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_120",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_120.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "58682765adb0a091114a861647a433beed4f06020a0ed0300d3fe93b58eb5faf"
+    },
+    {
+      "task_id": 0,
+      "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t00_table_texture_i1",
+      "group": "Background",
+      "subgroup": "table_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_table_12.bddl",
+      "bddl_sha256": "d7990d85e6ca77eec5b023d0833aa1a81f3d745cfc49ec3bbeb21ff044c6062e",
+      "dev_case_id": "1f80bb87b8b30a1a90c033fb",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CarbonFiber001_GLOSS_6K",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop250/tabletop_table_CarbonFiber001_GLOSS_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "39e28fbec63d44b2336d336962b0623f2ba6d284ab0e69a1934c04100d9495e8"
+    },
+    {
+      "task_id": 1,
+      "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t01_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 1,
+      "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t01_gaussian_blur_i1",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 1,
+      "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t01_zoom_blur_i1",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 1,
+      "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t01_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+      "bddl_sha256": "76e44f8cfcf7984ae5aff7dd00e82c4ab2e7a6e83a1f3cef0cb434c12194747d",
+      "dev_case_id": "48c5f5e426f8006a5c08d586",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_300",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_300.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "b2d06d8bb53167eac79bbd140fe8eb300eb722f84394faf0093cc54395716bff"
+    },
+    {
+      "task_id": 1,
+      "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t01_table_texture_i1",
+      "group": "Background",
+      "subgroup": "table_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_table_9.bddl",
+      "bddl_sha256": "424c5234cbfb3af1af85bbd625fad1591c380ffbc971353eab4047fa0570b51f",
+      "dev_case_id": "59e33e7a354085f721bae4a6",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricLeatherBlack001_REFL_6K",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop250/tabletop_table_FabricLeatherBlack001_REFL_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "1db86f7012cd89c193d03e9b06aea30199d047f82cb4efbdfaf7a873201c733e"
+    },
+    {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_zoom_blur_i1",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_fog_i1",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+      "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+      "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b"
+    },
+    {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_table_texture_i1",
+      "group": "Background",
+      "subgroup": "table_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_table_5.bddl",
+      "bddl_sha256": "98743f3aceacf7ed935a4406c1799ae30dfcde5c1acd52c06d9cbb711ee3a015",
+      "dev_case_id": "0148badb05249d5c6f02efea",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricLinen001_REFL_6K",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop250/tabletop_table_FabricLinen001_REFL_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "42e16f4330fd8036df3d9e148bb3ee3e7e1ee5a8a57164baa92f3378c50efe3b"
+    },
+    {
+      "task_id": 3,
+      "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t03_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 3,
+      "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t03_fog_i1",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 3,
+      "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t03_glass_blur_i1",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 3,
+      "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t03_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_21.bddl",
+      "bddl_sha256": "6d461011524d86653baf392253cd9f3b3a1b20d60d316ebea5d4c4aad751d346",
+      "dev_case_id": "c03e1a782928638880efb08d",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_455",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_455.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "becf7a10e2c69a9ca3c40886632bde0c1dc2bc0456c68718d8b0bb169dd5a568"
+    },
+    {
+      "task_id": 3,
+      "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t03_table_texture_i1",
+      "group": "Background",
+      "subgroup": "table_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_table_11.bddl",
+      "bddl_sha256": "7aa14622e482c4f9a88e11c22637ece309d6708db3cb2138e6c01a18686de9da",
+      "dev_case_id": "e67548ff2cbebe1ca8a7b35e",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricWeaveRug001_GLOSS_6K",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop250/tabletop_table_FabricWeaveRug001_GLOSS_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "f59e8887bec5d921e4afdde79e99dd6ae70e6bea7bac28f5762dfa929161e1f4"
+    },
+    {
+      "task_id": 4,
+      "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t04_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 4,
+      "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t04_glass_blur_i1",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 4,
+      "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t04_motion_blur_i1",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 4,
+      "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t04_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12.bddl",
+      "bddl_sha256": "3d695605a5143a606fa2557f3a613e25e967161931dd49fc11df2678effbbeeb",
+      "dev_case_id": "734d3d4af8d6b04b33187f95",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_401",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_401.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "1d453b5acf5b20746f8eed09ff3ed4e1db8b42acb5f5a7fc2e4180172e31cdc8"
+    },
+    {
+      "task_id": 4,
+      "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t04_scene_texture_i1",
+      "group": "Background",
+      "subgroup": "scene_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_tb_1.bddl",
+      "bddl_sha256": "b52e3befa52d1556c3d16b76567cac4571145c82d7b3ef84f055e544aedddf57",
+      "dev_case_id": "c71fb60309bb3abd27edef73",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_Cobblestone01_COL_VAR2_6K_Wall_dark_gray_plaster",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop_table_Cobblestone01_COL_VAR2_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "dark-gray-plaster"
+        }
+      },
+      "scene_sha256": "d613eb39c9695a9d1144081425f70f54cd5cb639826e22afc9c3cac0fa33469e"
+    },
+    {
+      "task_id": 5,
+      "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t05_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 5,
+      "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t05_motion_blur_i1",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 5,
+      "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t05_gaussian_blur_i1",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 5,
+      "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t05_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_15.bddl",
+      "bddl_sha256": "ea3b1f7a75d638cbaf972d9403c0df3b625e3f29a839d6f668829c5f64b0d085",
+      "dev_case_id": "36f206329f1c1c5275cdfc66",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_224",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_224.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "76509dafbce5ef6e16cd56969e3eebdc0a67184b255cfdccdf43a6e6f9a828af"
+    },
+    {
+      "task_id": 5,
+      "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the ramekin and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t05_scene_texture_i1",
+      "group": "Background",
+      "subgroup": "scene_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_tb_17.bddl",
+      "bddl_sha256": "386873311c415dc41f09f2e5dbdbdb166eb943c031ea36304ef7682abd871275",
+      "dev_case_id": "19e130adbbfed3d5a48b12a8",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CliffDesert006_DISP_VAR1_HIRES_Wall_gray",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "gray"
+        }
+      },
+      "scene_sha256": "cda7cc4006aaa55c6c2113f546bcdc5fd491f1c1e7bddab67d4e36c8af1ff860"
+    },
+    {
+      "task_id": 6,
+      "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t06_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 6,
+      "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t06_gaussian_blur_i1",
+      "group": "Sensor",
+      "subgroup": "gaussian_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 6,
+      "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t06_zoom_blur_i1",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 6,
+      "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t06_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_26.bddl",
+      "bddl_sha256": "e3e2d76e5325d2851d48a9adadc46cb7f4bd2427eadf5e63cb3d71bc95dfeaf7",
+      "dev_case_id": "32c1ebe6e4d6cb178bfb0a0b",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_144",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_144.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "13281d01c93cd95e048c8f1fbd61576d6e22c474dde70d4ae7b854a82522359a"
+    },
+    {
+      "task_id": 6,
+      "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the cookie box and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t06_scene_texture_i1",
+      "group": "Background",
+      "subgroup": "scene_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_tb_2.bddl",
+      "bddl_sha256": "7acd3853dd268da050b1ba73e563a220f206e1920bd55fee795f3df1314c144c",
+      "dev_case_id": "34f60c2ad49319e81d18c70b",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_Bricks02_NRM_6K_Wall_gray_ceramic",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop_table_Bricks02_NRM_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "gray-ceramic"
+        }
+      },
+      "scene_sha256": "44a4402106f156d3e766c0f895b2d9a0ce3a0bec2b9f32120681088205962326"
+    },
+    {
+      "task_id": 7,
+      "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t07_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 7,
+      "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t07_zoom_blur_i1",
+      "group": "Sensor",
+      "subgroup": "zoom_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 7,
+      "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t07_fog_i1",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 7,
+      "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t07_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_37.bddl",
+      "bddl_sha256": "82a8e7f0b2fa89a14546a4218caa6781812705dbfb6cf314e7161e0b3381cfa2",
+      "dev_case_id": "58374a4e57b5316b75daa5a8",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_514",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_514.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "ad5902b0fefe5081c835d6d7588a7a0ac4a53a31f6365efd795f0176513dee7f"
+    },
+    {
+      "task_id": 7,
+      "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the stove and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t07_scene_texture_i1",
+      "group": "Background",
+      "subgroup": "scene_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_tb_20.bddl",
+      "bddl_sha256": "deb9a336c9a0d70a124227dedadd551e6b892a8bc00586fcd362d6eae187ad7a",
+      "dev_case_id": "451d4d5283da4bf94b611a95",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_WoodFine001_GLOSS_6K_Wall_light_blue",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop_table_WoodFine001_GLOSS_6K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-blue"
+        }
+      },
+      "scene_sha256": "bbc132df914a4b3ef64a985fd8403b2b2dd39265aad0f944f470627d5e9ada80"
+    },
+    {
+      "task_id": 8,
+      "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t08_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 8,
+      "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t08_fog_i1",
+      "group": "Sensor",
+      "subgroup": "fog",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 8,
+      "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t08_glass_blur_i1",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 8,
+      "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t08_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_11.bddl",
+      "bddl_sha256": "0d73085c5f5b39134d6a2d4136dd8e9bdf75c924f576b685b884eadbc9319918",
+      "dev_case_id": "4dfb95e2a8d148b52ea21f18",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_356",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_356.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "26d9f29ff24c8affac388910761116ea9f64bb9fcb2ed16a9bf84468e9266e7c"
+    },
+    {
+      "task_id": 8,
+      "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "language": "pick up the black bowl next to the plate and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t08_table_texture_i1",
+      "group": "Background",
+      "subgroup": "table_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_table_1.bddl",
+      "bddl_sha256": "8fd213a1fae415951129150053fb811401770a1ab1552ebd0f5fcc2a18cf4e4d",
+      "dev_case_id": "05f7d8f8b9e140d46dcbf95e",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_FabricModeledWool001_REFL_3K",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop250/tabletop_table_FabricModeledWool001_REFL_3K.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "41a0e05d8eaff42575818087f8bc8ef067d535c60d2f210d0e3cdd37692b5f0e"
+    },
+    {
+      "task_id": 9,
+      "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t09_clean_i2",
+      "group": "Clean",
+      "subgroup": "Clean",
+      "init_index": 2
+    },
+    {
+      "task_id": 9,
+      "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t09_glass_blur_i1",
+      "group": "Sensor",
+      "subgroup": "glass_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 9,
+      "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t09_motion_blur_i1",
+      "group": "Sensor",
+      "subgroup": "motion_blur",
+      "init_index": 1,
+      "severity": 3
+    },
+    {
+      "task_id": 9,
+      "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t09_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5.bddl",
+      "bddl_sha256": "7c8029a55c08beb91f0c409da213770b8c97f06e9aad0fc0121f5801a1de9ff4",
+      "dev_case_id": "83326bf78cf7e67f0fc7696c",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_170",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_170.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "4eba7d8c28aad2613108f80ee12745efd47680b6211e18e6fe35b2826105f36f"
+    },
+    {
+      "task_id": 9,
+      "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t09_scene_texture_i1",
+      "group": "Background",
+      "subgroup": "scene_texture",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_tb_2.bddl",
+      "bddl_sha256": "ddd6a3de2ed1e95b58b0187813c488b8a86b428a72bd4b556d0be2fd6697e0de",
+      "dev_case_id": "127d45f4df2db7bc96805eba",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CliffDesert006_AO_HIRES_Wall_canvas",
+      "scene_settings": {
+        "scene_xml": "scenes/tabletop_table_CliffDesert006_AO_HIRES.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "canvas"
+        }
+      },
+      "scene_sha256": "dbab68c6cc518c7fa71d45ff7967a60e804d7cf5b95d64d0b97026721936bdec"
+    }
+  ],
+  "native_frozen_records": {
+    "t00_clean_i2": "0ea9bce86625d0755102480e76a269fdabead8b72f9bbadf97e2b7c993fe3653",
+    "t00_motion_blur_i1": "095dac5c9fc2c14e9650601e52acba388b9cbaa7a5df71c24da8cd6242b22acc",
+    "t00_gaussian_blur_i1": "5e5bc76cfe1b1433c08d64f8b602bf8aa6e50ff5f133356e677c05afbeb55e1c",
+    "t00_light_asset_i1": "9cd0791c165e5cc1b88d26c598879f8e7f006f14e72d0130beb243e0d7485772",
+    "t00_table_texture_i1": "113894aa338b6cb2c615dd5b4e276071fa2ccd0cf265518e751abb4c20927009",
+    "t01_clean_i2": "d45575816b84550a41f31f38fc3a2946a70ffc01cc2d88a9ab7c29b37b0667b7",
+    "t01_gaussian_blur_i1": "f5e8d5f39d2bed6772b7394887ed096645cee032f78a80ebe9f4d4e02cca63a3",
+    "t01_zoom_blur_i1": "d8d01a7a87e42f5a1166d2bb88590bf6304338528a869a3a078e156921298dfc",
+    "t01_light_asset_i1": "29397c19e5e93b08296e6d563992be266cf8146325be52da010410b80fd1a8f8",
+    "t01_table_texture_i1": "9133055a467238663b45edec433dd6df1ec6bfd0cf054a272e2f2047f3d7b0bb",
+    "t02_clean_i2": "2aadeb2b6d836b9b89f94f78e93fb3a3145aaa13da6d33a3fd7a0a100dafb4ec",
+    "t02_zoom_blur_i1": "87096d80d2f804c56f92b328da23cdaaba37946909f702cbcadb4e48dee7bd34",
+    "t02_fog_i1": "532b6fa032e34394c06f7f9d4fb89503938dd0733b34d0bce8520cfa8eca3a58",
+    "t02_light_asset_i1": "f510ed1977320cfe034f5640301a84865e207c3b70adf97ba34f8ecee3800d87",
+    "t02_table_texture_i1": "1e16b0489f5db287dfe4e3ab56c8b99f5f39a7e91fd48a35c2070df1e906aed3",
+    "t03_clean_i2": "d5d400a72477af47aa9c149aefb0c42a8473d918a73510d576776ba4f66c1381",
+    "t03_fog_i1": "71fbfa3f788d60af32b3616942c3581c2deca4d1e3229fd08ef479edc1e3d8d2",
+    "t03_glass_blur_i1": "7d764d0e32e44d008247f6463977e2dfacb31d0ab1acf9cb8021f10a9f125df1",
+    "t03_light_asset_i1": "60767c2bed1e219be2c0083e3bc36d943df994ae11fa27e74c015cafe902ed6a",
+    "t03_table_texture_i1": "a464883e68f0253e982bf2224949fa5a46061bfaa5d579bc8133388a982d3966",
+    "t04_clean_i2": "2c0fba0ad640488e9b931beadbf8cefe2e2d33511cb8b888a35ea0959bd6d99f",
+    "t04_glass_blur_i1": "8139e4c10500bf14bb4feeba0c7073bc2df7183c7f384457a633cf9da407ac21",
+    "t04_motion_blur_i1": "3a47e94379255ea05577f5ce6a2e515426cc9200f3e45721cc372b135f9dba79",
+    "t04_light_asset_i1": "aece1ecc0049ebe613528040b02ec9176802a874e37bd908b4b4a97d2d38a464",
+    "t04_scene_texture_i1": "0b70ebfdda4b02705c2889355ba744a86f756ebe5b095df34b7a83a96724c80a",
+    "t05_clean_i2": "91e7f71b6b25e533b01a445e77e4979e378301c5e260b3f2e9cfda32dd317ab1",
+    "t05_motion_blur_i1": "bc6816caf8754f806c5349214d5300bb91f01e2168c96d134b8f202ac937f0c1",
+    "t05_gaussian_blur_i1": "534a42ce8a1aa65a5744a9003e2276ffe29826f800545d2bc8930c7eb3e1b282",
+    "t05_light_asset_i1": "49dac6c615f662c73558b9cf2c3b6724e601901ae84d3d67eb0723495bf84c17",
+    "t05_scene_texture_i1": "a55b76b159209a2cc81989b51992f9a2022155c13e998775b05b28703a9cac22",
+    "t06_clean_i2": "90dc2ea4267b432da6e0385f3d84af9447a4f20e96fa82f16febc4bb9f68ae60",
+    "t06_gaussian_blur_i1": "4fc7a979aa03b4ca7148bdb248d42c5157da43c82091796ee9b3729ecfbe18be",
+    "t06_zoom_blur_i1": "6843e11b423b75924a817860eb775bda8faa3fdf7b8dea2a31ff0365e0e3f6bd",
+    "t06_light_asset_i1": "708ed95f8f2110242b362b709a428c2e91c2373df24e456b05999b651891ae23",
+    "t06_scene_texture_i1": "2f7258e4854e88120644165b5c29aaa77e441926656d4c4708f20dc67a0b42b3",
+    "t07_clean_i2": "f445afc1f8d386abba88de93744881b69a50ee2c5d92190699e0a359e0acd251",
+    "t07_zoom_blur_i1": "24df5d7167b6c85c85fc691f9a729aa6afc789945dab2a5351957c31038505fe",
+    "t07_fog_i1": "22f7689899cc466c8041faaed3c821ff8bc96d9ce82177240f42520232f19e9a",
+    "t07_light_asset_i1": "76548ac1314707ffd4e76cef32a08ea6f7e8c0b9f3bbd119720e51afae82e9eb",
+    "t07_scene_texture_i1": "bb09425caa09f97178d250b5afc644d586cbe612e7c17bff19cf5bd52fa7f856",
+    "t08_clean_i2": "fb64ed8cb72b47c2e8a7f94589011a19a5b962a76f272efb888f736097f67db3",
+    "t08_fog_i1": "fe7861af4339548e0d895d6150ec23cc9b72adfd551c0f2ea416d52e9d93fbc0",
+    "t08_glass_blur_i1": "838d93b947839e9a517658c3d15a02d6ad067c472e42019c17df9a06652e6d6e",
+    "t08_light_asset_i1": "aef10e153df5ec4dad9fdfb8e2eb2da663e46281eeb0b241469e8067803eecc4",
+    "t08_table_texture_i1": "ec5779b35ea2ba07b6350e8135faa9fccff302edaaf4cef20888ad8ec75b28c7",
+    "t09_clean_i2": "ffedad80c3a78fb83faa27ec760fb49bad2766209b31bf327703fe82fd5785fa",
+    "t09_glass_blur_i1": "82c50ba816ab9e1e7fe4ab783452fe6d8b5ef8b37f988ed69692a9149ebd6941",
+    "t09_motion_blur_i1": "a92d8cbb9640bf9ea2e0a2197ed76825eb1ba1fe606cf679075f0df275d5c85b",
+    "t09_light_asset_i1": "2e6791611ceb95804586e4f3f41cf2a64df3cf18b3b0be4f4ee21a33eb3073d0",
+    "t09_scene_texture_i1": "bf5368b6253417331998ce3f38a90fefd41e90d8b075bc451425473360021436"
+  },
+  "protocol": {
+    "arms": [
+      "Frozen",
+      "zero",
+      "spatial",
+      "uniform",
+      "permuted"
+    ],
+    "lambda_log_bias": 0.6931471805599453,
+    "scope": "same50 Dev t0;zero suite.step;zero training;no blind",
+    "border": "full one-patch perimeter;exclude927 only from reference anchors;never remove token927",
+    "score": "unit L12 features;unit mean border prototype;cosine c;median m;clip((c-m)/max(1-m,1e-6),0,1);zero if prototype norm<=1e-8",
+    "pooling": "native connector.pixel_shuffle then channel mean;no assumed flatten order",
+    "uniform": "per-view same mean log bias",
+    "permuted": "private CPU generator seed20261204;fixed permutation;preserves histogram",
+    "attention": "all actual VLM prefix and all Euler Flow attention visual keys;causal/padding mask unchanged",
+    "execution": "native BF16 H50 E1 Euler10 RTX3090 NVIDIA EGL;both views symmetric;no domain dispatch",
+    "evaluation": "distance to historical clean Frozen at same physical init;XYZ/rotation separately;not success",
+    "selected_visuals": [
+      "t00_table_texture_i1",
+      "t04_scene_texture_i1"
+    ],
+    "latency": "5 interleaved CUDA-synchronized end-to-end rounds on final case;includes route compute;no preset latency claim",
+    "stopping": "all50 or explicit provenance failure;no tuning/no selection based on result"
+  }
+}

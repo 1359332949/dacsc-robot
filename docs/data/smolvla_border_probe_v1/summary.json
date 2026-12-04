@@ -1,0 +1,725 @@
+{
+  "schema": "smolvla_border_probe_v1",
+  "groups": {
+    "Clean": {
+      "n": 10,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.0,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.0,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.027956555131822824,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.02795655542760282
+          },
+          "rotation": {
+            "mean_error": 0.001440491888206452,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.001440491874179876
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.01931583913974464,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.019315839447535378
+          },
+          "rotation": {
+            "mean_error": 0.00122185374784749,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.001221853779324656
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.02277796557173133,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.02277796565784542
+          },
+          "rotation": {
+            "mean_error": 0.0012601020251167938,
+            "pooled_reduction_pct": null,
+            "mean_drift_from_Frozen": 0.0012601020009222754
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        }
+      }
+    },
+    "Lighting": {
+      "n": 10,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.04492690833285451,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.005119119893060997,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.044223659485578534,
+            "pooled_reduction_pct": 1.5653176979500638,
+            "mean_drift_from_Frozen": 0.02902645932932932
+          },
+          "rotation": {
+            "mean_error": 0.004736659227637574,
+            "pooled_reduction_pct": 7.4712191433892965,
+            "mean_drift_from_Frozen": 0.0011521261449452694
+          },
+          "cases_xyz_better_vs_Frozen": 6
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.03829312901943922,
+            "pooled_reduction_pct": 14.765715157310488,
+            "mean_drift_from_Frozen": 0.025625602001100856
+          },
+          "rotation": {
+            "mean_error": 0.004676513618323952,
+            "pooled_reduction_pct": 8.64614003936499,
+            "mean_drift_from_Frozen": 0.0013750139097699198
+          },
+          "cases_xyz_better_vs_Frozen": 7
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.04195649605244398,
+            "pooled_reduction_pct": 6.6116552209721124,
+            "mean_drift_from_Frozen": 0.018200751599639634
+          },
+          "rotation": {
+            "mean_error": 0.004520271619549021,
+            "pooled_reduction_pct": 11.698266225874477,
+            "mean_drift_from_Frozen": 0.0010597810328610794
+          },
+          "cases_xyz_better_vs_Frozen": 7
+        }
+      }
+    },
+    "Background": {
+      "n": 10,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.07844468392431736,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.006368302111513913,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.07715158089995384,
+            "pooled_reduction_pct": 1.6484265850457036,
+            "mean_drift_from_Frozen": 0.02204581797427052
+          },
+          "rotation": {
+            "mean_error": 0.006069507077336311,
+            "pooled_reduction_pct": 4.691910480147898,
+            "mean_drift_from_Frozen": 0.0010687010105949392
+          },
+          "cases_xyz_better_vs_Frozen": 7
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.07411995902657509,
+            "pooled_reduction_pct": 5.513088563037261,
+            "mean_drift_from_Frozen": 0.01979898044939205
+          },
+          "rotation": {
+            "mean_error": 0.006316431902814656,
+            "pooled_reduction_pct": 0.8145060926910919,
+            "mean_drift_from_Frozen": 0.0008583049145303017
+          },
+          "cases_xyz_better_vs_Frozen": 7
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.07286408990621566,
+            "pooled_reduction_pct": 7.114049976268366,
+            "mean_drift_from_Frozen": 0.016163208958657894
+          },
+          "rotation": {
+            "mean_error": 0.006084649637341499,
+            "pooled_reduction_pct": 4.4541303035791735,
+            "mean_drift_from_Frozen": 0.0009088105034038103
+          },
+          "cases_xyz_better_vs_Frozen": 7
+        }
+      }
+    },
+    "Sensor": {
+      "n": 20,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.18133354429155588,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.01294416857417673,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.17163508534431457,
+            "pooled_reduction_pct": 5.348408638419211,
+            "mean_drift_from_Frozen": 0.021533093277987678
+          },
+          "rotation": {
+            "mean_error": 0.013065451441798359,
+            "pooled_reduction_pct": -0.9369691604881103,
+            "mean_drift_from_Frozen": 0.0012039939596751876
+          },
+          "cases_xyz_better_vs_Frozen": 16
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.17557585015892982,
+            "pooled_reduction_pct": 3.1751952762631652,
+            "mean_drift_from_Frozen": 0.017077067610723733
+          },
+          "rotation": {
+            "mean_error": 0.012813757883850484,
+            "pooled_reduction_pct": 1.0074860318677326,
+            "mean_drift_from_Frozen": 0.0010937078077074163
+          },
+          "cases_xyz_better_vs_Frozen": 14
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.17759525030851364,
+            "pooled_reduction_pct": 2.0615567834661896,
+            "mean_drift_from_Frozen": 0.014650400068761338
+          },
+          "rotation": {
+            "mean_error": 0.013095520029310137,
+            "pooled_reduction_pct": -1.1692636283751057,
+            "mean_drift_from_Frozen": 0.0009828093378709793
+          },
+          "cases_xyz_better_vs_Frozen": 11
+        }
+      }
+    },
+    "Sensor/fog": {
+      "n": 4,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.07032163720577955,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.009834531578235328,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.06520717591047287,
+            "pooled_reduction_pct": 7.272955378357349,
+            "mean_drift_from_Frozen": 0.01586639461797224
+          },
+          "rotation": {
+            "mean_error": 0.01013732427963987,
+            "pooled_reduction_pct": -3.0788726335949645,
+            "mean_drift_from_Frozen": 0.0015469524233799445
+          },
+          "cases_xyz_better_vs_Frozen": 2
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.064305005595088,
+            "pooled_reduction_pct": 8.555875331919971,
+            "mean_drift_from_Frozen": 0.018680763177022
+          },
+          "rotation": {
+            "mean_error": 0.009492219716776162,
+            "pooled_reduction_pct": 3.4807134303857623,
+            "mean_drift_from_Frozen": 0.0010163069361847096
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.06953060999512672,
+            "pooled_reduction_pct": 1.1248702989352655,
+            "mean_drift_from_Frozen": 0.014666736008902063
+          },
+          "rotation": {
+            "mean_error": 0.009915776259731501,
+            "pooled_reduction_pct": -0.826116433201296,
+            "mean_drift_from_Frozen": 0.000821526353409431
+          },
+          "cases_xyz_better_vs_Frozen": 2
+        }
+      }
+    },
+    "Sensor/gaussian_blur": {
+      "n": 4,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.1792936958372593,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.016463894164189696,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.16471119225025177,
+            "pooled_reduction_pct": 8.133305255887924,
+            "mean_drift_from_Frozen": 0.023531622576475453
+          },
+          "rotation": {
+            "mean_error": 0.016099079279229045,
+            "pooled_reduction_pct": 2.2158480935461355,
+            "mean_drift_from_Frozen": 0.0008666463957460181
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.17249689251184464,
+            "pooled_reduction_pct": 3.7908769149273103,
+            "mean_drift_from_Frozen": 0.020114744444645876
+          },
+          "rotation": {
+            "mean_error": 0.016160178929567337,
+            "pooled_reduction_pct": 1.8447351009031943,
+            "mean_drift_from_Frozen": 0.001532615641352103
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.1775826085358858,
+            "pooled_reduction_pct": 0.9543488371875575,
+            "mean_drift_from_Frozen": 0.009671846357267996
+          },
+          "rotation": {
+            "mean_error": 0.016412496101111174,
+            "pooled_reduction_pct": 0.3121865493421194,
+            "mean_drift_from_Frozen": 0.000697487819560793
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        }
+      }
+    },
+    "Sensor/glass_blur": {
+      "n": 4,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.28044773638248444,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.019155027344822884,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.277545765042305,
+            "pooled_reduction_pct": 1.0347636880982503,
+            "mean_drift_from_Frozen": 0.0067785913390157
+          },
+          "rotation": {
+            "mean_error": 0.018705863039940596,
+            "pooled_reduction_pct": 2.3448899173912463,
+            "mean_drift_from_Frozen": 0.0010286799553206522
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.27968230471014977,
+            "pooled_reduction_pct": 0.2729320201360963,
+            "mean_drift_from_Frozen": 0.008508293117764286
+          },
+          "rotation": {
+            "mean_error": 0.018899596529081464,
+            "pooled_reduction_pct": 1.3334923054049153,
+            "mean_drift_from_Frozen": 0.0007528295718259197
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.2858669310808182,
+            "pooled_reduction_pct": -1.9323367584407336,
+            "mean_drift_from_Frozen": 0.007467235664007761
+          },
+          "rotation": {
+            "mean_error": 0.01924472046084702,
+            "pooled_reduction_pct": -0.4682484363478512,
+            "mean_drift_from_Frozen": 0.0011089869442482232
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        }
+      }
+    },
+    "Sensor/motion_blur": {
+      "n": 4,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.1815950870513916,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.007823892286978662,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.1606068927794695,
+            "pooled_reduction_pct": 11.557688378420961,
+            "mean_drift_from_Frozen": 0.04715774258728493
+          },
+          "rotation": {
+            "mean_error": 0.00836676883045584,
+            "pooled_reduction_pct": -6.938701653404533,
+            "mean_drift_from_Frozen": 0.0015126420989355206
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.16956762969493866,
+            "pooled_reduction_pct": 6.623228387808289,
+            "mean_drift_from_Frozen": 0.02864774128069491
+          },
+          "rotation": {
+            "mean_error": 0.007685343152843416,
+            "pooled_reduction_pct": 1.7708466458035699,
+            "mean_drift_from_Frozen": 0.0013533754624934606
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.16279117949306965,
+            "pooled_reduction_pct": 10.354854783599087,
+            "mean_drift_from_Frozen": 0.03454151194703149
+          },
+          "rotation": {
+            "mean_error": 0.00791757763363421,
+            "pooled_reduction_pct": -1.1974263348623726,
+            "mean_drift_from_Frozen": 0.001368692810551677
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        }
+      }
+    },
+    "Sensor/zoom_blur": {
+      "n": 4,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.19500956498086452,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.011443497496657073,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.19010440073907375,
+            "pooled_reduction_pct": 2.5153454612711457,
+            "mean_drift_from_Frozen": 0.01433111526919006
+          },
+          "rotation": {
+            "mean_error": 0.012018221779726446,
+            "pooled_reduction_pct": -5.022278226016685,
+            "mean_drift_from_Frozen": 0.0010650489249938023
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.19182741828262806,
+            "pooled_reduction_pct": 1.6317900604253532,
+            "mean_drift_from_Frozen": 0.00943379603349161
+          },
+          "rotation": {
+            "mean_error": 0.011831451090984046,
+            "pooled_reduction_pct": -3.390166288237517,
+            "mean_drift_from_Frozen": 0.0008134114266808879
+          },
+          "cases_xyz_better_vs_Frozen": 2
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.19220492243766785,
+            "pooled_reduction_pct": 1.438207681490844,
+            "mean_drift_from_Frozen": 0.006904670366597372
+          },
+          "rotation": {
+            "mean_error": 0.01198702969122678,
+            "pooled_reduction_pct": -4.749703442749786,
+            "mean_drift_from_Frozen": 0.0009173527615847725
+          },
+          "cases_xyz_better_vs_Frozen": 2
+        }
+      }
+    },
+    "Background/table_texture": {
+      "n": 5,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.08971907049417496,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.003558863652870059,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.07677869349718094,
+            "pooled_reduction_pct": 14.423217857383152,
+            "mean_drift_from_Frozen": 0.021274146768977202
+          },
+          "rotation": {
+            "mean_error": 0.0034283232875168324,
+            "pooled_reduction_pct": 3.6680350270781537,
+            "mean_drift_from_Frozen": 0.0012407342146206913
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.07328777462244034,
+            "pooled_reduction_pct": 18.314161951556805,
+            "mean_drift_from_Frozen": 0.021559953332718786
+          },
+          "rotation": {
+            "mean_error": 0.003299468872137368,
+            "pooled_reduction_pct": 7.28869678734394,
+            "mean_drift_from_Frozen": 0.0009690082570062673
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.07694782093167304,
+            "pooled_reduction_pct": 14.234710070175193,
+            "mean_drift_from_Frozen": 0.016034407118372635
+          },
+          "rotation": {
+            "mean_error": 0.003346364200115204,
+            "pooled_reduction_pct": 5.970991683918103,
+            "mean_drift_from_Frozen": 0.0008778781205270808
+          },
+          "cases_xyz_better_vs_Frozen": 4
+        }
+      }
+    },
+    "Background/scene_texture": {
+      "n": 5,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.06717029735445976,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.009177740570157767,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.07752446830272675,
+            "pooled_reduction_pct": -15.414805883064208,
+            "mean_drift_from_Frozen": 0.02281748917956384
+          },
+          "rotation": {
+            "mean_error": 0.00871069086715579,
+            "pooled_reduction_pct": 5.088939913170232,
+            "mean_drift_from_Frozen": 0.0008966678065691871
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.07495214343070984,
+            "pooled_reduction_pct": -11.585248811963766,
+            "mean_drift_from_Frozen": 0.018038007566065307
+          },
+          "rotation": {
+            "mean_error": 0.009333394933491945,
+            "pooled_reduction_pct": -1.6959987280562583,
+            "mean_drift_from_Frozen": 0.0007476015720543362
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.06878035888075829,
+            "pooled_reduction_pct": -2.396984366173305,
+            "mean_drift_from_Frozen": 0.01629201079894316
+          },
+          "rotation": {
+            "mean_error": 0.008822935074567795,
+            "pooled_reduction_pct": 3.865935116358077,
+            "mean_drift_from_Frozen": 0.00093974288628054
+          },
+          "cases_xyz_better_vs_Frozen": 3
+        }
+      }
+    },
+    "Total50": {
+      "n": 50,
+      "arms": {
+        "Frozen": {
+          "xyz": {
+            "mean_error": 0.09720773616805672,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "rotation": {
+            "mean_error": 0.007475151830585673,
+            "pooled_reduction_pct": 0.0,
+            "mean_drift_from_Frozen": 0.0
+          },
+          "cases_xyz_better_vs_Frozen": 0
+        },
+        "spatial": {
+          "xyz": {
+            "mean_error": 0.09852039324119687,
+            "pooled_reduction_pct": -1.350362764205082,
+            "mean_drift_from_Frozen": 0.024419003857435603
+          },
+          "rotation": {
+            "mean_error": 0.007675512215355411,
+            "pooled_reduction_pct": -2.680352042482048,
+            "mean_drift_from_Frozen": 0.001213861389814092
+          },
+          "cases_xyz_better_vs_Frozen": 29
+        },
+        "uniform": {
+          "xyz": {
+            "mean_error": 0.09657612550072373,
+            "pooled_reduction_pct": 0.6497534992904841,
+            "mean_drift_from_Frozen": 0.01977891142389515
+          },
+          "rotation": {
+            "mean_error": 0.007568463007337414,
+            "pooled_reduction_pct": -1.2482847019901877,
+            "mean_drift_from_Frozen": 0.0011285176438079422
+          },
+          "cases_xyz_better_vs_Frozen": 28
+        },
+        "permuted": {
+          "xyz": {
+            "mean_error": 0.09855781042948365,
+            "pooled_reduction_pct": -1.3888547502977078,
+            "mean_drift_from_Frozen": 0.017288545270733126
+          },
+          "rotation": {
+            "mean_error": 0.007611212668125518,
+            "pooled_reduction_pct": -1.8201749024431946,
+            "mean_drift_from_Frozen": 0.0010388624425858245
+          },
+          "cases_xyz_better_vs_Frozen": 25
+        }
+      }
+    }
+  },
+  "latency": {
+    "Frozen": {
+      "median_ms": 648.6201928928494,
+      "peak_mib": 1206.794921875,
+      "ratio_to_Frozen": 1.0
+    },
+    "spatial": {
+      "median_ms": 672.2084949724376,
+      "peak_mib": 1206.80322265625,
+      "ratio_to_Frozen": 1.0363668944292102
+    },
+    "uniform": {
+      "median_ms": 672.1188148949295,
+      "peak_mib": 1206.80322265625,
+      "ratio_to_Frozen": 1.0362286315775586
+    },
+    "permuted": {
+      "median_ms": 676.8787868786603,
+      "peak_mib": 1206.80322265625,
+      "ratio_to_Frozen": 1.0435672436588466
+    }
+  },
+  "latency_case": "t09_scene_texture_i1",
+  "audit_status": "PASS",
+  "audit_sha256": "a63ca169977ffbc4c15956988e9c9fd5b72ae4218ccf09758fad481cc1747e87",
+  "spatial_precondition_pass": false,
+  "scope": "same50 Dev first frames only;not closed-loop success;no training;no blind access;no parameter selection",
+  "interruption": {
+    "completed_before_stop": 13,
+    "case": "t02_light_asset_i1",
+    "reason": "strict initial raw snapshot mismatch before any arm",
+    "preserved_log_sha256": "13c79125eb9152545e0e057483c0b2324d7a26ca6c2d8ab254d5b7067c6275a6",
+    "investigation_sha256": "25d265db74a9c88298f7c4b376e5a82bf56dcf37e8fab73076918df5553a11ea",
+    "recovery": "independent resnapshot exactly matched;unchanged code/manifest/guards resumed only unfinished cases;no pixel replacement",
+    "limitation": "original failing pixels not saved;its actual difference cannot be reconstructed or declared1LSB"
+  }
+}
