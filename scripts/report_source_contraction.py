@@ -55,16 +55,23 @@ def main():
    candidate_recovery=float(1-cand/base),control_recovery=float(1-ctrl/base),candidate_recovery_ci95=np.quantile(recovery,[.025,.975]).tolist(),
    advantage_over_control=float((ctrl-cand)/base),advantage_ci95=np.quantile(adv,[.025,.975]).tolist(),
    active_views=sum(not g['passthrough'] for r in e['textures'] for g in r['candidate']['gate']))
+ activity=read(OUT/'geometry_activity.json');assert activity['status']=='PASS' and activity['manifest_sha256']==sha(OUT/'manifest.json')
+ av={(r['task'],r['axis'],r['offset']):r for r in activity['rows'] if r['axis']>=0}
+ assert set(av)=={(r['task'],r['axis'],r['offset']) for r in e['geometry']}
+ for row in e['geometry']:
+  other=av[row['task'],row['axis'],row['offset']];assert other['status']==row['status']
+  assert set(other['contacts'])==set(row['contacts'])
+  assert all(abs(other['contacts'][key]-row['contacts'][key])<1e-12 for key in row['contacts'])
  valid=[r for r in e['geometry'] if r['status']=='VALID'];responses=[r['responses']['candidate']['xyz'] for r in valid]
  defined=[r for r in responses if r['cosine'] is not None and r['amplitude'] is not None]
- geo=dict(total=len(e['geometry']),valid=len(valid),excluded=len(e['geometry'])-len(valid),defined_xyz=len(defined),valid_tasks=sorted(set(r['task'] for r in valid)),
+ geo=dict(total=len(e['geometry']),valid=len(valid),excluded=len(e['geometry'])-len(valid),defined_xyz=len(defined),active_views=sum(not g['passthrough'] for r in activity['rows'] if r['status']=='VALID' for g in r['gate']),valid_tasks=sorted(set(r['task'] for r in valid)),
   minimum_cosine=min((r['cosine'] for r in defined),default=None),amplitude_range=[min((r['amplitude'] for r in defined),default=None),max((r['amplitude'] for r in defined),default=None)])
  gates=dict(clean=source['candidate']['full_chunk_bit_exact']==214,
   geometry=set(r['task'] for r in valid)==set(range(10)) and len(defined)==len(valid) and all(r['cosine']>.99 and .99<=r['amplitude']<=1.01 for r in defined),
   texture=texture['xyz']['candidate_recovery']>0 and texture['xyz']['advantage_ci95'][0]>0)
  audit=dict(status='PASS',scope='independent saved-evidence consistency,not a second rollout',manifest_sha256=sha(OUT/'manifest.json'),
   evaluation_sha256=sha(OUT/'evaluation.json'),evaluation_revision_sha256=sha(OUT/'evaluation_revision.json'),calibration_sha256=sha(OUT/'calibration.json'),native_census_first_actions_bit_exact=len(primal),capture_numeric_audit_sha256=sha(OUT/'capture_numeric_audit.json'),
-  source_feature_sum_checks=moment,inner_fits_exclude_both_tasks=True,oracle_clean_shift_action_replays=40)
+  geometry_activity_sha256=sha(OUT/'geometry_activity.json'),source_feature_sum_checks=moment,inner_fits_exclude_both_tasks=True,oracle_clean_shift_action_replays=40)
  write(OUT/'independent_audit.json',audit)
  summary=dict(audit_status='PASS',audit_sha256=sha(OUT/'independent_audit.json'),manifest_sha256=sha(OUT/'manifest.json'),
   clean=source,texture=texture,geometry=geo,gates=gates,admitted=all(gates.values()),
