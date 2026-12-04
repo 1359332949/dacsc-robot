@@ -9,6 +9,13 @@ def main():
  m=lock();e=read(OUT/'evaluation.json');c=read(OUT/'calibration.json');cap=read(OUT/'capture_receipt.json')
  assert e['status']=='COMPLETE' and e['parameters_buffers_versions_rng_unchanged'] and e['no_dev_blind']
  assert e['manifest_sha256']==c['manifest_sha256']==cap['manifest_sha256']==sha(OUT/'manifest.json')
+ revision=read(OUT/'evaluation_revision.json')
+ assert e['evaluation_revision_sha256']==sha(OUT/'evaluation_revision.json')
+ assert revision['evaluation_code_sha256']==sha(OUT.parents[1]/'scripts/evaluate_source_contraction_v2.py')
+ assert revision['operator_calibration_and_retention_thresholds_unchanged']
+ assert read(OUT/'geometry_cache_diagnosis.json')['status']=='CONFIRMED_STALE_DERIVED_POSITION'
+ assert e['preflight_sha256']==sha(OUT/'preflight.json') and read(OUT/'preflight.json')['status']=='PASS'
+ assert read(OUT/'capture_numeric_audit.json')['status']=='PASS'
  assert len(e['clean'])==214 and len(e['textures'])==20
  assert {(r['task'],r['style']) for r in e['textures']}=={(t,s) for t in range(10) for s in ('table','scene')}
  assert len(c['inner_folds'])==180
@@ -56,7 +63,7 @@ def main():
   geometry=set(r['task'] for r in valid)==set(range(10)) and len(defined)==len(valid) and all(r['cosine']>.99 and .99<=r['amplitude']<=1.01 for r in defined),
   texture=texture['xyz']['candidate_recovery']>0 and texture['xyz']['advantage_ci95'][0]>0)
  audit=dict(status='PASS',scope='independent saved-evidence consistency,not a second rollout',manifest_sha256=sha(OUT/'manifest.json'),
-  evaluation_sha256=sha(OUT/'evaluation.json'),calibration_sha256=sha(OUT/'calibration.json'),native_census_first_actions_bit_exact=len(primal),
+  evaluation_sha256=sha(OUT/'evaluation.json'),evaluation_revision_sha256=sha(OUT/'evaluation_revision.json'),calibration_sha256=sha(OUT/'calibration.json'),native_census_first_actions_bit_exact=len(primal),capture_numeric_audit_sha256=sha(OUT/'capture_numeric_audit.json'),
   source_feature_sum_checks=moment,inner_fits_exclude_both_tasks=True,oracle_clean_shift_action_replays=40)
  write(OUT/'independent_audit.json',audit)
  summary=dict(audit_status='PASS',audit_sha256=sha(OUT/'independent_audit.json'),manifest_sha256=sha(OUT/'manifest.json'),
