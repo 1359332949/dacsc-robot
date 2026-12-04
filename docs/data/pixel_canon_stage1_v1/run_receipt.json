@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "manifest_sha256": "0d523c43ace0173c5761abe883d44d60cc2fff50d846b1901d2bb4fec72f2b81",
+  "tasks": 10,
+  "style_pairs": 20,
+  "predictions": 170,
+  "parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "buffers_sha256": "687f237cd6ff2e29df6992267cfa66c1183346bbfd6d985d4a865a9abd629c37",
+  "parameters_buffers_versions_unchanged": true,
+  "calls_per_prediction": {
+    "encoder": 2,
+    "prefill": 1,
+    "flow": 10
+  },
+  "per_prediction_noise_rng_unchanged": true,
+  "no_training_backward_or_dev": true,
+  "no_new_model_or_dependency_download": true,
+  "seconds": 168.1007954259403
+}

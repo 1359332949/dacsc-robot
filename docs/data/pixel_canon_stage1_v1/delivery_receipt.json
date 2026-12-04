@@ -1,0 +1,31 @@
+{
+  "pre_delivery_parent_commit": "57c1c9abc688979397a4adba9806def90d966708",
+  "code_sha256": {
+    "scripts/probe_pixel_canon_stage1.py": "10f6d5109636ba855291b337f706c3215f2857e1aa5bffa55ff90e60494a9f33",
+    "dacsc/pixel_canon_probe.py": "c789005d4da55a036b87a43a79aadedeee9b85832cbc3f4ad319bcba587c9c85",
+    "scripts/audit_pixel_canon_stage1.py": "a87f757049878105a84425a0cd39cd2faca6e7bfe117d234f683a4cc194e0912",
+    "scripts/describe_pixel_fg_residual.py": "7428e7c5abd0c5ba9490301e8177c5de7b6f096f5cbb752eff1489bee2f32039",
+    "tests/test_pixel_canon_probe.py": "b4d67c616d93c32d461cba3a1e62f0bd1cd3768da3046269fe067b1628808b9e"
+  },
+  "evidence_sha256": {
+    "recovery.png": "47d49e60256184b2f0a60b1e39fd17a5081ca618dd5181e09cd6ebbd26a1f3f2",
+    "summary.json": "df5c8a83ad028b3dddf935246c0c0f9e555b1bcba440b63f645edd6f81c71328",
+    "pixel_input_audit.json": "53ce1f1265ead2294dae305f711275a6365242b60f649b1d5a1343c035f2ff82",
+    "pixel_input_audit.log": "66adfba8bcfd82c2bc5e8f891dbc12909e04f2c0e40330d83b28cfc10ffc6a96",
+    "foreground_residual_diagnosis.json": "6968d396b4af0d8603e9d3eea789bd5b0e103b412503bf5ad0c11731858fc83b",
+    "report.log": "df5c8a83ad028b3dddf935246c0c0f9e555b1bcba440b63f645edd6f81c71328",
+    "submitted_code_receipt.json": "0f56ed2098ef9aa733b5c4d54b13a8f71d30b274e925cb905ad2e54b05becb43",
+    "run.log": "7e022cb3ee7b753b7e155eda0d52f11be32b931d88f30aaa7f7c53ce83ec7585",
+    "depth_processor_reference.json": "d84f5526af32c547d8f9d777137f55ac31739e78fa4579de4d2bcfcf57ac4417",
+    "compact_tasks.json.gz": "f8656c5d4652daa17b7ea09a95459468f0d968c313154d251ddd5b8bdaf85244",
+    "manifest.json": "0d523c43ace0173c5761abe883d44d60cc2fff50d846b1901d2bb4fec72f2b81",
+    "tests.log": "ff513a70806844b49afcf5e5a3616720132c20fb9ac931294a1505e93f4e28a5",
+    "pixel_examples.png": "e09137d030f9bdba8bf5092582b61fee82c993c9034cf389c999a1cce726a78a",
+    "independent_audit.json": "87085373ba02eb4784716555ff035344d27a05a6dca2b7617f29b01641aec491",
+    "run_receipt.json": "5e6f248816baa560c519e93bfa7bc7a531b956db55e47fe7e5cf146a897a6397",
+    "foreground_residual.log": "97aca63a41992a744456906ab3fee0f9d6d26f1127693eeba4a16175eaeafcda",
+    "attempts/pixel_audit_initial/pixel_input_audit.json": "f4832132dc0283a965582621453f3e8edcde386241afcae1fbbab615adb9cafd",
+    "attempts/pixel_audit_initial/pixel_input_audit.log": "66adfba8bcfd82c2bc5e8f891dbc12909e04f2c0e40330d83b28cfc10ffc6a96"
+  },
+  "scope": "privileged-mask,source-only pixel screening;all candidates fail;no depth model weights/training/Dev/Blind/closed-loop test"
+}

@@ -1,0 +1,50 @@
+{
+  "retrieved_on": "2026-12-04",
+  "source": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf/raw/main/preprocessor_config.json",
+  "content_sha256": "d41175c0d889477ca8fc67191e540faef14baf6275157b3fdecf78469e6bbf84",
+  "processor": {
+    "_valid_processor_keys": [
+      "images",
+      "do_resize",
+      "size",
+      "keep_aspect_ratio",
+      "ensure_multiple_of",
+      "resample",
+      "do_rescale",
+      "rescale_factor",
+      "do_normalize",
+      "image_mean",
+      "image_std",
+      "do_pad",
+      "size_divisor",
+      "return_tensors",
+      "data_format",
+      "input_data_format"
+    ],
+    "do_normalize": true,
+    "do_pad": false,
+    "do_rescale": true,
+    "do_resize": true,
+    "ensure_multiple_of": 14,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_processor_type": "DPTImageProcessor",
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "keep_aspect_ratio": true,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "height": 518,
+      "width": 518
+    },
+    "size_divisor": null
+  },
+  "scope": "official text configuration only;no model weights downloaded;not a latency/accuracy measurement"
+}

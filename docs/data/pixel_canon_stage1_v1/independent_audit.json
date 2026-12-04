@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "0d523c43ace0173c5761abe883d44d60cc2fff50d846b1901d2bb4fec72f2b81",
+  "tasks": 10,
+  "pairs": 20,
+  "full_action_predictions": 170,
+  "source_loto_exclusion": true,
+  "foreground_exact_all_arms": true,
+  "clean_shift_first10_bit_exact": true,
+  "distance_dtype": "float64 for every reference and arm",
+  "action_checks": [
+    {
+      "task": 0,
+      "action_sha256": "855328b8dd21661dc7f511d4fda69681ebe131b94ae5ce074fbd2fdba6d828ae",
+      "full_actions": 17
+    },
+    {
+      "task": 1,
+      "action_sha256": "c41f1ab5366a8d84bb879722c24fe22b83562d5237a9578cc239fea88ffe7844",
+      "full_actions": 17
+    },
+    {
+      "task": 2,
+      "action_sha256": "ab25851cd95abb22cf3d863b06329931c20f97eddbfd0d90ec6e8925d92aef02",
+      "full_actions": 17
+    },
+    {
+      "task": 3,
+      "action_sha256": "708388d20364d4cc9ff4d8b2dd0bd18ceca686fd3c8d3c5d40547fcbdcd43c7f",
+      "full_actions": 17
+    },
+    {
+      "task": 4,
+      "action_sha256": "dff0972508e175a2a3f8ff59112750fbbc43375debc74088a327edda08b097d8",
+      "full_actions": 17
+    },
+    {
+      "task": 5,
+      "action_sha256": "8da71bda7d239f348b8e756333a4d24c9ecca82417a09fb675cc92e3418cdf96",
+      "full_actions": 17
+    },
+    {
+      "task": 6,
+      "action_sha256": "1962c102a5985984847b05d890efee9b2dd5c6252f6c03f1b9e5f5a8f30cce83",
+      "full_actions": 17
+    },
+    {
+      "task": 7,
+      "action_sha256": "6a0977e1611ef9774b59d19b7f92372250bfb7aebb38108ebf88eab86a00a45e",
+      "full_actions": 17
+    },
+    {
+      "task": 8,
+      "action_sha256": "a181a489b23d4c580ccc24bda2f46e310de45185cf89b3eb6296bc274c8d5f42",
+      "full_actions": 17
+    },
+    {
+      "task": 9,
+      "action_sha256": "85165d95111083aa0c200c461612e0d3ccd203fa8c49ce5e88127b4a18380213",
+      "full_actions": 17
+    }
+  ],
+  "run_receipt_sha256": "5e6f248816baa560c519e93bfa7bc7a531b956db55e47fe7e5cf146a897a6397"
+}

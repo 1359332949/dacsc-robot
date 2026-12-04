@@ -1,0 +1,433 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "0d523c43ace0173c5761abe883d44d60cc2fff50d846b1901d2bb4fec72f2b81",
+  "checks": [
+    {
+      "task": 0,
+      "view": 0,
+      "source_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.225067138671875,
+      "shift_foreground_difference_fraction": {
+        "table": 0.01861081654294804,
+        "scene": 0.05540827147401909
+      }
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "source_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.3182373046875,
+      "shift_foreground_difference_fraction": {
+        "table": 0.013892572944297082,
+        "scene": 0.013892572944297082
+      }
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "source_tasks": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2248077392578125,
+      "shift_foreground_difference_fraction": {
+        "table": 0.02096056308870717,
+        "scene": 0.051857985715764415
+      }
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "source_tasks": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.316375732421875,
+      "shift_foreground_difference_fraction": {
+        "table": 0.018732144794416518,
+        "scene": 0.018732144794416518
+      }
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2245941162109375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.020932544874143075,
+        "scene": 0.05306400125595269
+      }
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.312255859375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.017885911556797633,
+        "scene": 0.017885911556797633
+      }
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.224273681640625,
+      "shift_foreground_difference_fraction": {
+        "table": 0.01755926251097454,
+        "scene": 0.05020851624231782
+      }
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.313323974609375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.018941890719861233,
+        "scene": 0.018941890719861233
+      }
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2241973876953125,
+      "shift_foreground_difference_fraction": {
+        "table": 0.0161152238505313,
+        "scene": 0.033489449564385355
+      }
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.3145599365234375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.014671319706573606,
+        "scene": 0.014671319706573606
+      }
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.22442626953125,
+      "shift_foreground_difference_fraction": {
+        "table": 0.0199501246882793,
+        "scene": 0.047912134557223963
+      }
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.31622314453125,
+      "shift_foreground_difference_fraction": {
+        "table": 0.017440263663828618,
+        "scene": 0.017440263663828618
+      }
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.224365234375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.020149683362118594,
+        "scene": 0.032605851258700996
+      }
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.31219482421875,
+      "shift_foreground_difference_fraction": {
+        "table": 0.018564398438825725,
+        "scene": 0.018564398438825725
+      }
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2293548583984375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.015036743923120406,
+        "scene": 0.02577727529677784
+      }
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.3236541748046875,
+      "shift_foreground_difference_fraction": {
+        "table": 0.014032235260851124,
+        "scene": 0.014032235260851124
+      }
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2259368896484375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.022485392320534224,
+        "scene": 0.0531093489148581
+      }
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.3190765380859375,
+      "shift_foreground_difference_fraction": {
+        "table": 0.013715491471777738,
+        "scene": 0.013715491471777738
+      }
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.2252197265625,
+      "shift_foreground_difference_fraction": {
+        "table": 0.021269431505696167,
+        "scene": 0.034401481564622034
+      }
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "source_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "template_and_color_exact": true,
+      "unsupported_fraction": 0.313507080078125,
+      "shift_foreground_difference_fraction": {
+        "table": 0.01718189581554227,
+        "scene": 0.01718189581554227
+      }
+    }
+  ],
+  "transformed_view_inputs_replayed": 280,
+  "source_reference_reconstruction": "independent nanmedian vs production masked-array median",
+  "orientation": "independent rot90(...,2) agrees with raw-image coordinate masks and historical pixel-change fractions",
+  "foreground_exact": true,
+  "input_hashes_exact": true,
+  "code_sha256": "a87f757049878105a84425a0cd39cd2faca6e7bfe117d234f683a4cc194e0912",
+  "no_model_forward": true
+}

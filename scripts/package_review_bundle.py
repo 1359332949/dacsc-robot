@@ -19,7 +19,7 @@ def choose(path,profile,focus='all'):
  if focus=='pixel-canon':
   reports=path in ('docs/PIXEL_CANON_STAGE1_PROTOCOL.md','docs/PIXEL_CANON_STAGE1_FINDINGS.md') or (path.startswith('docs/data/pixel_canon_stage1_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/pixel_canon_probe.py','scripts/probe_pixel_canon_stage1.py',
-   'tests/test_pixel_canon_probe.py','scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py',
+   'tests/test_pixel_canon_probe.py','scripts/audit_pixel_canon_stage1.py','scripts/describe_pixel_fg_residual.py','scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py',
    'scripts/phase3_smolvla_common.py','dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','dacsc/smolvla_v1_hook.py')
   return reports or (profile=='review' and code)
  if focus=='source-contraction':
