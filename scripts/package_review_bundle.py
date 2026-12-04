@@ -19,7 +19,7 @@ def choose(path,profile,focus='all'):
  if focus=='source-contraction':
   reports=path in ('docs/SOURCE_CONTRACTION_PROTOCOL.md','docs/SOURCE_CONTRACTION_FINDINGS.md') or (path.startswith('docs/data/source_contraction_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/source_contraction.py','dacsc/pullback_moments.py',
-   'scripts/probe_source_contraction.py','scripts/report_source_contraction.py','scripts/preflight_source_contraction.py',
+   'scripts/probe_source_contraction.py','scripts/report_source_contraction.py','scripts/preflight_source_contraction.py','scripts/describe_source_metric_overlap.py',
    'scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py','scripts/phase3_smolvla_common.py',
    'dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','tests/test_source_contraction.py','tests/test_source_contraction_properties.py')
   return reports or (profile=='review' and code)
