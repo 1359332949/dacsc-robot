@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "script_sha256": "8e3a3095c42fe4feb288e5ef5dad7bb3cb9065536344db9a41f56c19c247cefe",
+  "manifest_sha256": "118b93b9c0e3fedc5807af434c68efeeb6dad83b3c7055138ff2ac40e388fdc0",
+  "summary_sha256": "4030b8b63e72f92d9e0e7631053d5ff8b2b640508e827251c6943c7467bc7b00",
+  "episodes": 30,
+  "replans": 4215,
+  "keyframes_verified": 55,
+  "all_native_calls_2_1_10": true,
+  "max_source_refit_difference": 3.4588957986692037e-07,
+  "max_shadow_score_difference": 4.428310109716449e-07,
+  "source_task_exclusion": true,
+  "all_counts_and_fixed_decisions_match": true,
+  "historical_first_intervention_checks": {
+    "s0_t03_light_asset_i1": {
+      "old_first_intervention_step": 2,
+      "prefix_actions_identical": true,
+      "observation_exactly_matched": true,
+      "absolute_would_accept": true,
+      "weber_would_accept": false,
+      "qualification": "Same-first-input counterfactual decision only;not new gated trajectory or success"
+    },
+    "s0_t09_light_asset_i1": {
+      "old_first_intervention_step": 5,
+      "prefix_actions_identical": true,
+      "observation_exactly_matched": true,
+      "absolute_would_accept": true,
+      "weber_would_accept": false,
+      "qualification": "Same-first-input counterfactual decision only;not new gated trajectory or success"
+    },
+    "s1_t07_light_asset_i1": {
+      "old_first_intervention_step": 67,
+      "prefix_actions_identical": false,
+      "observation_exactly_matched": false,
+      "absolute_would_accept": null,
+      "weber_would_accept": null,
+      "qualification": "Same-first-input counterfactual decision only;not new gated trajectory or success"
+    }
+  },
+  "historical_reproduction_diagnostics": [
+    {
+      "episode": "s0_t01_light_asset_i1",
+      "first_difference": 8,
+      "different_snapshot_fields": [
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s0_t02_light_asset_i1",
+      "first_difference": 1,
+      "different_snapshot_fields": [
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s0_t07_light_asset_i1",
+      "first_difference": 67,
+      "different_snapshot_fields": [
+        "agent"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s1_t02_light_asset_i1",
+      "first_difference": 1,
+      "different_snapshot_fields": [
+        "agent",
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s1_t07_light_asset_i1",
+      "first_difference": 13,
+      "different_snapshot_fields": [
+        "agent"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s2_t02_light_asset_i1",
+      "first_difference": 0,
+      "different_snapshot_fields": [
+        "agent"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [
+        {
+          "view": "agent",
+          "pixels": 4,
+          "max_lsb": 1,
+          "current_matches_old_precanonical": true,
+          "old_matches_canonical": true
+        }
+      ],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s2_t06_light_asset_i1",
+      "first_difference": 13,
+      "different_snapshot_fields": [
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [
+        {
+          "view": "wrist",
+          "pixels": 3,
+          "max_lsb": 1,
+          "current_matches_old_precanonical": true,
+          "old_matches_canonical": true
+        }
+      ],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s2_t07_light_asset_i1",
+      "first_difference": 41,
+      "different_snapshot_fields": [
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    },
+    {
+      "episode": "s2_t08_light_asset_i1",
+      "first_difference": 1,
+      "different_snapshot_fields": [
+        "wrist"
+      ],
+      "same_render": true,
+      "matching_legacy_events": [
+        {
+          "view": "wrist",
+          "pixels": 1,
+          "max_lsb": 1,
+          "current_matches_old_precanonical": true,
+          "old_matches_canonical": true
+        }
+      ],
+      "qualification": "Do not infer LSB magnitude without matching original/canonical images or logged native hash"
+    }
+  ],
+  "task_cluster95_rates": {
+    "deep": [
+      0.06744371965086976,
+      0.26250177519461393
+    ],
+    "absolute": [
+      0.06625190243099832,
+      0.26182530440097906
+    ],
+    "weber": [
+      0.0,
+      0.0
+    ]
+  },
+  "no_extra_policy_inference": true,
+  "limitation": "Historical replication qualifications remain separate;bootstrap intervals on correlated observations are not safety certificates"
+}

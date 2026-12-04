@@ -1,0 +1,294 @@
+{
+  "schema": "lighting30_shadow_report_v1",
+  "manifest_sha256": "118b93b9c0e3fedc5807af434c68efeeb6dad83b3c7055138ff2ac40e388fdc0",
+  "audit_status": "PASS",
+  "audit_sha256": "e23b50c3c6d38205787deb88d2329a4c46a6af5082cb1827e6ebdc96122ab52c",
+  "native_Frozen_success": 21,
+  "native_Frozen_n": 30,
+  "historical_Frozen_success": 20,
+  "historical_full_action_hash_matches": 21,
+  "historical_outcome_matches": 29,
+  "initial_pixel_exact_episodes": 29,
+  "initial_legacy_native_only_episodes": [
+    "s2_t02_light_asset_i1"
+  ],
+  "rates_on_new_Frozen_paths": {
+    "deep_Frozen": {
+      "replans": 4215,
+      "accepted": 707,
+      "pooled_rate": 0.16773428232502965,
+      "mean_episode_rate": 0.13341154038446426,
+      "median_episode_rate": 0.09543010752688172,
+      "max_episode_rate": 0.5863636363636363,
+      "episodes_ever": 25,
+      "first_accepted": 0,
+      "later_trigger_only": 25,
+      "max_consecutive": 82
+    },
+    "absolute": {
+      "replans": 4215,
+      "accepted": 700,
+      "pooled_rate": 0.166073546856465,
+      "mean_episode_rate": 0.13134786832079218,
+      "median_episode_rate": 0.09543010752688172,
+      "max_episode_rate": 0.5863636363636363,
+      "episodes_ever": 24,
+      "first_accepted": 0,
+      "later_trigger_only": 24,
+      "max_consecutive": 82
+    },
+    "weber": {
+      "replans": 4215,
+      "accepted": 0,
+      "pooled_rate": 0.0,
+      "mean_episode_rate": 0.0,
+      "median_episode_rate": 0.0,
+      "max_episode_rate": 0.0,
+      "episodes_ever": 0,
+      "first_accepted": 0,
+      "later_trigger_only": 0,
+      "max_consecutive": 0
+    }
+  },
+  "historical_SOH_paths_only": {
+    "replans": 4586,
+    "accepted": 694,
+    "pooled_rate": 0.1513301351940689,
+    "mean_episode_rate": 0.1266280952817728,
+    "median_episode_rate": 0.07623106060606061,
+    "max_episode_rate": 0.5863636363636363,
+    "episodes_ever": 26,
+    "first_accepted": 0,
+    "later_trigger_only": 26,
+    "max_consecutive": 70
+  },
+  "t0": {
+    "absolute": {
+      "Clean": {
+        "n": 10,
+        "optical": 0,
+        "combined": 0
+      },
+      "Lighting": {
+        "n": 10,
+        "optical": 10,
+        "combined": 0
+      },
+      "Background": {
+        "n": 10,
+        "optical": 2,
+        "combined": 2
+      },
+      "Sensor": {
+        "n": 20,
+        "optical": 20,
+        "combined": 20
+      },
+      "motion_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "gaussian_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "zoom_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "fog": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "glass_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      }
+    },
+    "weber": {
+      "Clean": {
+        "n": 10,
+        "optical": 0,
+        "combined": 0
+      },
+      "Lighting": {
+        "n": 10,
+        "optical": 0,
+        "combined": 0
+      },
+      "Background": {
+        "n": 10,
+        "optical": 0,
+        "combined": 0
+      },
+      "Sensor": {
+        "n": 20,
+        "optical": 20,
+        "combined": 20
+      },
+      "motion_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "gaussian_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "zoom_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "fog": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      },
+      "glass_blur": {
+        "n": 4,
+        "optical": 4,
+        "combined": 4
+      }
+    }
+  },
+  "historical_harmed_episodes_on_new_Frozen_paths": {
+    "s0_t03_light_asset_i1": {
+      "deep": {
+        "replans": 93,
+        "accepted": 10,
+        "pooled_rate": 0.10752688172043011,
+        "mean_episode_rate": 0.10752688172043011,
+        "median_episode_rate": 0.10752688172043011,
+        "max_episode_rate": 0.10752688172043011,
+        "episodes_ever": 1,
+        "first_accepted": 0,
+        "later_trigger_only": 1,
+        "max_consecutive": 4
+      },
+      "absolute": {
+        "replans": 93,
+        "accepted": 10,
+        "pooled_rate": 0.10752688172043011,
+        "mean_episode_rate": 0.10752688172043011,
+        "median_episode_rate": 0.10752688172043011,
+        "max_episode_rate": 0.10752688172043011,
+        "episodes_ever": 1,
+        "first_accepted": 0,
+        "later_trigger_only": 1,
+        "max_consecutive": 4
+      },
+      "weber": {
+        "replans": 93,
+        "accepted": 0,
+        "pooled_rate": 0.0,
+        "mean_episode_rate": 0.0,
+        "median_episode_rate": 0.0,
+        "max_episode_rate": 0.0,
+        "episodes_ever": 0,
+        "first_accepted": 0,
+        "later_trigger_only": 0,
+        "max_consecutive": 0
+      }
+    },
+    "s0_t09_light_asset_i1": {
+      "deep": {
+        "replans": 147,
+        "accepted": 27,
+        "pooled_rate": 0.1836734693877551,
+        "mean_episode_rate": 0.1836734693877551,
+        "median_episode_rate": 0.1836734693877551,
+        "max_episode_rate": 0.1836734693877551,
+        "episodes_ever": 1,
+        "first_accepted": 0,
+        "later_trigger_only": 1,
+        "max_consecutive": 6
+      },
+      "absolute": {
+        "replans": 147,
+        "accepted": 27,
+        "pooled_rate": 0.1836734693877551,
+        "mean_episode_rate": 0.1836734693877551,
+        "median_episode_rate": 0.1836734693877551,
+        "max_episode_rate": 0.1836734693877551,
+        "episodes_ever": 1,
+        "first_accepted": 0,
+        "later_trigger_only": 1,
+        "max_consecutive": 6
+      },
+      "weber": {
+        "replans": 147,
+        "accepted": 0,
+        "pooled_rate": 0.0,
+        "mean_episode_rate": 0.0,
+        "median_episode_rate": 0.0,
+        "max_episode_rate": 0.0,
+        "episodes_ever": 0,
+        "first_accepted": 0,
+        "later_trigger_only": 0,
+        "max_consecutive": 0
+      }
+    },
+    "s1_t07_light_asset_i1": {
+      "deep": {
+        "replans": 130,
+        "accepted": 1,
+        "pooled_rate": 0.007692307692307693,
+        "mean_episode_rate": 0.007692307692307693,
+        "median_episode_rate": 0.007692307692307693,
+        "max_episode_rate": 0.007692307692307693,
+        "episodes_ever": 1,
+        "first_accepted": 0,
+        "later_trigger_only": 1,
+        "max_consecutive": 1
+      },
+      "absolute": {
+        "replans": 130,
+        "accepted": 0,
+        "pooled_rate": 0.0,
+        "mean_episode_rate": 0.0,
+        "median_episode_rate": 0.0,
+        "max_episode_rate": 0.0,
+        "episodes_ever": 0,
+        "first_accepted": 0,
+        "later_trigger_only": 0,
+        "max_consecutive": 0
+      },
+      "weber": {
+        "replans": 130,
+        "accepted": 0,
+        "pooled_rate": 0.0,
+        "mean_episode_rate": 0.0,
+        "median_episode_rate": 0.0,
+        "max_episode_rate": 0.0,
+        "episodes_ever": 0,
+        "first_accepted": 0,
+        "later_trigger_only": 0,
+        "max_consecutive": 0
+      }
+    }
+  },
+  "decision": {
+    "eligible_by_fixed_counts_and_Frozen_rate": {
+      "absolute": false,
+      "weber": true
+    },
+    "candidate_for_later_validation": "weber",
+    "branch": "A:eligible for later gated-policy validation",
+    "new_gated_policy_rollout_autostart": false,
+    "static_training_autostart": false
+  },
+  "qualifications": [
+    "Frozen paths differ from adaptive policy paths;no gate-success inference",
+    "old15.13% uses old SOH denominator,not the new Frozen denominator",
+    "20/30 reproduction is checked once,never forced with outcome retries",
+    "No third candidate or threshold search;both candidates retained",
+    "Dev only,not a blind claim"
+  ]
+}

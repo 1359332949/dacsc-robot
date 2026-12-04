@@ -1,0 +1,2131 @@
+[
+  {
+    "job": {
+      "id": "s0_t00_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "ed5cf38905f9db5484277efc8cb25b2e24b2acf0d1e3108ef7a0bdd0c5c91855",
+        "dev_case_id": "6b142b87741e2537ff1f11b4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_120",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_120.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "58682765adb0a091114a861647a433beed4f06020a0ed0300d3fe93b58eb5faf"
+      }
+    },
+    "success": true,
+    "steps": 103,
+    "seconds": 86.40465884306468,
+    "historical_success": true,
+    "historical_steps": 103,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "5fcfe3bb08185b6cd73d9387b3541cb5c9835afe815f4efaec0e8c6596de26e1",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t00_light_asset_i1/step000.npz",
+        "sha256": "52d1df1f05f5e485739add52608cb18b86892c6c44bab8c7d04d5bad15d27607",
+        "snapshot": {
+          "sim": "8091c2e3e2bd6c48738bf6a01fcc1151067b77aa1f333c6eac33602c68b23446",
+          "agent": "2df32c7252df26ec0e71b86115750ed49b432ac0da7c9b242a47b50a6110ae84",
+          "wrist": "e87bc9eaa7d02d5a6bb62d19c9b305c73132cf2fd778cbc1d1efb646d9cffe8f",
+          "eef": "129f77e6bce2e1ada73507c6631d37b99b9a02c0945668fae3cfcf4e260841ad",
+          "quat": "0c5e3de9eea8a9536e0375614e3c617d6e3856e52e4b0572600f3f811e7b286e",
+          "gripper": "f724efd44b4781d7837d62c6132fdd5a058b154721cc38d9ec42645c1a992d54"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t00_light_asset_i1/step003.npz",
+        "sha256": "b993bf72e2f7b369848c6afd1509b10a606d60ea0924fee20a0f52f17d13d84b",
+        "snapshot": {
+          "sim": "bb6b8cca06fcfc94b4b8afb912ea493f2b5e9200d8d57b2082a111b394f6e8c7",
+          "agent": "5063a1bbb77823d685d9af50a100fe74623492fc995eb4eafaf351e6c8df779d",
+          "wrist": "76234fd4e54f7ebb30751b34c4b452cb06dd9912fef9e4dab8965f142d1328de",
+          "eef": "959fe6c893dd5da7606f106ecc0e5b06d507f26b4bedc72dd38061dec10d353a",
+          "quat": "59e40d8da33066fbac74a931d55e3978e8164ff1a64965dec1190c9667bd6195",
+          "gripper": "fcbcb1f89e4ef11c9743e73da0e99e990469631e0f3f71dc1ec3504aec5669ae"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t01_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "76e44f8cfcf7984ae5aff7dd00e82c4ab2e7a6e83a1f3cef0cb434c12194747d",
+        "dev_case_id": "48c5f5e426f8006a5c08d586",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_300",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_300.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "b2d06d8bb53167eac79bbd140fe8eb300eb722f84394faf0093cc54395716bff"
+      }
+    },
+    "success": true,
+    "steps": 111,
+    "seconds": 92.9970774690155,
+    "historical_success": true,
+    "historical_steps": 113,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "278220e0ab5f6ff724bee572c61fe0acdce2c67ac155ef0969d43db82f789e5e",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t01_light_asset_i1/step000.npz",
+        "sha256": "aadc4d68d2b56d759c50a1350353fb4550a1c87c5bee4635e12e4488a5fe65e7",
+        "snapshot": {
+          "sim": "de453ae8db411ee2e3b0542bf11b333938b7203f497776af7078ee42bf3f1610",
+          "agent": "9026ceae60bdcff451b351f14d38bdd0d751c0531ab8e7573fab5b8c58350433",
+          "wrist": "3baba5de4ac931f82af1674a02fe9dcd8a12b8d83f45de639e16bf1bd9bf2e52",
+          "eef": "9e2e6cd501313f084eb1e54ff4cbb64bebe580cdcbeb6af7c6f241f4347c5021",
+          "quat": "34f652b91133eb4853ae2104416003e789a93beb146a7cd257306a39cbc9d8c8",
+          "gripper": "c485e3b90d0213bb679b2da3da48d0e17d4855e8cca0f1c776b6e09e252d982b"
+        }
+      }
+    ],
+    "first_historical_divergence": 8,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t02_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+        "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+        "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b"
+      }
+    },
+    "success": true,
+    "steps": 102,
+    "seconds": 84.6657918910496,
+    "historical_success": true,
+    "historical_steps": 100,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "e1881cb216fcbb40f315f650eb1557d1111a02799526598e58ccd267fef82f75",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t02_light_asset_i1/step000.npz",
+        "sha256": "a3255f07554aa250f378fc43eb06508911807e9f6f237b6b589f78988da9dced",
+        "snapshot": {
+          "sim": "b7882de5f4da956a93f18a8820fff6044d5d31dbd5a6291b214c96da98101d02",
+          "agent": "1afd87ef813759a1f8f2f941067a74d6e17e169e61c1016e8226679b403d9651",
+          "wrist": "6531440de5e03a95603fa10ae4681435bb96247a4548e8dc8605e1697fa986aa",
+          "eef": "d4c14f8c07f1b7f7daa262f145f828bcc2a5f6ec4b1c43fed330d20e2e131672",
+          "quat": "bd07c8357a21016fe55e414b94d4d8c319c008784589f7f9c222c1d721e06e27",
+          "gripper": "480b9cd00e70d097f905b34e147cebf55104fdbd54c2af1d6e237de8885a28a0"
+        }
+      }
+    ],
+    "first_historical_divergence": 1,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t03_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_21.bddl",
+        "bddl_sha256": "6d461011524d86653baf392253cd9f3b3a1b20d60d316ebea5d4c4aad751d346",
+        "dev_case_id": "c03e1a782928638880efb08d",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_455",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_455.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "becf7a10e2c69a9ca3c40886632bde0c1dc2bc0456c68718d8b0bb169dd5a568"
+      }
+    },
+    "success": true,
+    "steps": 93,
+    "seconds": 82.98036650987342,
+    "historical_success": true,
+    "historical_steps": 93,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "c4e64483b44f3cd73b3ccea94aa7b7fd00ab4f1d3269b78c93b7b166d1e7453c",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t03_light_asset_i1/step000.npz",
+        "sha256": "8d13c4116af37b58fecbab361a50dbc79ab5d40d0a3a402ecbfaf1de6cd41df6",
+        "snapshot": {
+          "sim": "259cdc7044320f44d4e400f8fe16720ef2a0e6ab99d06621c0b2bfe78ba8e94b",
+          "agent": "17e8bcec7a830d5caed0819109592e61069c993ba5a07d238785add4096e68f2",
+          "wrist": "8b8b87076164b450bb64d8f80bdb6ed5de44cbc79aeb889d1825eaa5c58c31ba",
+          "eef": "3da2538c9106f1519810fd78b9e10e037cb320080413fa684215c4b4ea16d637",
+          "quat": "e5461062b39ad8159f040c90c4fc13644a0f911aaed4ca88284df99fdfd25280",
+          "gripper": "2b802c6145f53b09d923c192ae2631ea8de24a6f108c5b5ecef32ce4a8022466"
+        }
+      },
+      {
+        "step": 2,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t03_light_asset_i1/step002.npz",
+        "sha256": "deec0dbd238b58c5f372af403d1b909a66aadcce39009ac4360375a1ec8b6e33",
+        "snapshot": {
+          "sim": "977ad4998f97dbb34e9ac44c1d64d4e2a5efb4ad2a427d57e30a4a2b49a9fed2",
+          "agent": "037e56145ae9a8a48c41f890c5a8b1fb26f42e8a13197f5a9a59d9de449ab891",
+          "wrist": "dd7da4eaee34e20040c269465b789dd087e094da65371b08471d57cbb1b2293b",
+          "eef": "704542fa33bb99803402ae4abc8e6836b41a15ad7a785dc23ec0b9685f310a62",
+          "quat": "11b1a44adbdbd613549343abd0c62f2802733ff80f03483aedcf8ff569a1815c",
+          "gripper": "cc796a06f54267ffd422f059f10935a664b61a01e0c59c3c7218a1ffe575772d"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t04_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12.bddl",
+        "bddl_sha256": "3d695605a5143a606fa2557f3a613e25e967161931dd49fc11df2678effbbeeb",
+        "dev_case_id": "734d3d4af8d6b04b33187f95",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_401",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_401.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "1d453b5acf5b20746f8eed09ff3ed4e1db8b42acb5f5a7fc2e4180172e31cdc8"
+      }
+    },
+    "success": true,
+    "steps": 133,
+    "seconds": 109.49749223794788,
+    "historical_success": true,
+    "historical_steps": 133,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "b0c40c998447c33c6ae8c59a0ae8c6f45f529b6ad99fd7a897533eeb5d3d57be",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t04_light_asset_i1/step000.npz",
+        "sha256": "209df58804d4306825a46113bd013821a9538efee16a04869a37696edfc3a89d",
+        "snapshot": {
+          "sim": "53ec85f7e55b123a1b66f915d069c289bd9a4a0a13acd188877107808c254390",
+          "agent": "f404014c16ac359a3ef6000980433aefbcadd6f24812f13a73c0262c23d40365",
+          "wrist": "3c586d20367158a7650d0b2aa8178d5ffce704c8d5ce9fed4d872e015be2f6c1",
+          "eef": "25e3173e71ede413e0d4e50ce4586e2356509de169377c8e5c35e91e851b9ca8",
+          "quat": "c5fc76e7cab33a759f26e0e3e43bbbb8f677274e53122ac31153ba8c60c6239b",
+          "gripper": "c01d99bdce9c757f926c7978346b6445f5f7e77654c2739a8205b3c00d7fc938"
+        }
+      },
+      {
+        "step": 16,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t04_light_asset_i1/step016.npz",
+        "sha256": "9c9cb9c9da4a5f32e9ffefdfae568af1cf8b2b5e80094b7e677a50ab3347490f",
+        "snapshot": {
+          "sim": "41ded22f7c15b6365d4094f534ccc919095a6e357a43e530c4658b137f5bfc02",
+          "agent": "ffa7ebe5f7120b2a6eac476f491727c5f767460a8f103ee22954ec009d336b68",
+          "wrist": "b6d0dce06428ae00ede33be9e4ec27c7965c59308f685b4a15fd3d7fb787b5e1",
+          "eef": "0042ebc4da533b8c1567ba08dcfedb299fee232d78779b3d70af0123b024dae4",
+          "quat": "91c886b6731fa2ed7412a9ac2624f095d9707209f287f3fa0d49249fce28e684",
+          "gripper": "e063d3885dec025f397386a462cbbf5259866b75dda4da80e4fc91da378fe22c"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t05_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_15.bddl",
+        "bddl_sha256": "ea3b1f7a75d638cbaf972d9403c0df3b625e3f29a839d6f668829c5f64b0d085",
+        "dev_case_id": "36f206329f1c1c5275cdfc66",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_224",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_224.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "76509dafbce5ef6e16cd56969e3eebdc0a67184b255cfdccdf43a6e6f9a828af"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 180.5772720130626,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "3fca57a7adf68ed110548ac4886f93c72cb45622670ffc69b9ee47a86ba99d08",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t05_light_asset_i1/step000.npz",
+        "sha256": "ab33ec8251400933638bbaa3915d3f704b5799f51eedebcc6221784dc1dcd40b",
+        "snapshot": {
+          "sim": "2dbf87b1bc639f2502a834ad87595cc6025eb8cc65cab1fb82572c8ecd105216",
+          "agent": "7c142634fe7fb64a3bd377b881713b58345d12b89ca55adf40edec9c9dbf5a1d",
+          "wrist": "bbf50843db0106db4b3b155875a82ea86fd3c7a38ed755c8b5fdc738615dcc13",
+          "eef": "bc551753f150cd2d9a0614da01897e5051192ff36cf440155d67c46b19db5e21",
+          "quat": "8ff7dfceda92c5f37d71109ee8460f6655cc9d0e1089da703c4afd40bece3ae0",
+          "gripper": "48292d793086662f67c7441d336357fe1d7299ab5ec76dd7a663be12ecb3b23b"
+        }
+      },
+      {
+        "step": 30,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t05_light_asset_i1/step030.npz",
+        "sha256": "8878caf8b2db78cc42d50673d09752108cc8c3ba01317452344895e83eef76d0",
+        "snapshot": {
+          "sim": "1cb7e7dab85f1b20745eeefc6fbfa5ef38e94c00642a0fb3e005c4f7b5cfeee7",
+          "agent": "cccd6ee9c36c981786c7b729c7a74fe5d03f26aa8db9fc860f091510e02e6ce8",
+          "wrist": "e26342fc7dcc50298638b5acc16362942f83bb2531d6297e5fd01506e4a6203e",
+          "eef": "94a0f640cf5c6ebc33172fe62165b61f73605edd38fd52e5307326c510416b02",
+          "quat": "a1b608b90de3df6ca8be821aa3f9c710fa49a5c988910009604dbc868a969b28",
+          "gripper": "6a827fa38dfb0b9a55872682aab4d8f1d69e8a4034134b42c8d39757a1d7bf25"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t06_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_26.bddl",
+        "bddl_sha256": "e3e2d76e5325d2851d48a9adadc46cb7f4bd2427eadf5e63cb3d71bc95dfeaf7",
+        "dev_case_id": "32c1ebe6e4d6cb178bfb0a0b",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_144",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_144.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "13281d01c93cd95e048c8f1fbd61576d6e22c474dde70d4ae7b854a82522359a"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 175.42110412591137,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "fe21b3bdf8b5b6fabc2f826919014e63645e6c40ce1d58c6c64d48b610962bbe",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t06_light_asset_i1/step000.npz",
+        "sha256": "572d7d1c655e602aef04e42b3d8f578cde90b97816ad2947d4e7282f6c662e33",
+        "snapshot": {
+          "sim": "810886722afd7091cd339f2d9d452c9b221f694a252a6a3024cd7b7574b74238",
+          "agent": "237150e99d96c8d2378e3ebce4e80f6ea30e445968551be81d6d652a88d42b87",
+          "wrist": "1cadc638cf5aa1d0a1cdc724d47a1fff19856438a49f09e171a0c9f0bbe90de0",
+          "eef": "6f0fff09eb62c1e3c3113fe4573dafa67af8b956d6285bfb727b31953914da85",
+          "quat": "bb3ea48f9ae59bdecff41780282f772cdcc6d6796a508e222fd779346f650d24",
+          "gripper": "32f194b979ad82b792f5c144bab02ec8a3f6b4c84d60e7c60fcefb3db219e041"
+        }
+      },
+      {
+        "step": 38,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t06_light_asset_i1/step038.npz",
+        "sha256": "152320c29e6091da6957a855fd48a94aba272dfa7c9eba566fddbceb29c95e49",
+        "snapshot": {
+          "sim": "2d5924ae7134955c3ed5767a8e8738e6aae2ccdd2d19160427c3e35c0c3fbb37",
+          "agent": "73b821f1bd4c44ad16dabeb447ae803c7ba359dee05492bb3ef703abe8a9d62e",
+          "wrist": "caaec20d973ff809ab8293181bae22c90d4c1bcedc4c77af98a459bd08897180",
+          "eef": "1d7723ba4e18d1aec8e8f317e709992dc2668c4b941469b28b491d603c408348",
+          "quat": "5d71015e6287d3d2ea130576bb8bd61b800515c73580bd00745506f47778ff04",
+          "gripper": "18cebdde4d55adf916ec9fa1ccf7fd283f4bc05edd31a8954a2b08171e42e0bc"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t07_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_37.bddl",
+        "bddl_sha256": "82a8e7f0b2fa89a14546a4218caa6781812705dbfb6cf314e7161e0b3381cfa2",
+        "dev_case_id": "58374a4e57b5316b75daa5a8",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_514",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_514.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "ad5902b0fefe5081c835d6d7588a7a0ac4a53a31f6365efd795f0176513dee7f"
+      }
+    },
+    "success": true,
+    "steps": 111,
+    "seconds": 96.20000209915452,
+    "historical_success": true,
+    "historical_steps": 108,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "d2f12a412f945af0e93df92d901e1900a16977a55ba70a20fc2a12d02dbbb978",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t07_light_asset_i1/step000.npz",
+        "sha256": "0c9b06e1dc5d1b3d43fbc4e337f44f5ef6ae2729403716151d1df5f5b4ca24c6",
+        "snapshot": {
+          "sim": "7d4773fb1aa2d741ef85c2ad49ecc54a3fbd18dbaf55cadb0fba7af3a6ed6542",
+          "agent": "3e2bc55857fe298cb73f0d2f1a7f6fe78d168e5d6d3e966dd356336611ab47b7",
+          "wrist": "fc9f1843340cebec9afe58158f9917fa8b69dbeec1f4eed54d5f969b00a87d4b",
+          "eef": "f246a201476bbdae030de39562bc663ef83e3a84f946e7ece891278062372b62",
+          "quat": "53c8fb5819935aaa7d3b3fb56ce3cf6f73e561037e3b94c1d534c1ee54310266",
+          "gripper": "bc93ffe258889d101bfa44507843395ff4862e28c887c5c370e01d2a854446d7"
+        }
+      },
+      {
+        "step": 1,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t07_light_asset_i1/step001.npz",
+        "sha256": "15c7ad29ef7cd08ec2cf4e5cd36f6f624c06f7d2ad9aed3ed54fabed5341c00a",
+        "snapshot": {
+          "sim": "7ddc9534656bd0723e286a3495f7cd3614dc2a35b00504e250b8ea096233ae94",
+          "agent": "c50c744d3a4ad58188303492acd782cbbb7dae80534ff9729fb54e6b0aa4d0df",
+          "wrist": "07a6d57f2da81ea760e3826516dc8e9680c9c5f3674419c8db321ada6212799c",
+          "eef": "f86e3a13e9ba07bac9c552daaf6d60e282fedae9247b17f7bf084b7caa69fc9c",
+          "quat": "b235aeec8e50710d8f8be43f6ed1aba3e2e681af1211acdf6fbe04312f751223",
+          "gripper": "6ca4914307b737b55ba67a624768cd62605fec271f47b9e58ef8c5af1f1cb7ab"
+        }
+      }
+    ],
+    "first_historical_divergence": 67,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t08_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_11.bddl",
+        "bddl_sha256": "0d73085c5f5b39134d6a2d4136dd8e9bdf75c924f576b685b884eadbc9319918",
+        "dev_case_id": "4dfb95e2a8d148b52ea21f18",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_356",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_356.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "26d9f29ff24c8affac388910761116ea9f64bb9fcb2ed16a9bf84468e9266e7c"
+      }
+    },
+    "success": true,
+    "steps": 96,
+    "seconds": 79.69365288107656,
+    "historical_success": true,
+    "historical_steps": 96,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "f6b5e21e968d91603d17c19a90bad0eaa86d489c1686841eda1e3a1bd380f107",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t08_light_asset_i1/step000.npz",
+        "sha256": "47dac5b4d15f31655ce82f14dd5e99c8032037855cff9de439060421eaa2055d",
+        "snapshot": {
+          "sim": "2bd967b4ee73b9d3429afd394adca4eacf7159deb2588a99aaf464234c17c9f0",
+          "agent": "5f814b75dccae51d3b6ec151da2f5faa6763403bfc3f5f330f3ef02f1d05f306",
+          "wrist": "16a0a0c9a7591714c20c625c71a970039977f7e89e5f440c540a8837c2dc561d",
+          "eef": "849e373ca32c9b23fba167f327a98016e848d5aea4117f806f188d0f40ff356a",
+          "quat": "ddf3bcdf3f7115520de6085429a2335f02b46eba86bbad6b184de489cd60b751",
+          "gripper": "4db6000def6ebcb2b8c5feaa4f7d6cee6f23749aad563c2c1b79c488f6045c49"
+        }
+      },
+      {
+        "step": 26,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t08_light_asset_i1/step026.npz",
+        "sha256": "9c1b0204b44fd28edf6db83b0c97c58908f6cc27b5cd9c1e6b04d82bf8793cfe",
+        "snapshot": {
+          "sim": "357793aba6a286c64bd66e0192a89a0cff6bcc166c06463b619b46d20aa02697",
+          "agent": "715a27554222d92f203f478b7fc91b9d6af04f9673c331123df05c8e848d4ee5",
+          "wrist": "c87eb0c8f63152617801df6a97d60d7eaf3c2eef22ac722d220b59134879e437",
+          "eef": "05d07c2823f0d5f3513d2cf73536d086db8128560391f33594c88118e07f7505",
+          "quat": "b52d02d523c8bb6de98be1c562e6fb594244292491a9649197676a03066fb373",
+          "gripper": "c4e90efadf381bfbb0e14b0f3cd05243f7afae2d7d00210401b2f0681df08dc0"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s0_t09_light_asset_i1",
+      "seed": 0,
+      "case": {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5.bddl",
+        "bddl_sha256": "7c8029a55c08beb91f0c409da213770b8c97f06e9aad0fc0121f5801a1de9ff4",
+        "dev_case_id": "83326bf78cf7e67f0fc7696c",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_170",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_170.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "4eba7d8c28aad2613108f80ee12745efd47680b6211e18e6fe35b2826105f36f"
+      }
+    },
+    "success": true,
+    "steps": 147,
+    "seconds": 119.99996428913437,
+    "historical_success": true,
+    "historical_steps": 147,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "2a720044d10d25f641035d43b04f02575331509e07246b6005a79ae8d875c1a6",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s0_t09_light_asset_i1/step000.npz",
+        "sha256": "880672983d75a7ddc0599a4dc145c2d154b63cd91412219b171e10d440e653eb",
+        "snapshot": {
+          "sim": "5a04c4d8460f1d05e9bdce7d0bbfef83c35acab69d381f29bc95496f1ff01a45",
+          "agent": "0dec750d6615572470f6d8275b5367556551640a925d6db78b3d758041e756ae",
+          "wrist": "ed00c82621d6ffeed9aec748a7c79e7b93ee257fb6e43f62ef8dd92a632d662c",
+          "eef": "c0ef7c2ff6abf427d324babe2a930d8e8e28bf3c7929f688ba97ab0dcc29d959",
+          "quat": "76532010f6707c9917a6e8de743a40f9007324c7fa5cba200c57b712d38b49dd",
+          "gripper": "64748d6c3ad648ca7ef21c9c90fc42f8789f2ed69d7b0b9e5f1f6e5b6cf6ad3a"
+        }
+      },
+      {
+        "step": 5,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s0_t09_light_asset_i1/step005.npz",
+        "sha256": "29e6529023793af760f264abbbdc718b608a77d797db791d251a34c75593de73",
+        "snapshot": {
+          "sim": "6def878e24d816fb1118e41c497d4881ab3de5b6ab5cc6027c3d1cec3fbe6f07",
+          "agent": "3cead0e0ed156f23b03c9794a56b0a712a841179f431d8300931cc7dbfde2d03",
+          "wrist": "9e23b12f9c379af96f734ee28bd5d3b5ef62deb955fcc71d4534caf420bf25be",
+          "eef": "0901e042c1bb7b9f8cbf1953616dd3e36333820b65cb8ccb8253a724cbed8196",
+          "quat": "5c43859e70cea25120789b569b81e8ab686e92466f320b100cdbc8eeef4f833f",
+          "gripper": "c6aa9d346273b2d0795af302fff8f4615e2a66f85462ae82935a961957faa68c"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t00_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "ed5cf38905f9db5484277efc8cb25b2e24b2acf0d1e3108ef7a0bdd0c5c91855",
+        "dev_case_id": "6b142b87741e2537ff1f11b4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_120",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_120.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "58682765adb0a091114a861647a433beed4f06020a0ed0300d3fe93b58eb5faf"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 180.9338315159548,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "e11edf1791d40d9650c9f0a76dcfe3e1f050171c4df84fb24a7020bb89c67ac7",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t00_light_asset_i1/step000.npz",
+        "sha256": "52d1df1f05f5e485739add52608cb18b86892c6c44bab8c7d04d5bad15d27607",
+        "snapshot": {
+          "sim": "8091c2e3e2bd6c48738bf6a01fcc1151067b77aa1f333c6eac33602c68b23446",
+          "agent": "2df32c7252df26ec0e71b86115750ed49b432ac0da7c9b242a47b50a6110ae84",
+          "wrist": "e87bc9eaa7d02d5a6bb62d19c9b305c73132cf2fd778cbc1d1efb646d9cffe8f",
+          "eef": "129f77e6bce2e1ada73507c6631d37b99b9a02c0945668fae3cfcf4e260841ad",
+          "quat": "0c5e3de9eea8a9536e0375614e3c617d6e3856e52e4b0572600f3f811e7b286e",
+          "gripper": "f724efd44b4781d7837d62c6132fdd5a058b154721cc38d9ec42645c1a992d54"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t00_light_asset_i1/step003.npz",
+        "sha256": "ffa2694e2e86efec3735ff9ebe373c30a13229059fbb9e06a37130150de18164",
+        "snapshot": {
+          "sim": "1c02e3c6253df093e580a9f73904310286850baeaf34d2f252a96ef36e8cc42d",
+          "agent": "c2363becac1d476e83b4e273856193f6b4c02f730efea7ed20c623257d88eda9",
+          "wrist": "74045dde86dd659e8efe1fbf314726dea684540bb391d5113feb55db43ae0a98",
+          "eef": "2031b23e0be13f801d9c12e7cef7ede80637e0a1477c07c8ce31e035cac76dfa",
+          "quat": "a6c5f147d685461cafe91f3e43838a20c3b1bad5e8363fd8134164f98bb3b8bb",
+          "gripper": "000d9483a81fbe11319571dc68ab3b5c6d9a8bb82b5a7f98036acf346cbfb142"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t01_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "76e44f8cfcf7984ae5aff7dd00e82c4ab2e7a6e83a1f3cef0cb434c12194747d",
+        "dev_case_id": "48c5f5e426f8006a5c08d586",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_300",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_300.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "b2d06d8bb53167eac79bbd140fe8eb300eb722f84394faf0093cc54395716bff"
+      }
+    },
+    "success": true,
+    "steps": 110,
+    "seconds": 91.45638927305117,
+    "historical_success": true,
+    "historical_steps": 110,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "5dcb5f2fd435a7f2c135576185a2f59cf0fc8cbdc7b7903e717a0003a1e57977",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t01_light_asset_i1/step000.npz",
+        "sha256": "aadc4d68d2b56d759c50a1350353fb4550a1c87c5bee4635e12e4488a5fe65e7",
+        "snapshot": {
+          "sim": "de453ae8db411ee2e3b0542bf11b333938b7203f497776af7078ee42bf3f1610",
+          "agent": "9026ceae60bdcff451b351f14d38bdd0d751c0531ab8e7573fab5b8c58350433",
+          "wrist": "3baba5de4ac931f82af1674a02fe9dcd8a12b8d83f45de639e16bf1bd9bf2e52",
+          "eef": "9e2e6cd501313f084eb1e54ff4cbb64bebe580cdcbeb6af7c6f241f4347c5021",
+          "quat": "34f652b91133eb4853ae2104416003e789a93beb146a7cd257306a39cbc9d8c8",
+          "gripper": "c485e3b90d0213bb679b2da3da48d0e17d4855e8cca0f1c776b6e09e252d982b"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t02_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+        "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+        "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b"
+      }
+    },
+    "success": true,
+    "steps": 105,
+    "seconds": 85.80562839494087,
+    "historical_success": true,
+    "historical_steps": 105,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "9719fb73e415dc13b9e4f204108014fbbbf2142a14311b896a08fe787775e17e",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t02_light_asset_i1/step000.npz",
+        "sha256": "a3255f07554aa250f378fc43eb06508911807e9f6f237b6b589f78988da9dced",
+        "snapshot": {
+          "sim": "b7882de5f4da956a93f18a8820fff6044d5d31dbd5a6291b214c96da98101d02",
+          "agent": "1afd87ef813759a1f8f2f941067a74d6e17e169e61c1016e8226679b403d9651",
+          "wrist": "6531440de5e03a95603fa10ae4681435bb96247a4548e8dc8605e1697fa986aa",
+          "eef": "d4c14f8c07f1b7f7daa262f145f828bcc2a5f6ec4b1c43fed330d20e2e131672",
+          "quat": "bd07c8357a21016fe55e414b94d4d8c319c008784589f7f9c222c1d721e06e27",
+          "gripper": "480b9cd00e70d097f905b34e147cebf55104fdbd54c2af1d6e237de8885a28a0"
+        }
+      },
+      {
+        "step": 33,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t02_light_asset_i1/step033.npz",
+        "sha256": "88975fcb9906f60ddb688d92fad51c576194a9e3844c880cb1d039d986ee8b69",
+        "snapshot": {
+          "sim": "51e13b4f24056a91e77b67768d67b9205036972e8dfd1db3864ece20dacc2693",
+          "agent": "5a1b33effc983a99a56e2a8c3dd0df8610f9a1b9470d93558a77a0719f2da860",
+          "wrist": "c896aec2a3717e91391dc463e5e37e8df67c97f5303c2f36457ffda924a45eaf",
+          "eef": "be99839e95f163f7ed9abc94b851e9184b0c211a1948cd10438aef344fe155e1",
+          "quat": "51f04da6e604060e3398d9f2aaf825d4dad1ca3325c6ccee88bcca973a3411cc",
+          "gripper": "978c63ac6fb48374c4bcdfef1ee1201ab5d29aca3b19f1ea65bb8e3e7eacc8ed"
+        }
+      }
+    ],
+    "first_historical_divergence": 1,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t03_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_21.bddl",
+        "bddl_sha256": "6d461011524d86653baf392253cd9f3b3a1b20d60d316ebea5d4c4aad751d346",
+        "dev_case_id": "c03e1a782928638880efb08d",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_455",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_455.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "becf7a10e2c69a9ca3c40886632bde0c1dc2bc0456c68718d8b0bb169dd5a568"
+      }
+    },
+    "success": true,
+    "steps": 86,
+    "seconds": 71.80436558485962,
+    "historical_success": true,
+    "historical_steps": 86,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "b0e417e1b72ddd536b1f5ebbf3a90e0f0a46f4049cf1e76d0e65c0f1799daca8",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t03_light_asset_i1/step000.npz",
+        "sha256": "8d13c4116af37b58fecbab361a50dbc79ab5d40d0a3a402ecbfaf1de6cd41df6",
+        "snapshot": {
+          "sim": "259cdc7044320f44d4e400f8fe16720ef2a0e6ab99d06621c0b2bfe78ba8e94b",
+          "agent": "17e8bcec7a830d5caed0819109592e61069c993ba5a07d238785add4096e68f2",
+          "wrist": "8b8b87076164b450bb64d8f80bdb6ed5de44cbc79aeb889d1825eaa5c58c31ba",
+          "eef": "3da2538c9106f1519810fd78b9e10e037cb320080413fa684215c4b4ea16d637",
+          "quat": "e5461062b39ad8159f040c90c4fc13644a0f911aaed4ca88284df99fdfd25280",
+          "gripper": "2b802c6145f53b09d923c192ae2631ea8de24a6f108c5b5ecef32ce4a8022466"
+        }
+      },
+      {
+        "step": 1,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t03_light_asset_i1/step001.npz",
+        "sha256": "d1f3a3056effc66c401acdc03c8be25e9852a2953194cc9d13c95a74b2dcbce6",
+        "snapshot": {
+          "sim": "8a43a215d7774e65e4e55b749d5bc730125c47b2a80643d10d5d1a88307e6b38",
+          "agent": "9073e1ae5410c78a769f8bdd6d8600b4138047c9f499e355a8fac84c0053c086",
+          "wrist": "e3ea6bcfba1904d66fef8e0e047bd98cadfc1ab717a1b020dee2acf48501377f",
+          "eef": "cf8052557ad271a071e66f3bbc6dc5bcc8d6160a1bccd68c4f8149ad10050c22",
+          "quat": "98149edeb055fef6c5604b3b4b4ac7f6c5be600d553820e5eae2aedde8c5d997",
+          "gripper": "319b72698f919eae8481dfcef3fa02c2f9dc71b80bf0b94f1512435eb27714fe"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t04_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12.bddl",
+        "bddl_sha256": "3d695605a5143a606fa2557f3a613e25e967161931dd49fc11df2678effbbeeb",
+        "dev_case_id": "734d3d4af8d6b04b33187f95",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_401",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_401.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "1d453b5acf5b20746f8eed09ff3ed4e1db8b42acb5f5a7fc2e4180172e31cdc8"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 174.54297691304237,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "7d862596a76da3c16d9bb853df0be88f9af7609a2223a6abb5332fc7242a3527",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t04_light_asset_i1/step000.npz",
+        "sha256": "209df58804d4306825a46113bd013821a9538efee16a04869a37696edfc3a89d",
+        "snapshot": {
+          "sim": "53ec85f7e55b123a1b66f915d069c289bd9a4a0a13acd188877107808c254390",
+          "agent": "f404014c16ac359a3ef6000980433aefbcadd6f24812f13a73c0262c23d40365",
+          "wrist": "3c586d20367158a7650d0b2aa8178d5ffce704c8d5ce9fed4d872e015be2f6c1",
+          "eef": "25e3173e71ede413e0d4e50ce4586e2356509de169377c8e5c35e91e851b9ca8",
+          "quat": "c5fc76e7cab33a759f26e0e3e43bbbb8f677274e53122ac31153ba8c60c6239b",
+          "gripper": "c01d99bdce9c757f926c7978346b6445f5f7e77654c2739a8205b3c00d7fc938"
+        }
+      },
+      {
+        "step": 6,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t04_light_asset_i1/step006.npz",
+        "sha256": "390fca4d2974ff13053abf39ba359da484de60f06acd5be29aa4f43a879d0241",
+        "snapshot": {
+          "sim": "0dd5efb18baf35d322c164e382e258739b4a0cdf3c1562c011388491772449ae",
+          "agent": "332ec0d310502fcfc786ba471e08331339a450a72c09cba6858c48a5baf53881",
+          "wrist": "d5ab04a357f1d9838935f9d911fc3ccf73c09e7f2a91629cdd12812e27c5941f",
+          "eef": "fab53ec05ccbe0e03ce5163cdcdf940efa34115a153b80c75e8ee9d2cb0a63df",
+          "quat": "a58de4124492147bd778bc3bd27e7155fa692614640fd8484e081582386b7221",
+          "gripper": "5d43c33f3db138741194720b6aa625c9fd74fd121751bc302bb413b8927cb8ec"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t05_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_15.bddl",
+        "bddl_sha256": "ea3b1f7a75d638cbaf972d9403c0df3b625e3f29a839d6f668829c5f64b0d085",
+        "dev_case_id": "36f206329f1c1c5275cdfc66",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_224",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_224.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "76509dafbce5ef6e16cd56969e3eebdc0a67184b255cfdccdf43a6e6f9a828af"
+      }
+    },
+    "success": true,
+    "steps": 104,
+    "seconds": 87.57857153797522,
+    "historical_success": true,
+    "historical_steps": 104,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "f1404d462984f3f04d55338a5a866c2402d5813d41978d8a0ccf8dc65700ad1f",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t05_light_asset_i1/step000.npz",
+        "sha256": "ab33ec8251400933638bbaa3915d3f704b5799f51eedebcc6221784dc1dcd40b",
+        "snapshot": {
+          "sim": "2dbf87b1bc639f2502a834ad87595cc6025eb8cc65cab1fb82572c8ecd105216",
+          "agent": "7c142634fe7fb64a3bd377b881713b58345d12b89ca55adf40edec9c9dbf5a1d",
+          "wrist": "bbf50843db0106db4b3b155875a82ea86fd3c7a38ed755c8b5fdc738615dcc13",
+          "eef": "bc551753f150cd2d9a0614da01897e5051192ff36cf440155d67c46b19db5e21",
+          "quat": "8ff7dfceda92c5f37d71109ee8460f6655cc9d0e1089da703c4afd40bece3ae0",
+          "gripper": "48292d793086662f67c7441d336357fe1d7299ab5ec76dd7a663be12ecb3b23b"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t05_light_asset_i1/step003.npz",
+        "sha256": "297812f55e60faf917def9c86fbfe098188e1548d387b198219165774d089a0d",
+        "snapshot": {
+          "sim": "658886d0703ed193fa765a2c89efc1834ec251f03afcc8ce90c6c9b4adda3980",
+          "agent": "59d95845ef4bbedd33a50d5ee041a719fa90567b3805cb3303eb6b2264cba303",
+          "wrist": "ce5d0a5220e5216893a9c56335916128b2ff3580e4fe07992928a12272791a29",
+          "eef": "9d792e8c7a35a0f18c436b5c42cf783f0d61c2315c6d7b7400130aebaff83324",
+          "quat": "037dd191bbe25ccd656595a2d08c66f6f887a5043707c697db33f001855cf8fd",
+          "gripper": "de1b9098887f30cab0fc4bd331f5e7ad8ea8732a6030edf774e103f48312e4ff"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t06_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_26.bddl",
+        "bddl_sha256": "e3e2d76e5325d2851d48a9adadc46cb7f4bd2427eadf5e63cb3d71bc95dfeaf7",
+        "dev_case_id": "32c1ebe6e4d6cb178bfb0a0b",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_144",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_144.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "13281d01c93cd95e048c8f1fbd61576d6e22c474dde70d4ae7b854a82522359a"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 173.32930701598525,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "89093a0d20f4124b2e4033d79cc07b7cb2b7af736543ef9e1eb0ee16b2ad1190",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t06_light_asset_i1/step000.npz",
+        "sha256": "572d7d1c655e602aef04e42b3d8f578cde90b97816ad2947d4e7282f6c662e33",
+        "snapshot": {
+          "sim": "810886722afd7091cd339f2d9d452c9b221f694a252a6a3024cd7b7574b74238",
+          "agent": "237150e99d96c8d2378e3ebce4e80f6ea30e445968551be81d6d652a88d42b87",
+          "wrist": "1cadc638cf5aa1d0a1cdc724d47a1fff19856438a49f09e171a0c9f0bbe90de0",
+          "eef": "6f0fff09eb62c1e3c3113fe4573dafa67af8b956d6285bfb727b31953914da85",
+          "quat": "bb3ea48f9ae59bdecff41780282f772cdcc6d6796a508e222fd779346f650d24",
+          "gripper": "32f194b979ad82b792f5c144bab02ec8a3f6b4c84d60e7c60fcefb3db219e041"
+        }
+      },
+      {
+        "step": 41,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t06_light_asset_i1/step041.npz",
+        "sha256": "2728041e4e421fa33d043ea649da1aa4bd040c354e4725143cf5ae8e0d814cd9",
+        "snapshot": {
+          "sim": "9e517990b522f1fd6b8baa4244f26d47525b06df7953f2c7aeb0d0dcfc03200a",
+          "agent": "feac055674ed0ed6384d7d112bdfd8c32f0f077da9ecd6bca7b6524f02c6677b",
+          "wrist": "50ac55eb995d086215db2c3d19bbf8ca51eb98042800e144aa31a6410837a9ba",
+          "eef": "0d5dfa13757fc1bcb4bb63e8c3e525b77b10220a07db29f105e9063675f9b4ec",
+          "quat": "8180e86c7d3dfd898947bfebcf6419196dec400c5f6108176c61bb64813f4143",
+          "gripper": "23b6e7c8da76cf19cd25f66a003c936f09a2fe75edbd5bf377a29d135339d718"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t07_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_37.bddl",
+        "bddl_sha256": "82a8e7f0b2fa89a14546a4218caa6781812705dbfb6cf314e7161e0b3381cfa2",
+        "dev_case_id": "58374a4e57b5316b75daa5a8",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_514",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_514.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "ad5902b0fefe5081c835d6d7588a7a0ac4a53a31f6365efd795f0176513dee7f"
+      }
+    },
+    "success": true,
+    "steps": 130,
+    "seconds": 107.22115864395164,
+    "historical_success": true,
+    "historical_steps": 143,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "927d8223f7c4926855449d411a79748144f30e921b0de0907f4b9b2774d709b8",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t07_light_asset_i1/step000.npz",
+        "sha256": "0c9b06e1dc5d1b3d43fbc4e337f44f5ef6ae2729403716151d1df5f5b4ca24c6",
+        "snapshot": {
+          "sim": "7d4773fb1aa2d741ef85c2ad49ecc54a3fbd18dbaf55cadb0fba7af3a6ed6542",
+          "agent": "3e2bc55857fe298cb73f0d2f1a7f6fe78d168e5d6d3e966dd356336611ab47b7",
+          "wrist": "fc9f1843340cebec9afe58158f9917fa8b69dbeec1f4eed54d5f969b00a87d4b",
+          "eef": "f246a201476bbdae030de39562bc663ef83e3a84f946e7ece891278062372b62",
+          "quat": "53c8fb5819935aaa7d3b3fb56ce3cf6f73e561037e3b94c1d534c1ee54310266",
+          "gripper": "bc93ffe258889d101bfa44507843395ff4862e28c887c5c370e01d2a854446d7"
+        }
+      },
+      {
+        "step": 60,
+        "tags": [
+          "first_deep",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t07_light_asset_i1/step060.npz",
+        "sha256": "8bf6a657477a2c18d08a010748be101797d0b5d35f769db25fa89fa2667d2821",
+        "snapshot": {
+          "sim": "380a3472eec62ea0b69f4ed4d4012264be8ce419fe5147f90fbb7990cbacf0a4",
+          "agent": "96c0c46222469463eb10db517a88fe670cb4da027484ba24747debb479f03c4d",
+          "wrist": "0ce782f1ec4e5440a0465d21cecc99513687e0a83263f0546603ac2e81d02efa",
+          "eef": "1e9596768019531790070b80e244e94a3cc8ff8355d8fb6e90d076f1ce8faa3c",
+          "quat": "b8c4167cfea9f90b39895a388027ed0ffe587370e6dc2e662bba7084d1062c7f",
+          "gripper": "f553bc76ccd9db2a7475116b9c028f4614daa948b79791076991b590ee7cb06e"
+        }
+      }
+    ],
+    "first_historical_divergence": 13,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t08_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_11.bddl",
+        "bddl_sha256": "0d73085c5f5b39134d6a2d4136dd8e9bdf75c924f576b685b884eadbc9319918",
+        "dev_case_id": "4dfb95e2a8d148b52ea21f18",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_356",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_356.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "26d9f29ff24c8affac388910761116ea9f64bb9fcb2ed16a9bf84468e9266e7c"
+      }
+    },
+    "success": true,
+    "steps": 93,
+    "seconds": 77.16174543299712,
+    "historical_success": true,
+    "historical_steps": 93,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "a0d2a885c332b5fab7d8069606af229222e49fadf3323a128144cbe50a57ab0d",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t08_light_asset_i1/step000.npz",
+        "sha256": "47dac5b4d15f31655ce82f14dd5e99c8032037855cff9de439060421eaa2055d",
+        "snapshot": {
+          "sim": "2bd967b4ee73b9d3429afd394adca4eacf7159deb2588a99aaf464234c17c9f0",
+          "agent": "5f814b75dccae51d3b6ec151da2f5faa6763403bfc3f5f330f3ef02f1d05f306",
+          "wrist": "16a0a0c9a7591714c20c625c71a970039977f7e89e5f440c540a8837c2dc561d",
+          "eef": "849e373ca32c9b23fba167f327a98016e848d5aea4117f806f188d0f40ff356a",
+          "quat": "ddf3bcdf3f7115520de6085429a2335f02b46eba86bbad6b184de489cd60b751",
+          "gripper": "4db6000def6ebcb2b8c5feaa4f7d6cee6f23749aad563c2c1b79c488f6045c49"
+        }
+      },
+      {
+        "step": 26,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t08_light_asset_i1/step026.npz",
+        "sha256": "9a7357f6e69a4a76a481ee59d5f029a171d5c3f162fb1425041caae393945e02",
+        "snapshot": {
+          "sim": "256c4f063b6c6c3165b1f8aea2cd8e46d29dbbb2bc07fe89bd728f675f039ba8",
+          "agent": "82a40e5ef0e78177426f8cddf2f14ab7eb3ef495239491c90edd19c0637e3a74",
+          "wrist": "ff39c233b1da6203ee3dacf468a75f43fdff2adf141dac692598b8bdad907dc6",
+          "eef": "aa5ac477ddafdd61ea9c8e37ccc78d1368bf54272a4c3b569b882a82815330c9",
+          "quat": "b8d06ca6578294db648e41069c2659f9c7946ad401cc020a1ceb4414a6175d9f",
+          "gripper": "e914e469f2e94db479370006ef7f09cacd0a1a27a03bb8e1bff6264c8ef67d88"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s1_t09_light_asset_i1",
+      "seed": 1,
+      "case": {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5.bddl",
+        "bddl_sha256": "7c8029a55c08beb91f0c409da213770b8c97f06e9aad0fc0121f5801a1de9ff4",
+        "dev_case_id": "83326bf78cf7e67f0fc7696c",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_170",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_170.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "4eba7d8c28aad2613108f80ee12745efd47680b6211e18e6fe35b2826105f36f"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 177.7184030180797,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "f9ab470d4669148b1e91aa58ad10b6b821f0099612dadd331f583cfdfeb7c561",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s1_t09_light_asset_i1/step000.npz",
+        "sha256": "880672983d75a7ddc0599a4dc145c2d154b63cd91412219b171e10d440e653eb",
+        "snapshot": {
+          "sim": "5a04c4d8460f1d05e9bdce7d0bbfef83c35acab69d381f29bc95496f1ff01a45",
+          "agent": "0dec750d6615572470f6d8275b5367556551640a925d6db78b3d758041e756ae",
+          "wrist": "ed00c82621d6ffeed9aec748a7c79e7b93ee257fb6e43f62ef8dd92a632d662c",
+          "eef": "c0ef7c2ff6abf427d324babe2a930d8e8e28bf3c7929f688ba97ab0dcc29d959",
+          "quat": "76532010f6707c9917a6e8de743a40f9007324c7fa5cba200c57b712d38b49dd",
+          "gripper": "64748d6c3ad648ca7ef21c9c90fc42f8789f2ed69d7b0b9e5f1f6e5b6cf6ad3a"
+        }
+      },
+      {
+        "step": 4,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s1_t09_light_asset_i1/step004.npz",
+        "sha256": "854b1728f7244fcfaf99e42427258bae2f90c9c30cf890d5fee50a722f8a20c8",
+        "snapshot": {
+          "sim": "abf2c35588310d177c812280e4f60541c1c87bd1f689a7e492659e96d73a4754",
+          "agent": "bf92ffdb3c991849da834ea3e9ae63de5b6f26647e042f9ed05e93df1fcf0a8c",
+          "wrist": "38c1ecc0cbf835f5a21dc02aad6c0b9056f20288e59a19b67090bf3720e203ef",
+          "eef": "59bf956152136b885359d5354b5b1f4f5aa9d5450df2029e7f615dbf58a9aedd",
+          "quat": "04ea8f256e66dd90bf21a34cd65d1de7b5dffd7bcbeb6cf339ca36f0f4095fbc",
+          "gripper": "8b1eec17c4f670e83f356dbc4e0d0c703a05c0cdbba1833b287d2fefe8b46ea9"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t00_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 0,
+        "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t00_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "ed5cf38905f9db5484277efc8cb25b2e24b2acf0d1e3108ef7a0bdd0c5c91855",
+        "dev_case_id": "6b142b87741e2537ff1f11b4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_120",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_120.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "58682765adb0a091114a861647a433beed4f06020a0ed0300d3fe93b58eb5faf"
+      }
+    },
+    "success": true,
+    "steps": 84,
+    "seconds": 69.8077611119952,
+    "historical_success": true,
+    "historical_steps": 84,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "c7139aeb715c2341498ccfc7a70a763a3ed2e454b543d47847a75d7fbe728afc",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t00_light_asset_i1/step000.npz",
+        "sha256": "52d1df1f05f5e485739add52608cb18b86892c6c44bab8c7d04d5bad15d27607",
+        "snapshot": {
+          "sim": "8091c2e3e2bd6c48738bf6a01fcc1151067b77aa1f333c6eac33602c68b23446",
+          "agent": "2df32c7252df26ec0e71b86115750ed49b432ac0da7c9b242a47b50a6110ae84",
+          "wrist": "e87bc9eaa7d02d5a6bb62d19c9b305c73132cf2fd778cbc1d1efb646d9cffe8f",
+          "eef": "129f77e6bce2e1ada73507c6631d37b99b9a02c0945668fae3cfcf4e260841ad",
+          "quat": "0c5e3de9eea8a9536e0375614e3c617d6e3856e52e4b0572600f3f811e7b286e",
+          "gripper": "f724efd44b4781d7837d62c6132fdd5a058b154721cc38d9ec42645c1a992d54"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t00_light_asset_i1/step003.npz",
+        "sha256": "82888140a500cfde21a65e547229a04079d7135c253312a8fab9b13d1896b9c1",
+        "snapshot": {
+          "sim": "6f1d1049e0da37bb6c9d8d4db81fc745807bf9e723d588fe184edff06c653cf2",
+          "agent": "9307d9d1408638aa3fa59864cb6f5a0943d75d47f7ea569af45b633469d60095",
+          "wrist": "e9b38d520dc953bf28608be840fcee79b96fe957e1b4d9e37045f9a105010e6b",
+          "eef": "f9de14bab87bcb3cbb799e9a5bcf95b834881391dd286da7d80a7379d997095c",
+          "quat": "490b4caf24a32f6071c511bb703f5ea06ccac8e9f5c533ed2d6d7391cde51c4e",
+          "gripper": "e1110c04d6c49b3edec958de446c4efed2d541abbc9fbd1ca6eb18bc4610b0ae"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t01_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 1,
+        "base_task": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t01_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_50.bddl",
+        "bddl_sha256": "76e44f8cfcf7984ae5aff7dd00e82c4ab2e7a6e83a1f3cef0cb434c12194747d",
+        "dev_case_id": "48c5f5e426f8006a5c08d586",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_300",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_300.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "b2d06d8bb53167eac79bbd140fe8eb300eb722f84394faf0093cc54395716bff"
+      }
+    },
+    "success": true,
+    "steps": 111,
+    "seconds": 91.19252428598702,
+    "historical_success": true,
+    "historical_steps": 111,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "8a9bdd7257d6ab28563af7f6261674575015f90a7ceabaa09d6567ca34781e72",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t01_light_asset_i1/step000.npz",
+        "sha256": "aadc4d68d2b56d759c50a1350353fb4550a1c87c5bee4635e12e4488a5fe65e7",
+        "snapshot": {
+          "sim": "de453ae8db411ee2e3b0542bf11b333938b7203f497776af7078ee42bf3f1610",
+          "agent": "9026ceae60bdcff451b351f14d38bdd0d751c0531ab8e7573fab5b8c58350433",
+          "wrist": "3baba5de4ac931f82af1674a02fe9dcd8a12b8d83f45de639e16bf1bd9bf2e52",
+          "eef": "9e2e6cd501313f084eb1e54ff4cbb64bebe580cdcbeb6af7c6f241f4347c5021",
+          "quat": "34f652b91133eb4853ae2104416003e789a93beb146a7cd257306a39cbc9d8c8",
+          "gripper": "c485e3b90d0213bb679b2da3da48d0e17d4855e8cca0f1c776b6e09e252d982b"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t02_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 2,
+        "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+        "language": "pick up the black bowl from table center and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t02_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+        "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+        "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b"
+      }
+    },
+    "success": true,
+    "steps": 93,
+    "seconds": 74.0934215108864,
+    "historical_success": true,
+    "historical_steps": 90,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "9657b2a6ed4efbea0057aebb4ba4d9e3f88f2924e7354397d158167b09e57130",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t02_light_asset_i1/step000.npz",
+        "sha256": "a3255f07554aa250f378fc43eb06508911807e9f6f237b6b589f78988da9dced",
+        "snapshot": {
+          "sim": "b7882de5f4da956a93f18a8820fff6044d5d31dbd5a6291b214c96da98101d02",
+          "agent": "1afd87ef813759a1f8f2f941067a74d6e17e169e61c1016e8226679b403d9651",
+          "wrist": "6531440de5e03a95603fa10ae4681435bb96247a4548e8dc8605e1697fa986aa",
+          "eef": "d4c14f8c07f1b7f7daa262f145f828bcc2a5f6ec4b1c43fed330d20e2e131672",
+          "quat": "bd07c8357a21016fe55e414b94d4d8c319c008784589f7f9c222c1d721e06e27",
+          "gripper": "480b9cd00e70d097f905b34e147cebf55104fdbd54c2af1d6e237de8885a28a0"
+        }
+      }
+    ],
+    "first_historical_divergence": 0,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t03_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 3,
+        "base_task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t03_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_light_21.bddl",
+        "bddl_sha256": "6d461011524d86653baf392253cd9f3b3a1b20d60d316ebea5d4c4aad751d346",
+        "dev_case_id": "c03e1a782928638880efb08d",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_455",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_455.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "becf7a10e2c69a9ca3c40886632bde0c1dc2bc0456c68718d8b0bb169dd5a568"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 177.536964364117,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "49ae4ebbe4b54af63b365baccb869dc74cbc56d6a500a11c853fcbf75fc36c41",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t03_light_asset_i1/step000.npz",
+        "sha256": "8d13c4116af37b58fecbab361a50dbc79ab5d40d0a3a402ecbfaf1de6cd41df6",
+        "snapshot": {
+          "sim": "259cdc7044320f44d4e400f8fe16720ef2a0e6ab99d06621c0b2bfe78ba8e94b",
+          "agent": "17e8bcec7a830d5caed0819109592e61069c993ba5a07d238785add4096e68f2",
+          "wrist": "8b8b87076164b450bb64d8f80bdb6ed5de44cbc79aeb889d1825eaa5c58c31ba",
+          "eef": "3da2538c9106f1519810fd78b9e10e037cb320080413fa684215c4b4ea16d637",
+          "quat": "e5461062b39ad8159f040c90c4fc13644a0f911aaed4ca88284df99fdfd25280",
+          "gripper": "2b802c6145f53b09d923c192ae2631ea8de24a6f108c5b5ecef32ce4a8022466"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t03_light_asset_i1/step003.npz",
+        "sha256": "64ebe5c027323b48520420639b1ba32ab0d2716197fdfbd9293dd076729965e4",
+        "snapshot": {
+          "sim": "bf410c7df00d648647ba81a1cd8d7ddf3fd2584917c735289cc687479eafb33e",
+          "agent": "713a992ef860dd7f22c5b0df185e36f7afd98f820089a42bd63bbda120002804",
+          "wrist": "1cf5ebd981df2d0db9558c3b2fc5b42b50736cd0ea4a23da5e08a169eb161562",
+          "eef": "a83a06d053df48e0d3c588e919094cb27caecb3289dfecc57ebec5a186bd6040",
+          "quat": "beb473dc8d6a1e3e6085419a636674458773af80dcb77ad49cc12b01dda72f33",
+          "gripper": "984a9bdff30cb09f958dc56afff84f41240e5d00c25eb2c7e5e3b335b43f19ae"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t04_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 4,
+        "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t04_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12.bddl",
+        "bddl_sha256": "3d695605a5143a606fa2557f3a613e25e967161931dd49fc11df2678effbbeeb",
+        "dev_case_id": "734d3d4af8d6b04b33187f95",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_401",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_401.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "1d453b5acf5b20746f8eed09ff3ed4e1db8b42acb5f5a7fc2e4180172e31cdc8"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 176.44455178291537,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "c4d88c9c09dd75af5cbf3dd98fd297908669fd89b0dae360682f33e90df4c391",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t04_light_asset_i1/step000.npz",
+        "sha256": "209df58804d4306825a46113bd013821a9538efee16a04869a37696edfc3a89d",
+        "snapshot": {
+          "sim": "53ec85f7e55b123a1b66f915d069c289bd9a4a0a13acd188877107808c254390",
+          "agent": "f404014c16ac359a3ef6000980433aefbcadd6f24812f13a73c0262c23d40365",
+          "wrist": "3c586d20367158a7650d0b2aa8178d5ffce704c8d5ce9fed4d872e015be2f6c1",
+          "eef": "25e3173e71ede413e0d4e50ce4586e2356509de169377c8e5c35e91e851b9ca8",
+          "quat": "c5fc76e7cab33a759f26e0e3e43bbbb8f677274e53122ac31153ba8c60c6239b",
+          "gripper": "c01d99bdce9c757f926c7978346b6445f5f7e77654c2739a8205b3c00d7fc938"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t04_light_asset_i1/step003.npz",
+        "sha256": "f035d8405c7ea25a49c642ed4af1c174e314b48af246baef9606bec7df30ac25",
+        "snapshot": {
+          "sim": "4863408ea965c2611e1872206a71b1a2eaf22ab10e2039861c1cbc4e32740acb",
+          "agent": "1b3e3412ccef511accc49f75c9b609f08e09c235608122cd58cb606e82fd1f24",
+          "wrist": "b2078e6c827b06b3eb61458f29e73d00d0367f806bcf1854c04125d9080e086c",
+          "eef": "29707398d996aa4846016994dae265fdecd46709fd869368519503d056cb37df",
+          "quat": "875fe118e154d59b2a93a51a595c9dcdb7fedd5384c8a69ae0a735e0902296e6",
+          "gripper": "909ed9c294a288710f0fe6d9fe33e179babb696fa19249a5a95f3da0504ecfab"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t05_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 5,
+        "base_task": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the ramekin and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t05_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_15.bddl",
+        "bddl_sha256": "ea3b1f7a75d638cbaf972d9403c0df3b625e3f29a839d6f668829c5f64b0d085",
+        "dev_case_id": "36f206329f1c1c5275cdfc66",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_224",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_224.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "76509dafbce5ef6e16cd56969e3eebdc0a67184b255cfdccdf43a6e6f9a828af"
+      }
+    },
+    "success": true,
+    "steps": 96,
+    "seconds": 79.77770974813029,
+    "historical_success": true,
+    "historical_steps": 96,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "8e092c67df3fcaaacd72f255bdd87177adc295bd3975a548b7686def976aa020",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t05_light_asset_i1/step000.npz",
+        "sha256": "ab33ec8251400933638bbaa3915d3f704b5799f51eedebcc6221784dc1dcd40b",
+        "snapshot": {
+          "sim": "2dbf87b1bc639f2502a834ad87595cc6025eb8cc65cab1fb82572c8ecd105216",
+          "agent": "7c142634fe7fb64a3bd377b881713b58345d12b89ca55adf40edec9c9dbf5a1d",
+          "wrist": "bbf50843db0106db4b3b155875a82ea86fd3c7a38ed755c8b5fdc738615dcc13",
+          "eef": "bc551753f150cd2d9a0614da01897e5051192ff36cf440155d67c46b19db5e21",
+          "quat": "8ff7dfceda92c5f37d71109ee8460f6655cc9d0e1089da703c4afd40bece3ae0",
+          "gripper": "48292d793086662f67c7441d336357fe1d7299ab5ec76dd7a663be12ecb3b23b"
+        }
+      },
+      {
+        "step": 25,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t05_light_asset_i1/step025.npz",
+        "sha256": "75e8d44789c00554fa56cf5692b8e71d467653647d39dae39d5e40ed05a8ebc3",
+        "snapshot": {
+          "sim": "f06168525e52869deeb225e6f22d3737764ad228e264539b19aa02dbd779baef",
+          "agent": "efcba0a1b2399fdfc521bd1af7d572bcc1bbbf5df85de2252c5b79304f07d725",
+          "wrist": "0dd1bd0fa9a038c9d2cfbd66dfbf1ba175f3ac4e2db826ec09f83613b518749b",
+          "eef": "966ee436b967e6ea3180e0d23b2c33ec178e035a7ee41bd3e0374269a262f09d",
+          "quat": "41672111f00ef8f7e443b38e8d78bb22c0da81064a18e7a40643be7524c7d035",
+          "gripper": "5c3525951537ca6e237d4ee4216ba06f1dc509d74a86d3af4eb2312fa7a521fe"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t06_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 6,
+        "base_task": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the cookie box and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t06_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_26.bddl",
+        "bddl_sha256": "e3e2d76e5325d2851d48a9adadc46cb7f4bd2427eadf5e63cb3d71bc95dfeaf7",
+        "dev_case_id": "32c1ebe6e4d6cb178bfb0a0b",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_144",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_144.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "13281d01c93cd95e048c8f1fbd61576d6e22c474dde70d4ae7b854a82522359a"
+      }
+    },
+    "success": true,
+    "steps": 128,
+    "seconds": 98.5632220369298,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "341b4c316d6ee590c3b569341111d6a814da4374b0f091ab49e11836dd289f8c",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t06_light_asset_i1/step000.npz",
+        "sha256": "572d7d1c655e602aef04e42b3d8f578cde90b97816ad2947d4e7282f6c662e33",
+        "snapshot": {
+          "sim": "810886722afd7091cd339f2d9d452c9b221f694a252a6a3024cd7b7574b74238",
+          "agent": "237150e99d96c8d2378e3ebce4e80f6ea30e445968551be81d6d652a88d42b87",
+          "wrist": "1cadc638cf5aa1d0a1cdc724d47a1fff19856438a49f09e171a0c9f0bbe90de0",
+          "eef": "6f0fff09eb62c1e3c3113fe4573dafa67af8b956d6285bfb727b31953914da85",
+          "quat": "bb3ea48f9ae59bdecff41780282f772cdcc6d6796a508e222fd779346f650d24",
+          "gripper": "32f194b979ad82b792f5c144bab02ec8a3f6b4c84d60e7c60fcefb3db219e041"
+        }
+      },
+      {
+        "step": 37,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t06_light_asset_i1/step037.npz",
+        "sha256": "5227b26a4617ce45310baede6edfa808481c4718a28af6d7a6c5e1065cb1dbff",
+        "snapshot": {
+          "sim": "105d705fb3f2e055740b901d94bf4dd1b8695807e315550e485ebfc0fe6c494d",
+          "agent": "cbd068286e71e41de956455b9c40de7612f34ede5d931c2671c052d807195a79",
+          "wrist": "43a63cec5e92acc7cdd67040b0d26a28fe384be3621c212c08a5ef4268289cbf",
+          "eef": "665837094dd5239a67e847ca62c790be95e861059359ec497889863ffa37aa36",
+          "quat": "e31a8775fdf4cb3bcd0754af972a98134181b4455cc97c23461a2319c256826d",
+          "gripper": "16524c250356c29c3eec0b25df0629360d2cb10726481a29e41a89b058ffcb0b"
+        }
+      }
+    ],
+    "first_historical_divergence": 13,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t07_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 7,
+        "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the stove and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t07_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_light_37.bddl",
+        "bddl_sha256": "82a8e7f0b2fa89a14546a4218caa6781812705dbfb6cf314e7161e0b3381cfa2",
+        "dev_case_id": "58374a4e57b5316b75daa5a8",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_514",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_514.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "ad5902b0fefe5081c835d6d7588a7a0ac4a53a31f6365efd795f0176513dee7f"
+      }
+    },
+    "success": true,
+    "steps": 110,
+    "seconds": 90.03978207102045,
+    "historical_success": true,
+    "historical_steps": 113,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "fd4cad488c1f922c117cd0b55e19debda501172fa994cbd452c30de89b4bfb31",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t07_light_asset_i1/step000.npz",
+        "sha256": "0c9b06e1dc5d1b3d43fbc4e337f44f5ef6ae2729403716151d1df5f5b4ca24c6",
+        "snapshot": {
+          "sim": "7d4773fb1aa2d741ef85c2ad49ecc54a3fbd18dbaf55cadb0fba7af3a6ed6542",
+          "agent": "3e2bc55857fe298cb73f0d2f1a7f6fe78d168e5d6d3e966dd356336611ab47b7",
+          "wrist": "fc9f1843340cebec9afe58158f9917fa8b69dbeec1f4eed54d5f969b00a87d4b",
+          "eef": "f246a201476bbdae030de39562bc663ef83e3a84f946e7ece891278062372b62",
+          "quat": "53c8fb5819935aaa7d3b3fb56ce3cf6f73e561037e3b94c1d534c1ee54310266",
+          "gripper": "bc93ffe258889d101bfa44507843395ff4862e28c887c5c370e01d2a854446d7"
+        }
+      },
+      {
+        "step": 3,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t07_light_asset_i1/step003.npz",
+        "sha256": "8f85cbfeebcf7b07daaa2605bcdc7316d6e04e7fa1cd83ee78ba149cb2668403",
+        "snapshot": {
+          "sim": "e02220ca2ee73fe0129007242ad8e3bd604f92ddc385d80902fe7cd7e05f5bb0",
+          "agent": "79d382f84ef82d06bb631b583a67a153dfa013746c5cb115cdf7cb6ea225d258",
+          "wrist": "009a4677cd97aba4b610c095af91f3c3dc251f5ba8e10a6543d018a3c5c6db1a",
+          "eef": "2df6381973c733b42e038a2fb5d7027e1f70657ae2c47070b65beb2c9b0858b1",
+          "quat": "e3ea66b245459a56777a2a94f131d9ba312a7b14cf16fce72f72fc55a8260f00",
+          "gripper": "a3a7e12ba28170edaa3985362e88733955f89c48c948bf63077f1ec946a0da0c"
+        }
+      }
+    ],
+    "first_historical_divergence": 41,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t08_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 8,
+        "base_task": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+        "language": "pick up the black bowl next to the plate and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t08_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_light_11.bddl",
+        "bddl_sha256": "0d73085c5f5b39134d6a2d4136dd8e9bdf75c924f576b685b884eadbc9319918",
+        "dev_case_id": "4dfb95e2a8d148b52ea21f18",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_356",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_356.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "26d9f29ff24c8affac388910761116ea9f64bb9fcb2ed16a9bf84468e9266e7c"
+      }
+    },
+    "success": true,
+    "steps": 89,
+    "seconds": 73.98476258898154,
+    "historical_success": true,
+    "historical_steps": 90,
+    "full_historical_action_hash_equal": false,
+    "action_sha256": "b13b05d2473bd837f82f38b9bd0ba8637a1be95eee44b782e744819969c3904e",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t08_light_asset_i1/step000.npz",
+        "sha256": "47dac5b4d15f31655ce82f14dd5e99c8032037855cff9de439060421eaa2055d",
+        "snapshot": {
+          "sim": "2bd967b4ee73b9d3429afd394adca4eacf7159deb2588a99aaf464234c17c9f0",
+          "agent": "5f814b75dccae51d3b6ec151da2f5faa6763403bfc3f5f330f3ef02f1d05f306",
+          "wrist": "16a0a0c9a7591714c20c625c71a970039977f7e89e5f440c540a8837c2dc561d",
+          "eef": "849e373ca32c9b23fba167f327a98016e848d5aea4117f806f188d0f40ff356a",
+          "quat": "ddf3bcdf3f7115520de6085429a2335f02b46eba86bbad6b184de489cd60b751",
+          "gripper": "4db6000def6ebcb2b8c5feaa4f7d6cee6f23749aad563c2c1b79c488f6045c49"
+        }
+      },
+      {
+        "step": 25,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t08_light_asset_i1/step025.npz",
+        "sha256": "bbec2955cd8c7e9199d038201ca9c4466d619b96e5b0df3ea6a756812bd240b3",
+        "snapshot": {
+          "sim": "e17dc9cfdc89e357c7ae6143a2557c3c411d72c80d9976744492af422813012f",
+          "agent": "5b7a6add5c4e7cb50156dc790754a8d0ca35a515e3f09cb2dd21e880bbfc4b11",
+          "wrist": "a3d9482923c2699b8a6b4a500a1fc7362ab94bc2dfdf52ed84ab9bbe240fe4e5",
+          "eef": "2bcd8857434517b5619998816ab217380c39431dcf989380f6e50c335cefb0f1",
+          "quat": "7768965779da1e8df3d03862d7b655f5f71b526b5794919d0ceed3d1bbf427b8",
+          "gripper": "40419606a0bcfb5239fe105b72fac9508e16bff31beae69515949cfb334e5b9c"
+        }
+      }
+    ],
+    "first_historical_divergence": 1,
+    "same_rng_prefix": true
+  },
+  {
+    "job": {
+      "id": "s2_t09_light_asset_i1",
+      "seed": 2,
+      "case": {
+        "task_id": 9,
+        "base_task": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+        "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+        "policy_seed": 0,
+        "role": "development; previously accessed official pool; NOT independent confirmation",
+        "id": "t09_light_asset_i1",
+        "group": "Lighting",
+        "subgroup": "light_asset",
+        "init_index": 1,
+        "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_light_5.bddl",
+        "bddl_sha256": "7c8029a55c08beb91f0c409da213770b8c97f06e9aad0fc0121f5801a1de9ff4",
+        "dev_case_id": "83326bf78cf7e67f0fc7696c",
+        "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_170",
+        "scene_settings": {
+          "scene_xml": "scenes/lights/tabletop_light_sync_modified_170.xml",
+          "scene_properties": {
+            "floor_style": "light-gray",
+            "wall_style": "light-gray-plaster"
+          }
+        },
+        "scene_sha256": "4eba7d8c28aad2613108f80ee12745efd47680b6211e18e6fe35b2826105f36f"
+      }
+    },
+    "success": false,
+    "steps": 220,
+    "seconds": 174.188729978865,
+    "historical_success": false,
+    "historical_steps": 220,
+    "full_historical_action_hash_equal": true,
+    "action_sha256": "41b7bc15b782d1e4545a6d107210d9349bf8cff97c7bf3e364e7e96b13c29483",
+    "keyframes": [
+      {
+        "step": 0,
+        "tags": [
+          "initial"
+        ],
+        "path": "keyframes/s2_t09_light_asset_i1/step000.npz",
+        "sha256": "880672983d75a7ddc0599a4dc145c2d154b63cd91412219b171e10d440e653eb",
+        "snapshot": {
+          "sim": "5a04c4d8460f1d05e9bdce7d0bbfef83c35acab69d381f29bc95496f1ff01a45",
+          "agent": "0dec750d6615572470f6d8275b5367556551640a925d6db78b3d758041e756ae",
+          "wrist": "ed00c82621d6ffeed9aec748a7c79e7b93ee257fb6e43f62ef8dd92a632d662c",
+          "eef": "c0ef7c2ff6abf427d324babe2a930d8e8e28bf3c7929f688ba97ab0dcc29d959",
+          "quat": "76532010f6707c9917a6e8de743a40f9007324c7fa5cba200c57b712d38b49dd",
+          "gripper": "64748d6c3ad648ca7ef21c9c90fc42f8789f2ed69d7b0b9e5f1f6e5b6cf6ad3a"
+        }
+      },
+      {
+        "step": 8,
+        "tags": [
+          "first_deep",
+          "first_abs",
+          "first_weber_blocks_deep"
+        ],
+        "path": "keyframes/s2_t09_light_asset_i1/step008.npz",
+        "sha256": "dccff0bc70497f2b26c8d97af903ad7d36f5ae47f926668fa1a9a472d4ed778d",
+        "snapshot": {
+          "sim": "4c54a1bf0b3c07ecc9075560ebff14ae60b81ce36de6ae5d6a6b303b0fdc321f",
+          "agent": "5fa4b662fb58d9620ecf1dfdd4246b99c06bb9ffadebb65a17989380bc87c7d1",
+          "wrist": "d49f4f82cda1d02b488d9488ff2265ee3d2e32729551ab26b5fd976cf135dd5a",
+          "eef": "f1341750176800ab2d070795aa8a2b92d6f760da9b1c6b88902e70f7e29662ea",
+          "quat": "141faef4fcac5f1a3e92745fc53b291bbc831069dbd6a098ab0d2bd3a0a3fbad",
+          "gripper": "74360c6df5a34fa668a2f77953d90d0d6aefd93d6c3f999ddbe7c275e5cde4b1"
+        }
+      }
+    ],
+    "first_historical_divergence": null,
+    "same_rng_prefix": true
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "s2_t02_light_asset_i1",
+    "seed": 2,
+    "case": {
+      "task_id": 2,
+      "base_task": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "language": "pick up the black bowl from table center and place it on the plate",
+      "policy_seed": 0,
+      "role": "development; previously accessed official pool; NOT independent confirmation",
+      "id": "t02_light_asset_i1",
+      "group": "Lighting",
+      "subgroup": "light_asset",
+      "init_index": 1,
+      "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_28.bddl",
+      "bddl_sha256": "445292287e74e8e5638971efb3f0bb6363dc0e0a237ea539bc224367ce47647e",
+      "dev_case_id": "260f480dfa38ae5a1cfe6ab4",
+      "official_class": "Libero_Tabletop_Manipulation_tabletop_light_sync_modified_326",
+      "scene_settings": {
+        "scene_xml": "scenes/lights/tabletop_light_sync_modified_326.xml",
+        "scene_properties": {
+          "floor_style": "light-gray",
+          "wall_style": "light-gray-plaster"
+        }
+      },
+      "scene_sha256": "fc7b5d1c0c6cd2f57031c110c6e7eb8f8cec551046a182f96a4c219d1ccdbd2b"
+    }
+  },
+  "completed_steps": 0,
+  "traceback": "Traceback (most recent call last):\n  File \"/hy-tmp/patch-diag/scripts/audit_soh_lighting_trajectory.py\", line 272, in worker\n    assert initial==oldf['observed_start']==oldf['start'],('initial replay mismatch',job['id'])\nAssertionError: ('initial replay mismatch', 's2_t02_light_asset_i1')\n",
+  "no_silent_retry": true
+}

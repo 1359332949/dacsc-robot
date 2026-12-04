@@ -17,8 +17,8 @@ DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs
 
 def choose(path,profile):
  report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
- report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json','docs/PRISM_STAGE1_PROTOCOL.md','docs/PRISM_STAGE1_FINDINGS.md','docs/SOH_COMPETENCE_AUDIT_PROTOCOL.md','docs/SOH_COMPETENCE_AUDIT_FINDINGS.md')
- report=report or (path.startswith(('docs/data/prism_stage1_v1/','docs/data/soh_competence_audit_v1/')) and path.endswith(('.json','.md','.png')))
+ report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json','docs/PRISM_STAGE1_PROTOCOL.md','docs/PRISM_STAGE1_FINDINGS.md','docs/SOH_COMPETENCE_AUDIT_PROTOCOL.md','docs/SOH_COMPETENCE_AUDIT_FINDINGS.md','docs/SOH_LIGHTING_SHADOW30_PROTOCOL.md','docs/SOH_LIGHTING_SHADOW30_FINDINGS.md')
+ report=report or (path.startswith(('docs/data/prism_stage1_v1/','docs/data/soh_competence_audit_v1/','docs/data/soh_lighting_shadow30_v1/')) and path.endswith(('.json','.md','.png','.json.gz')))
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
  return code or report
@@ -44,7 +44,8 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   latest = ('Start with docs/SOH_COMPETENCE_AUDIT_FINDINGS.md for the read-only optical gate audit: first-frame counts pass, full-trajectory Lighting safety remains untested.\n' if any(r['path']=='docs/SOH_COMPETENCE_AUDIT_FINDINGS.md' for r in records) else ('Start with docs/PRISM_STAGE1_FINDINGS.md for the completed forward-only negative probe; docs/PRISM_STAGE1_PROTOCOL.md records scope and literature boundaries.\n' if any(r['path']=='docs/PRISM_STAGE1_FINDINGS.md' for r in records) else ''))
+   latest = ('Start with docs/SOH_LIGHTING_SHADOW30_FINDINGS.md for completed native Frozen30 shadow audit;Weber qualifies for later validation,not a new policy success result.\n' if any(r['path']=='docs/SOH_LIGHTING_SHADOW30_FINDINGS.md' for r in records) else '')
+   latest += ('Start with docs/SOH_COMPETENCE_AUDIT_FINDINGS.md for the read-only optical gate audit: first-frame counts pass, full-trajectory Lighting safety remains untested.\n' if any(r['path']=='docs/SOH_COMPETENCE_AUDIT_FINDINGS.md' for r in records) else ('Start with docs/PRISM_STAGE1_FINDINGS.md for the completed forward-only negative probe; docs/PRISM_STAGE1_PROTOCOL.md records scope and literature boundaries.\n' if any(r['path']=='docs/PRISM_STAGE1_FINDINGS.md' for r in records) else ''))
    z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\n{latest}For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle. Use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
