@@ -111,6 +111,8 @@ def prepare():
                       native='BF16; CPU NumPy pixel scaling then native CUDA observation/state normalization',
                       reconstruction='No new conditions/training corruptions; replay only audited official t0 conditions and require historical state/RGB/Frozen/RNG exactness',
                       archive_B='only preserved first-trigger pixels acceptable; absent pixels => NA; no rollout regeneration'))
+    if (OUT/'technical_revision.json').exists():
+        value['technical_revision_sha256']=sha(OUT/'technical_revision.json')
     p=OUT/'manifest.json'
     if p.exists():assert read(p)==json.loads(json.dumps(value)), 'immutable protocol changed'
     else:write(p,value)
@@ -501,6 +503,8 @@ def main():
         del actor;torch.cuda.empty_cache()
     if a.stage in ('fit','all'):fit()
     if a.stage in ('evaluate','all'):
-        with torch.inference_mode():evaluate()
+        # Instantiate parameters outside inference_mode so native version
+        # counters remain auditable; no_grad still forbids graph construction.
+        with torch.no_grad():evaluate()
     if a.stage in ('report','all'):summarize()
 if __name__=='__main__':main()
