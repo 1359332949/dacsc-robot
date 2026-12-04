@@ -48,5 +48,24 @@
       "bytes": 319207,
       "status": "retrieved"
     }
+  ],
+  "additional_primary_retrievals": [
+    {
+      "url": "https://arxiv.org/pdf/1712.01504",
+      "status": "unavailable",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+    },
+    {
+      "url": "https://arxiv.org/html/1511.05547",
+      "status": "retrieved",
+      "sha256": "03085b61dfa707368c4a3f71d954c3bf02de96a209f095ecc21cfb644e34bb97",
+      "bytes": 233230,
+      "local_path": "/tmp/prism_6d9bf550.html"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Mirza_ActMAD_Activation_Matching_to_Align_Distributions_for_Test-Time-Training_CVPR_2023_paper.pdf",
+      "status": "unavailable",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1016)>"
+    }
   ]
 }

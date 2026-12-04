@@ -411,11 +411,12 @@ def evaluate():
 def save_plot(c,obs,maps):
     import matplotlib;matplotlib.use('Agg')
     import matplotlib.pyplot as plt
+    from roboeval.policies.smolvla import SmolVLAPolicy
     fig,axes=plt.subplots(1,2,figsize=(9,4))
     for view,key in enumerate(diag.base.KEYS):
-        ax=axes[view];ax.imshow(obs[key]);mask=maps[view].numpy().reshape(32,32)
+        ax=axes[view];ax.imshow(SmolVLAPolicy._prep_image(obs[key]));mask=maps[view].numpy().reshape(32,32)
         im=ax.imshow(mask,extent=(-.5,255.5,255.5,-.5),interpolation='nearest',cmap='magma',vmin=0,vmax=1,alpha=.65)
-        ax.set_title(('agentview','wrist')[view]);ax.axis('off')
+        ax.set_title(('agentview','wrist')[view]+' (native orientation)');ax.axis('off')
     fig.colorbar(im,ax=list(axes),label='omega (not segmentation truth)',fraction=.025)
     fig.suptitle(c['id']);fig.savefig(OUT/(c['id']+'_omega.png'),dpi=140,bbox_inches='tight');plt.close(fig)
     torch.save(maps,OUT/(c['id']+'_omega.pt'))

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "script_sha256": "36004651f125cf7d02f6ad0d7d1678cc33c484c181f2f3ff957c27c845f1b173",
+  "raw_cases": 50,
+  "arms": 9,
+  "action_vectors": 450,
+  "max_metric_recalculation_error": 0.0,
+  "manifest_sha256": "77f6288c43e74452145313c2a0d57f6c77ded2dcb8c91ce2b53fd897bfb20a8a",
+  "summary_sha256": "9e97d49c23833d61566400818f0e097bcae0010a796224184c47f92b09c8cbb8",
+  "all_source_target_exclusion": true,
+  "all_native_rng_and_call_checks": true,
+  "corrected_figures_verified": true,
+  "zero_closed_loop_steps": true,
+  "scope": "Independent read-only reparse/recomputation of preserved JSON; not fresh model inference"
+}

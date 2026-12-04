@@ -1,6 +1,6 @@
 # PRISM Stage-1: falsifiable forward probe
 
-Status: implementation and contract tests, before comparative Dev action evaluation.
+Status: completed; independent raw audit PASS; diagnostic no-go. See PRISM_STAGE1_FINDINGS.md. The protocol below was committed before comparative Dev action evaluation.
 Date: 2026-12-04. This supplements SOH-VLA; it does not replace its historical results.
 
 ## What is established, and what is proposed

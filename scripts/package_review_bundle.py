@@ -17,7 +17,7 @@ DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs
 
 def choose(path,profile):
  report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
- report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json','docs/PRISM_STAGE1_PROTOCOL.md')
+ report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json','docs/PRISM_STAGE1_PROTOCOL.md','docs/PRISM_STAGE1_FINDINGS.md')
  report=report or (path.startswith('docs/data/prism_stage1_v1/') and path.endswith(('.json','.md','.png')))
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))

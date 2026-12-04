@@ -1,0 +1,20 @@
+{
+  "reason": "Native actor._prep_image rotates raw LIBERO pixels180deg; plot masks in native prepared-image coordinates. Actions and weights unchanged.",
+  "script_sha256": "1721f0aeff2a621fc87583c519d76befbfe09108117a9d419f9422065f87cbea",
+  "cases": {
+    "t00_table_texture_i1": {
+      "original_draft_sha256": "1ea6f19859dd2dc5b0a57a00dc04535f5cfa4104c53fd9519214f7d4ed17d096",
+      "corrected_png_sha256": "7f8f82d5e7d58f48576b6b1b42479aa37a331b558a0ca5986f69f0ec13679952",
+      "omega_sha256": "eb5260f1186e9080322b3c4af49fea549dda01a71fa16dd21cc62dc8ff0b9e92",
+      "historical_pixels_exact": true
+    },
+    "t04_scene_texture_i1": {
+      "original_draft_sha256": "950094bbc2a0bbce724ad4da2e84bc4522b4e6eaca64f7d95e34224b71f9b1fb",
+      "corrected_png_sha256": "8005eaadef5cf13009fc458097bf35ae8cdb8d16fbe7c46005dee4183ec3d2a4",
+      "omega_sha256": "1be8a932c1dd41708394c307ef0b912f6f69334d6e35f824823bdb8ba3f6fc10",
+      "historical_pixels_exact": true
+    }
+  },
+  "action_summary_sha256_before": "9e97d49c23833d61566400818f0e097bcae0010a796224184c47f92b09c8cbb8",
+  "no_policy_inference": true
+}
