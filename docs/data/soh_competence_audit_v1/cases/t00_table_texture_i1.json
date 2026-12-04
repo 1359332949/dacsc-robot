@@ -1,0 +1,97 @@
+{
+  "case": {
+    "task_id": 0,
+    "base_task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+    "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "policy_seed": 0,
+    "role": "development; previously accessed official pool; NOT independent confirmation",
+    "id": "t00_table_texture_i1",
+    "group": "Background",
+    "subgroup": "table_texture",
+    "init_index": 1,
+    "bddl": "libero/libero/bddl_files/libero_spatial/pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_table_12.bddl",
+    "bddl_sha256": "d7990d85e6ca77eec5b023d0833aa1a81f3d745cfc49ec3bbeb21ff044c6062e",
+    "dev_case_id": "1f80bb87b8b30a1a90c033fb",
+    "official_class": "Libero_Tabletop_Manipulation_tabletop_table_CarbonFiber001_GLOSS_6K",
+    "scene_settings": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_CarbonFiber001_GLOSS_6K.xml",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      }
+    },
+    "scene_sha256": "39e28fbec63d44b2336d336962b0623f2ba6d284ab0e69a1934c04100d9495e8"
+  },
+  "features": [
+    [
+      -5.012810230255127,
+      -3.099912405014038
+    ],
+    [
+      -4.715547561645508,
+      -3.1208343505859375
+    ]
+  ],
+  "deficits": [
+    [
+      1.564958095550537,
+      1.657742977142334
+    ],
+    [
+      0.4736778438091278,
+      1.4023360013961792
+    ]
+  ],
+  "score": 1.5300395488739014,
+  "threshold": 1.307725191116333,
+  "optical": true,
+  "deep": true,
+  "combined": true,
+  "deep_score": 0.5679944753646851,
+  "deep_threshold": 0.4818388819694519,
+  "source_fit_tasks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "historical_pixels_exact": true,
+  "clean_action": [
+    0.25908559560775757,
+    0.1852869689464569,
+    -0.09944266825914383,
+    0.0006264265393838286,
+    0.0013859029859304428,
+    0.0010420465841889381,
+    -1.0
+  ],
+  "frozen_action": [
+    0.21195733547210693,
+    0.09477541595697403,
+    -0.029354427009820938,
+    0.00019711357890628278,
+    0.005069962702691555,
+    0.000950368121266365,
+    -0.9931471943855286
+  ],
+  "soh_action": [
+    0.22086024284362793,
+    0.10434567928314209,
+    -0.03663133084774017,
+    0.0002790132712107152,
+    0.0032092200126498938,
+    0.0012218058109283447,
+    -0.9929303526878357
+  ],
+  "historical_actions_only": true,
+  "source_row_sha256": "86e5c797bf94bfaa9c1b029f1a7a3e084a275ca7a3fb31ae29be444243fb8e22"
+}

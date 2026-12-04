@@ -1,0 +1,85 @@
+{
+  "case": {
+    "task_id": 7,
+    "base_task": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+    "language": "pick up the black bowl on the stove and place it on the plate",
+    "policy_seed": 0,
+    "role": "development; previously accessed official pool; NOT independent confirmation",
+    "id": "t07_clean_i2",
+    "group": "Clean",
+    "subgroup": "Clean",
+    "init_index": 2
+  },
+  "features": [
+    [
+      -4.981856822967529,
+      -3.088254451751709
+    ],
+    [
+      -4.3360114097595215,
+      -2.8215274810791016
+    ]
+  ],
+  "deficits": [
+    [
+      1.704085350036621,
+      1.8349047899246216
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "score": 0.9174523949623108,
+  "threshold": 1.2643065452575684,
+  "optical": false,
+  "deep": false,
+  "combined": false,
+  "deep_score": 0.28054943680763245,
+  "deep_threshold": 0.4957592189311981,
+  "source_fit_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9
+  ],
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "historical_pixels_exact": true,
+  "clean_action": [
+    -0.07075286656618118,
+    -0.36491355299949646,
+    -0.4731622636318207,
+    -0.0017166028264909983,
+    -0.0033918507397174835,
+    -0.015233523212373257,
+    -1.0
+  ],
+  "frozen_action": [
+    -0.07075286656618118,
+    -0.36491355299949646,
+    -0.4731622636318207,
+    -0.0017166028264909983,
+    -0.0033918507397174835,
+    -0.015233523212373257,
+    -1.0
+  ],
+  "soh_action": [
+    -0.07075286656618118,
+    -0.36491355299949646,
+    -0.4731622636318207,
+    -0.0017166028264909983,
+    -0.0033918507397174835,
+    -0.015233523212373257,
+    -1.0
+  ],
+  "historical_actions_only": true,
+  "source_row_sha256": "983dc449aff2db42b510b08e8136adff17ba0a21dd153be91f64ae0fd42ca775"
+}

@@ -30,5 +30,35 @@
       "sha256": "a05d61a8e805144bbcabd60231a657d7b2d916a37c6e9c98d1913eaf5029d5f4"
     }
   ],
-  "full_text_first_attempt": "arXiv HTML retrieval returned SSL EOF; abstracts retrieved independently"
+  "full_text_first_attempt": "arXiv HTML retrieval returned SSL EOF; abstracts retrieved independently",
+  "full_text_followup": [
+    {
+      "id": "2610.07946",
+      "url": "https://arxiv.org/html/2610.07946",
+      "status": "retrieved and relevant sections inspected",
+      "normalized_text_sha256": "026f54952da0f2609221624ebcd893ae7a066dbea0489ba7ce51dc5ca0ab0a2d",
+      "text_processing": "HTML tags removed;whitespace normalized;no full paper text redistributed"
+    },
+    {
+      "id": "2611.26438",
+      "url": "https://arxiv.org/html/2611.26438",
+      "status": "retrieved and relevant sections inspected",
+      "normalized_text_sha256": "4227b0d4959204c96ccb0aa8a2e71c5e72b6fd333f221fc2a79bbc78a28161ff",
+      "text_processing": "HTML tags removed;whitespace normalized;no full paper text redistributed"
+    },
+    {
+      "id": "2607.14698",
+      "url": "https://arxiv.org/html/2607.14698",
+      "status": "retrieved and relevant sections inspected",
+      "normalized_text_sha256": "a66fcfc60aab7860278310a4227336f1f8298e57b50c9d44412d298cd14f51d5",
+      "text_processing": "HTML tags removed;whitespace normalized;no full paper text redistributed"
+    },
+    {
+      "id": "2610.19892",
+      "url": "https://arxiv.org/html/2610.19892",
+      "status": "retrieved and relevant sections inspected",
+      "normalized_text_sha256": "f4608581774b07817afe2aa691eedcb9a0adf74e6a5347ce102637316a1780c8",
+      "text_processing": "HTML tags removed;whitespace normalized;no full paper text redistributed"
+    }
+  ]
 }

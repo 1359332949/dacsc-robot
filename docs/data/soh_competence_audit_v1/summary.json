@@ -1,0 +1,216 @@
+{
+  "schema": "soh_competence_readonly_v1",
+  "groups": {
+    "Clean": {
+      "n": 10,
+      "deep": 0,
+      "optical": 0,
+      "combined": 0,
+      "rejected_cases": [
+        "t00_clean_i2",
+        "t01_clean_i2",
+        "t02_clean_i2",
+        "t03_clean_i2",
+        "t04_clean_i2",
+        "t05_clean_i2",
+        "t06_clean_i2",
+        "t07_clean_i2",
+        "t08_clean_i2",
+        "t09_clean_i2"
+      ],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": null,
+          "rotation": null
+        },
+        "candidate": {
+          "xyz": null,
+          "rotation": null
+        }
+      }
+    },
+    "Lighting": {
+      "n": 10,
+      "deep": 0,
+      "optical": 10,
+      "combined": 0,
+      "rejected_cases": [
+        "t00_light_asset_i1",
+        "t01_light_asset_i1",
+        "t02_light_asset_i1",
+        "t03_light_asset_i1",
+        "t04_light_asset_i1",
+        "t05_light_asset_i1",
+        "t06_light_asset_i1",
+        "t07_light_asset_i1",
+        "t08_light_asset_i1",
+        "t09_light_asset_i1"
+      ],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 0.0,
+          "rotation": 0.0
+        },
+        "candidate": {
+          "xyz": 0.0,
+          "rotation": 0.0
+        }
+      }
+    },
+    "Background": {
+      "n": 10,
+      "deep": 9,
+      "optical": 2,
+      "combined": 2,
+      "rejected_cases": [
+        "t01_table_texture_i1",
+        "t02_table_texture_i1",
+        "t04_scene_texture_i1",
+        "t05_scene_texture_i1",
+        "t06_scene_texture_i1",
+        "t07_scene_texture_i1",
+        "t08_table_texture_i1",
+        "t09_scene_texture_i1"
+      ],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": -5.268746621278209,
+          "rotation": 14.44993373763388
+        },
+        "candidate": {
+          "xyz": -0.04302063967307479,
+          "rotation": 2.644536137716569
+        }
+      }
+    },
+    "Sensor": {
+      "n": 20,
+      "deep": 20,
+      "optical": 20,
+      "combined": 20,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 52.017253083977735,
+          "rotation": 27.67844796984692
+        },
+        "candidate": {
+          "xyz": 52.017253083977735,
+          "rotation": 27.67844796984692
+        }
+      }
+    },
+    "motion_blur": {
+      "n": 4,
+      "deep": 4,
+      "optical": 4,
+      "combined": 4,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 52.94232146842772,
+          "rotation": 7.473087179090698
+        },
+        "candidate": {
+          "xyz": 52.94232146842772,
+          "rotation": 7.473087179090698
+        }
+      }
+    },
+    "gaussian_blur": {
+      "n": 4,
+      "deep": 4,
+      "optical": 4,
+      "combined": 4,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 43.15044676486224,
+          "rotation": 42.6520752444352
+        },
+        "candidate": {
+          "xyz": 43.15044676486224,
+          "rotation": 42.6520752444352
+        }
+      }
+    },
+    "zoom_blur": {
+      "n": 4,
+      "deep": 4,
+      "optical": 4,
+      "combined": 4,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 47.80959997091742,
+          "rotation": 9.3458980388335
+        },
+        "candidate": {
+          "xyz": 47.80959997091742,
+          "rotation": 9.3458980388335
+        }
+      }
+    },
+    "fog": {
+      "n": 4,
+      "deep": 4,
+      "optical": 4,
+      "combined": 4,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 5.2681752566835165,
+          "rotation": -4.0860705682331355
+        },
+        "candidate": {
+          "xyz": 5.2681752566835165,
+          "rotation": -4.0860705682331355
+        }
+      }
+    },
+    "glass_blur": {
+      "n": 4,
+      "deep": 4,
+      "optical": 4,
+      "combined": 4,
+      "rejected_cases": [],
+      "action_proxy": {
+        "old_soh": {
+          "xyz": 71.73493369926,
+          "rotation": 50.32200748081177
+        },
+        "candidate": {
+          "xyz": 71.73493369926,
+          "rotation": 50.32200748081177
+        }
+      }
+    }
+  },
+  "ranking_auc_vs_nonSensor30": {
+    "Sensor": 1.0,
+    "motion_blur": 1.0,
+    "gaussian_blur": 1.0,
+    "zoom_blur": 1.0,
+    "fog": 1.0,
+    "glass_blur": 1.0
+  },
+  "criteria": {
+    "sensor_at_least18": true,
+    "background_at_most2": true,
+    "Lighting_full_trajectory": "NOT_EVALUABLE",
+    "closed_loop_success_change": "NOT_EVALUABLE",
+    "gate_installation_authorized": false
+  },
+  "t0_count_criteria_pass": true,
+  "audit_status": "PASS",
+  "audit_sha256": "fbb4c4802d3937c587284e0f5f11f75de4799fdab540865c2a1809ceececdc31",
+  "manifest_sha256": "2779452eb4b53a8788f3dbc388c1445f5159ca8fae64aa38de1a13cd3311e2e9",
+  "source_fit_sha256": "7fbda88a92c8399b91097d12377384b1c6bc930cdb83fb53102c2bb774418418",
+  "policy_inference_calls": 0,
+  "closed_loop_episodes": 0,
+  "scope": "Source-only fitted single fixed candidate; previously accessed Dev t0,not a validated competence gate or policy safety claim",
+  "archive_Lighting": "Audited old safety traces contain actions and scalar gate logs,not preserved images or these optical measurements;no counterfactual trajectory replay",
+  "no_training": true,
+  "no_threshold_sweep": true,
+  "no_blind_access": true
+}

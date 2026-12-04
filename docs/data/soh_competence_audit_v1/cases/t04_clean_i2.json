@@ -1,0 +1,85 @@
+{
+  "case": {
+    "task_id": 4,
+    "base_task": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate",
+    "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+    "policy_seed": 0,
+    "role": "development; previously accessed official pool; NOT independent confirmation",
+    "id": "t04_clean_i2",
+    "group": "Clean",
+    "subgroup": "Clean",
+    "init_index": 2
+  },
+  "features": [
+    [
+      -4.817384719848633,
+      -3.0459280014038086
+    ],
+    [
+      -4.532227039337158,
+      -2.8782575130462646
+    ]
+  ],
+  "deficits": [
+    [
+      0.9139770865440369,
+      1.5341354608535767
+    ],
+    [
+      0.0745161697268486,
+      0.0
+    ]
+  ],
+  "score": 0.8043258190155029,
+  "threshold": 1.258291482925415,
+  "optical": false,
+  "deep": false,
+  "combined": false,
+  "deep_score": 0.38424909114837646,
+  "deep_threshold": 0.487897127866745,
+  "source_fit_tasks": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "historical_pixels_exact": true,
+  "clean_action": [
+    0.1469476819038391,
+    -0.13894705474376678,
+    -0.0320747084915638,
+    -0.000943912600632757,
+    0.02820875495672226,
+    -0.017703302204608917,
+    -0.9894996881484985
+  ],
+  "frozen_action": [
+    0.1469476819038391,
+    -0.13894705474376678,
+    -0.0320747084915638,
+    -0.000943912600632757,
+    0.02820875495672226,
+    -0.017703302204608917,
+    -0.9894996881484985
+  ],
+  "soh_action": [
+    0.1469476819038391,
+    -0.13894705474376678,
+    -0.0320747084915638,
+    -0.000943912600632757,
+    0.02820875495672226,
+    -0.017703302204608917,
+    -0.9894996881484985
+  ],
+  "historical_actions_only": true,
+  "source_row_sha256": "f82e1a0b0fefcc09b256046b53ef098fca8a188d4456ff1dcf39113130e4b83f"
+}
