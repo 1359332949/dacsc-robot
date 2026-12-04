@@ -48,6 +48,8 @@ def rendered_observation(suite,obs,orientations):
 class TextureChange:
     def __init__(self,suite,kind,table_file,scene_file):
         self.sim=suite._env.sim;self.kind=kind;self.table_file=table_file;self.scene_file=scene_file;self.saved={};self.audit=[]
+        self.texture_field='tex_data' if hasattr(self.sim.model,'tex_data') else 'tex_rgb'
+        self.texture_data=getattr(self.sim.model,self.texture_field)
     def __enter__(self):
         m=self.sim.model;uses={};selected=set()
         for i in range(m.ngeom):
@@ -62,14 +64,15 @@ class TextureChange:
         for tid in sorted(selected):
             assert all(is_arena(n) for n in uses[tid]),('texture shared with foreground',uses[tid])
             w,h=int(m.tex_width[tid]),int(m.tex_height[tid]);addr=int(m.tex_adr[tid]);size=w*h*3
-            self.saved[tid]=np.array(m.tex_rgb[addr:addr+size]).copy()
+            assert not hasattr(m,'tex_nchannel') or int(m.tex_nchannel[tid])==3,'RGB texture contract'
+            self.saved[tid]=np.array(self.texture_data[addr:addr+size]).copy()
             path=self.table_file if any(n.startswith('table_') for n in uses[tid]) else self.scene_file
             img=np.asarray(Image.open(path).convert('RGB').resize((w,h),Image.Resampling.BILINEAR),dtype=np.uint8)
             prepared.append((tid,addr,size,img))
-            self.audit.append(dict(texture_id=tid,width=w,height=h,geom_names=uses[tid],asset=str(path)))
+            self.audit.append(dict(texture_id=tid,width=w,height=h,geom_names=uses[tid],asset=str(path),texture_buffer_field=self.texture_field))
         try:
             for tid,addr,size,img in prepared:
-                m.tex_rgb[addr:addr+size]=img.reshape(-1)
+                self.texture_data[addr:addr+size]=img.reshape(-1)
                 self.sim._render_context_offscreen.upload_texture(tid)
         except BaseException:
             self.__exit__()
@@ -78,7 +81,7 @@ class TextureChange:
     def __exit__(self,*exc):
         m=self.sim.model
         for tid,data in self.saved.items():
-            a=int(m.tex_adr[tid]);m.tex_rgb[a:a+len(data)]=data
+            a=int(m.tex_adr[tid]);self.texture_data[a:a+len(data)]=data
             self.sim._render_context_offscreen.upload_texture(tid)
 
 
