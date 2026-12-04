@@ -64,6 +64,7 @@ def prepare():
                     't0 Lighting already rejected by old DeepGate;cannot establish improved temporal safety',
                     'Source pose/texture/exposure variation can confound absolute optical quality',
                     'Threshold constants and metric design are newly declared Dev-stage choices,not independent validation'])
+    if (OUT/'technical_revision.json').exists():value['technical_revision_sha256']=sha(OUT/'technical_revision.json')
     dest=OUT/'manifest.json'
     if dest.exists():assert read(dest)==json.loads(json.dumps(value))
     else:write(dest,value)
@@ -124,7 +125,7 @@ def run():
             history=read(DEV/'cases'/(c['id']+'.json'))
             deep=bool(history['gate']['score']>history['gate']['threshold']);assert deep==history['gate']['accepted']
             comparison=read(PRISM/'cases'/(c['id']+'.json'))
-            assert comparison['frozen_action']==history['frozen_action'] and comparison['clean_frozen_action']==history['clean_frozen_action']
+            assert comparison['actions']['Frozen']==history['frozen_action'] and comparison['clean_frozen_action']==history['clean_frozen_action']
             write(dest,dict(case=c,features=f.tolist(),deficits=deficits.tolist(),score=float(score),threshold=float(fit['threshold']),
                            optical=optical,deep=deep,combined=deep and optical,
                            deep_score=history['gate']['score'],deep_threshold=history['gate']['threshold'],
