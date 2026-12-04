@@ -1,0 +1,820 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "task": 0,
+      "frame": 0,
+      "source_hash": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3",
+      "native_output_bit_exact": true,
+      "normalized_full32_bit_exact": true,
+      "native_max_abs_diff": 0.0,
+      "full32_max_abs_diff": 0.0,
+      "calls": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      },
+      "all_six_cut_features_bit_exact": true,
+      "shapes": {
+        "L0": [
+          [
+            1,
+            1024,
+            768
+          ],
+          [
+            1,
+            1024,
+            768
+          ]
+        ],
+        "L3": [
+          [
+            1,
+            1024,
+            768
+          ],
+          [
+            1,
+            1024,
+            768
+          ]
+        ],
+        "post": [
+          [
+            1,
+            64,
+            960
+          ],
+          [
+            1,
+            64,
+            960
+          ]
+        ]
+      },
+      "gradients": [
+        [
+          {
+            "norm": 0.9486123323440552,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.6771418452262878,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.20547065138816833,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.1423940360546112,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.013685781508684158,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.012614458799362183,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 1.1020499467849731,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.616856038570404,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.24138788878917694,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.13381825387477875,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.014295259490609169,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.011371090076863766,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.9631432890892029,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.6874690055847168,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.21684065461158752,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.14852860569953918,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.015423716977238655,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.011903014965355396,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.11430072039365768,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.07510758191347122,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.024116117507219315,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.016886712983250618,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.0017793391598388553,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.0013339739525690675,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.32670697569847107,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.17385371029376984,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.07077569514513016,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.037749722599983215,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.00422583008185029,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.002936979755759239,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.06025731936097145,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.04391354322433472,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.013371138833463192,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.009913473390042782,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.0010900184279307723,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.0007583601400256157,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ]
+      ],
+      "seconds": 10.343590126838535,
+      "peak_allocated_mib": 2594.08251953125,
+      "native_first_action": [
+        0.17633460462093353,
+        0.0921999141573906,
+        0.2777901887893677,
+        -0.01198081485927105,
+        0.04263703525066376,
+        0.010722706094384193,
+        -0.9840087294578552
+      ]
+    },
+    {
+      "task": 0,
+      "frame": 14,
+      "source_hash": "50e1d5a0beb220c2a81f575d20c9d42242e791f09f955ed582352242a57f5926",
+      "native_output_bit_exact": true,
+      "normalized_full32_bit_exact": true,
+      "native_max_abs_diff": 0.0,
+      "full32_max_abs_diff": 0.0,
+      "calls": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      },
+      "all_six_cut_features_bit_exact": true,
+      "shapes": {
+        "L0": [
+          [
+            1,
+            1024,
+            768
+          ],
+          [
+            1,
+            1024,
+            768
+          ]
+        ],
+        "L3": [
+          [
+            1,
+            1024,
+            768
+          ],
+          [
+            1,
+            1024,
+            768
+          ]
+        ],
+        "post": [
+          [
+            1,
+            64,
+            960
+          ],
+          [
+            1,
+            64,
+            960
+          ]
+        ]
+      },
+      "gradients": [
+        [
+          {
+            "norm": 0.7842809557914734,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.5242235064506531,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.20650158822536469,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.1492493450641632,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.015435395762324333,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.010246887803077698,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.6803086996078491,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.26625141501426697,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.15635734796524048,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.0758311003446579,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.010361561551690102,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.005666467826813459,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 2.8008885383605957,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 1.531495213508606,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.7384347319602966,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.43626049160957336,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.053249236196279526,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.03090175800025463,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.1412682682275772,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.06503020972013474,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.03283161297440529,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.019201533868908882,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.0023619476705789566,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.001367916469462216,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.6936649680137634,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.30653294920921326,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.17479759454727173,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.0895448848605156,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.011916141957044601,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.006454130634665489,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ],
+        [
+          {
+            "norm": 0.18278662860393524,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.10076281428337097,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.04839838296175003,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.030639849603176117,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          {
+            "norm": 0.003678715554997325,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          },
+          {
+            "norm": 0.0022969774436205626,
+            "dtype": "torch.bfloat16",
+            "shape": [
+              1,
+              64,
+              960
+            ]
+          }
+        ]
+      ],
+      "seconds": 8.331772319041193,
+      "peak_allocated_mib": 2596.98974609375,
+      "native_first_action": [
+        -0.030439063906669617,
+        -0.05226859450340271,
+        0.38764914870262146,
+        -0.0037916628643870354,
+        0.06899019330739975,
+        -0.012257644906640053,
+        -0.9919429421424866
+      ]
+    }
+  ],
+  "noise_sha256": "36b957ea048d809cd54eea8ad32f6641804eecb9c1e9438a8162f64fd1b02615",
+  "parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "buffers_sha256": "687f237cd6ff2e29df6992267cfa66c1183346bbfd6d985d4a865a9abd629c37",
+  "unchanged_parameters_buffers_versions": true,
+  "source_only": true,
+  "no_adapter": true,
+  "no_environment_actions": true,
+  "code_sha256": {
+    "scripts/preflight_native_pullback.py": "d73a72beb41353583a8c05920f6a98d9e1035c491b14f1b42c46549d9dcb6175",
+    "dacsc/native_action_tape.py": "6a85a11f4538a976326b1d5975e403061b476b2d8aaae3e346d94d13302ba2b2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "ba9d36d4eff7507cf31002e01f2920607a502373aed64c94257345f0001aa721",
+  "frames": 214,
+  "reverse_mode_coordinate_calls": 1284,
+  "gradient_cuts": 6,
+  "task_sha256": {
+    "task0.json": "55eaeae340fb692d4145e67df3f17531727b545cc39b6eb17b399de0553615e5",
+    "task1.json": "a64aa6f3167c7a9a6793d77bf866eeb9b216c2d1b703afad9816bdd882665165",
+    "task2.json": "84cf83af8539c619400a6cf07f201e5ea6eb30521331fae7f47ab452ba62173c",
+    "task3.json": "36b85eb0b5c7e267f219dfd67fd3e0f6b4e602ccbae1f16ede18d1b5168f015e",
+    "task4.json": "4b30c62e02ad626d5fb9ef4d269460d32a07b10463bd999a0dc1315d2a7216a4",
+    "task5.json": "397edf30f347bef2fa5724b7ecaecd391a89d204d07ba096b06947f4066bbe00",
+    "task6.json": "b72e8058112a7472e2b669a7fa42b5756e7adf574a70e80c69b3d1d1124f29d5",
+    "task7.json": "684be30d0d164093ed7400542c7fee8efd6a29f02a8f4b997dd92f9dcee43043",
+    "task8.json": "bc0f2ceb70fb94f44c6eab2317f84544e877f336e5dc8b2d639532d3064bbeeb",
+    "task9.json": "9a77ff50625d59c01f8990c3f10ce80bad56469d7e3efbfc32e0e8805cd8cb2a"
+  },
+  "per_frame_native_primal_and_all_six_cuts_bit_exact": true,
+  "all_worker_parameters_buffers_versions_unchanged": true,
+  "sampler_calls_per_invocation": {
+    "encoder": 2,
+    "prefill": 1,
+    "flow": 10
+  },
+  "scope": "independent saved-provenance/numeric audit,not a second backward execution"
+}

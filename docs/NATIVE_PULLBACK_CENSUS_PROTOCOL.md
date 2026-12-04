@@ -61,8 +61,14 @@ no silent regularizer or eigenvalue floor is added to rescue a result.
 
 For L0/L3/post, two views, XYZ/rotation, diagonal/coherent and ten folds,
 report240 full spectra of Sigma^.5 G Sigma^.5. No adapter or rank is selected.
+Also retain the raw G and Sigma spectra as descriptive baselines; concentration
+of their product must not be attributed entirely to action-specific structure.
 Top10% and15% ranks are predeclared descriptive summaries. Also report trace,
 effective/numerical ranks, eigenvalue gaps and per-fold sample counts.
+Numerical rank uses a float64 congruence-roundoff scale
+eps64*D*max(max_abs_eigenvalue, ||Sigma||2*||G||F). Signed eigenvalues are saved;
+only negatives within this bound contribute zero to descriptive energy sums.
+No positive eigenvalue floor or model regularizer is introduced.
 
 Transport a top subspace to the original feature coordinates with
 B=Sigma^.5 U, then Euclidean QR before cross-fold principal-angle comparison.
@@ -70,6 +76,9 @@ Do not compare independently whitened U matrices directly. Pairwise fold
 cosines are descriptive: fit pools overlap, so the45pairs are not independent
 validation samples. Add held-task raw gradient-energy capture of each fitted
 subspace, with dimension/D as a geometric random-subspace expectation only.
+Retain the training-side capture in the same original-coordinate metric;
+weighted training eigenvalue mass and unweighted held energy are different
+quantities and cannot be subtracted to claim a generalization gap.
 
 Per-frame coherent matrices have rank<=3. A fold therefore has structural
 rank<=min(D,3*training_frames); shrinkage of Sigma does not remove this bound.

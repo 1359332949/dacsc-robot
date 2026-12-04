@@ -16,6 +16,13 @@ REPORTS={
 DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/','docs/data/soh_spatial9_heldout_v1/','docs/data/soh_spatial9_confirmation_v1/','docs/data/soh_spatial9_confirmation_v2/','docs/data/soh_spatial9_confirmation_v3/')
 
 def choose(path,profile,focus='all'):
+ if focus=='native-census':
+  reports=path in ('docs/NATIVE_PULLBACK_CENSUS_PROTOCOL.md','docs/NATIVE_PULLBACK_CENSUS_FINDINGS.md') or (path.startswith('docs/data/native_pullback_v1/') and path.endswith(('.json','.json.gz','.bin.gz','.png')))
+  code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/native_action_tape.py','dacsc/pullback_moments.py',
+   'scripts/measure_native_pullback.py','scripts/preflight_native_pullback.py','scripts/analyze_native_pullback.py','scripts/validate_native_pullback.py',
+   'scripts/audit_smolvla_causal_source.py','scripts/phase3_smolvla_common.py','dacsc/smolvla_causal_probe.py','dacsc/smolvla_v1_hook.py',
+   'tests/test_native_action_tape.py','tests/test_pullback_moments.py')
+  return reports or (profile=='review' and code)
  if focus=='ameb-spec':
   reports=path=='docs/AMEB_SPEC_AUDIT_V1.md' or (path.startswith('docs/data/ameb_spec_audit_v1/') and path.endswith('.json'))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','scripts/audit_ameb_spec.py','scripts/validate_ameb_lw_reference.py','tests/test_ameb_spec_audit.py','dacsc/action_metrics.py','scripts/phase4_soh_subspace.py')
@@ -34,12 +41,13 @@ def choose(path,profile,focus='all'):
  report=report or (path.startswith('docs/data/smolvla_border_probe_v1/') and path.endswith(('.json','.md','.png','.json.gz')))
  report=report or choose(path,'reports','source-audit')
  report=report or choose(path,'reports','ameb-spec')
+ report=report or choose(path,'reports','native-census')
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
  return code or report
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec','native-census'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
  rev=subprocess.check_output(['git','rev-parse',a.ref+'^{commit}'],cwd=ROOT,text=True).strip()
  tree=subprocess.check_output(['git','ls-tree','-rz',rev],cwd=ROOT).split(b'\0');chosen=[]
  for entry in tree:
@@ -59,12 +67,14 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,focus=a.focus,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   latest = ('Start with docs/AMEB_SPEC_AUDIT_V1.md. The pre-model mathematical gate is BLOCKED;tests PASS means the counterexample audit ran correctly,not that AMEB passed. No new model/source-spectrum experiment.\n' if any(r['path']=='docs/AMEB_SPEC_AUDIT_V1.md' for r in records) else '')
+   latest = ('Start with docs/NATIVE_PULLBACK_CENSUS_FINDINGS.md for the214-source-frame native executed-action spectral census;no repair policy or success-rate experiment.\n' if any(r['path']=='docs/NATIVE_PULLBACK_CENSUS_FINDINGS.md' for r in records) else '')
+   latest += ('Read docs/AMEB_SPEC_AUDIT_V1.md. The earlier pre-model mathematical gate is BLOCKED;tests PASS means that counterexample audit ran correctly,not that AMEB passed.\n' if any(r['path']=='docs/AMEB_SPEC_AUDIT_V1.md' for r in records) else '')
    latest += ('Read docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md for source-init0 token dependence, language sensitivity and privileged source-render mediator controls;not task correctness or policy success.\n' if any(r['path']=='docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/SMOLVLA_BORDER_PROBE_FINDINGS.md for the controlled same50 first-frame spatial probe;not a closed-loop success experiment.\n' if any(r['path']=='docs/SMOLVLA_BORDER_PROBE_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/SOH_LIGHTING_SHADOW30_FINDINGS.md for completed native Frozen30 shadow audit;Weber qualifies for later validation,not a new policy success result.\n' if any(r['path']=='docs/SOH_LIGHTING_SHADOW30_FINDINGS.md' for r in records) else '')
    latest += ('Start with docs/SOH_COMPETENCE_AUDIT_FINDINGS.md for the read-only optical gate audit: first-frame counts pass, full-trajectory Lighting safety remains untested.\n' if any(r['path']=='docs/SOH_COMPETENCE_AUDIT_FINDINGS.md' for r in records) else ('Start with docs/PRISM_STAGE1_FINDINGS.md for the completed forward-only negative probe; docs/PRISM_STAGE1_PROTOCOL.md records scope and literature boundaries.\n' if any(r['path']=='docs/PRISM_STAGE1_FINDINGS.md' for r in records) else ''))
    guide=('This focused bundle covers literal AMEB mathematical counterexamples and historical-source attribution only. It contains no new covariance/native-action G,adapter or policy result.\n' if a.focus=='ameb-spec' else ('This focused bundle covers source-init0 token dependence, text sensitivity and privileged known-style oracle controls only. No task-correctness labels or new policy-success claim.\n' if a.focus=='source-audit' else 'For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\n'))
+   if a.focus=='native-census':guide='Source-only descriptive measurement:214frames,three cuts,two views,two physical command components,two aggregation definitions,ten task-LOTO folds. No trained adapter or Blind/Dev evaluation.\n'
    z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFocus: {a.focus}\n{latest}{guide}Use BUNDLE_MANIFEST.json for exact included files. Model weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
