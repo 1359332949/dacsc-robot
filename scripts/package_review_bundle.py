@@ -44,7 +44,8 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFor Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle. Use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
+   latest = ('Start with docs/PRISM_STAGE1_FINDINGS.md for the completed forward-only negative probe; docs/PRISM_STAGE1_PROTOCOL.md records scope and literature boundaries.\n' if any(r['path']=='docs/PRISM_STAGE1_FINDINGS.md' for r in records) else '')
+   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\n{latest}For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle. Use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
  with zipfile.ZipFile(tmp) as z:
