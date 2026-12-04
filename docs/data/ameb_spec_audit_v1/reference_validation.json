@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "source_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.5.2/sklearn/covariance/_shrunk_covariance.py",
+  "source_sha256": "8761274e4a37497ace142d52885752500e078045301c977f6a60d6d82c2e954a",
+  "reference_release": "1.5.2",
+  "rows": [
+    {
+      "case": "original",
+      "our_shrinkage": 0.06840423429416319,
+      "reference_shrinkage": 0.06840423429416323,
+      "covariance_max_abs_error": 1.7763568394002505e-15
+    },
+    {
+      "case": "orthogonal",
+      "our_shrinkage": 0.06840423429416317,
+      "reference_shrinkage": 0.06840423429416319,
+      "covariance_max_abs_error": 2.220446049250313e-16
+    },
+    {
+      "case": "nonorthogonal",
+      "our_shrinkage": 0.038704097204126875,
+      "reference_shrinkage": 0.038704097204126875,
+      "covariance_max_abs_error": 0.0
+    }
+  ],
+  "scope": "upstream scalar shrinkage function only;no model data;no dependency installed"
+}

@@ -1,0 +1,174 @@
+{
+  "schema": "ameb_spec_gate_v1",
+  "gate": "BLOCKED",
+  "implementation_validation": "PASS",
+  "checks": {
+    "known_gaussian_posterior": {
+      "claim_holds": true,
+      "details": {
+        "a": 0.5,
+        "noise_variance": 0.2,
+        "analytic_gain": 1.1111111111111112,
+        "empirical_regression_gain": 1.1119849365907737
+      }
+    },
+    "literal_clean_exact_identity": {
+      "claim_holds": false,
+      "details": {
+        "pi": 1,
+        "a": 1,
+        "b": 0,
+        "excess": 0,
+        "noise_variance": 0.0625,
+        "gain": 0.9411764705882353,
+        "relative_feature_drift": 0.05882352941176472
+      }
+    },
+    "variance_uniquely_identifies_attenuation_noise": {
+      "claim_holds": false,
+      "details": {
+        "observed_variance": 0.5,
+        "admissible": [
+          {
+            "a": 0.6614378277661477,
+            "v": 0.0625,
+            "observed_variance": 0.5,
+            "posterior_gain": 1.3228756555322954
+          },
+          {
+            "a": 0.5,
+            "v": 0.25,
+            "observed_variance": 0.5,
+            "posterior_gain": 1.0
+          }
+        ]
+      }
+    },
+    "literal_noise_floor_preserves_moment_equation": {
+      "claim_holds": false,
+      "details": {
+        "measured_variance": 0.5,
+        "estimated_a_squared": 0.5000000000000001,
+        "estimated_noise": 0.0625,
+        "predicted_variance": 0.5625000000000001
+      }
+    },
+    "exact_covariant_metric_spectrum_invariance": {
+      "claim_holds": true,
+      "details": {
+        "relative_max_error": 6.402059733452263e-15
+      }
+    },
+    "refitted_LedoitWolf_general_affine_spectrum_invariance": {
+      "claim_holds": false,
+      "details": {
+        "relative_spectrum_error": 1.0015199107975126,
+        "original_shrinkage": 0.05081298500057494
+      }
+    },
+    "LedoitWolf_orthogonal_spectrum_invariance": {
+      "claim_holds": true,
+      "details": {
+        "relative_spectrum_error": 1.437383929775085e-15
+      }
+    },
+    "LedoitWolf_whitens_empirical_covariance_exactly": {
+      "claim_holds": false,
+      "details": {
+        "empirical_whitened_covariance_eigenvalues": [
+          0.15579155630020017,
+          0.33998717192567324,
+          0.5268521427880627,
+          0.7406849144728466,
+          0.9491038406470131,
+          0.9701757680110273,
+          1.017142752826456,
+          1.0427546822910898
+        ],
+        "spectral_error_from_identity": 0.8442084436997995,
+        "fitted_covariance_whitened_error": 1.2061309126777903e-14
+      }
+    },
+    "median_normalization_finite_for_low_rank_metric": {
+      "claim_holds": false,
+      "details": {
+        "eigenvalues": [
+          10.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "median": 0.0,
+        "nonfinite_pi_count": 6
+      }
+    },
+    "seven_outputs_force_low_rank_channel_metric": {
+      "claim_holds": false,
+      "details": {
+        "outputs": 7,
+        "tokens": 8,
+        "channels": 8,
+        "channel_metric_rank": 8,
+        "full_spatial_pullback_rank": 1
+      }
+    },
+    "local_zero_gradient_is_global_action_nullspace": {
+      "claim_holds": false,
+      "details": {
+        "function": "f(x)=x^2",
+        "source_point": 0,
+        "source_derivative": 0,
+        "finite_intervention": 1,
+        "action_change": 1
+      }
+    },
+    "gain_at_most_two_without_epsilon0_constraint": {
+      "claim_holds": false,
+      "details": {
+        "pi": 0,
+        "epsilon0": 0.01,
+        "epsilon_min": 0.0625,
+        "a": 0.1,
+        "gain": 4.999999999999999,
+        "required_condition": "all effective noise variances >=1/16"
+      }
+    },
+    "every_attenuation_below_one_amplifies_action_directions": {
+      "claim_holds": false,
+      "details": {
+        "a": [
+          0.01,
+          0.99
+        ],
+        "noise_variance": 0.0625,
+        "gain": [
+          0.1597444089456869,
+          0.9495492039132937
+        ]
+      }
+    },
+    "passive_optics_implies_hidden_feature_attenuation": {
+      "claim_holds": false,
+      "details": {
+        "encoder": "sigmoid(20*(pixel-.5))",
+        "image_gain": 0.6,
+        "hidden_std_ratio": 679.7952297395038
+      }
+    }
+  },
+  "claim_count": 14,
+  "supported_claims": 3,
+  "counterexample_count": 11,
+  "scope": "fixed CPU mathematical constructions only;not VLA experiments;no source/Dev/Blind access;no model or hyperparameter change",
+  "versions": {
+    "python": "3.10.12",
+    "numpy": "1.26.4"
+  },
+  "covariance_implementation": "dense NumPy Ledoit-Wolf formula in this script",
+  "seed": 20261204,
+  "script_sha256": "e50294ba8dbf2c14b7e63bfa97acd9affd0588f7b8a099689d159ac99b4e992d"
+}

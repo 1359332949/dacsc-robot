@@ -1,0 +1,54 @@
+{
+  "raw_basis": {
+    "sha256": "9cbe6e7474baeebd949ff9ab7f1608c97333f675ba6198c1bd8edb432efa95a9",
+    "arrays": {
+      "eigenvalues": {
+        "shape": [
+          768
+        ],
+        "dtype": "float32"
+      },
+      "v_basis": {
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "float32"
+      },
+      "u_geo": {
+        "shape": [
+          768,
+          256
+        ],
+        "dtype": "float32"
+      }
+    },
+    "historical_proxy_top10pct_energy": 0.48312970995903015
+  },
+  "normalized_basis": {
+    "sha256": "b6293f896d4931910e27dd9ae6b4a48db344e34759873da10eba69a23c19ce48",
+    "arrays": {
+      "eigenvalues": {
+        "shape": [
+          768
+        ],
+        "dtype": "float32"
+      },
+      "v_basis": {
+        "shape": [
+          768,
+          768
+        ],
+        "dtype": "float32"
+      },
+      "u_geo": {
+        "shape": [
+          768,
+          256
+        ],
+        "dtype": "float32"
+      }
+    },
+    "historical_proxy_top10pct_energy": 0.4815813899040222
+  }
+}
