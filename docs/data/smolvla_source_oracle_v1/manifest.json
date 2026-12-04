@@ -1,0 +1,79 @@
+{
+  "schema": "source_oracle_v1",
+  "source_commit": "973bcf3aff8f039745a6d2bbcc32fa68a5c99f17",
+  "code_sha256": {
+    "scripts/audit_smolvla_source_oracle.py": "136a9dca41f5691a5139f6d84c9b1928ea2e70f8b21a4f7337f08a15eedd703e",
+    "dacsc/smolvla_oracle_probe.py": "aa31864598d0c089487a8f4959b5f4cbe6ef0986f710ec08d38d89bb65bafaef",
+    "scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a",
+    "dacsc/smolvla_causal_probe.py": "2edc9ee2820884a69ad843938e0b09b7bc34b8a2721bf27f24327be2106c6c48",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "tests/test_smolvla_oracle_probe.py": "6e6a5dad36ac88291e490e1294839bb6c677d8bd04984b7b36d065843554b0ab"
+  },
+  "parent_manifest_sha256": "a63e71f09eeb15ee4d15779c83d4528bf8ca888cee373de72653da6820860dfe",
+  "source_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "assets": {
+    "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png": "5c51ba4522a2306d76472fd73340465098f9c63424bf7fc1166cb3083b611caf",
+    "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/Bricks02_COL_VAR2_6K.png": "272dbce09cf3dc618314d0f3dd896ec3b321dcb606e1f55b1b61394ced70d884"
+  },
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "init_index": 0,
+  "protocol": {
+    "scope": "same ten source initial physical states;known render-only style interventions;not Dev50,Blind or unseen-style proof",
+    "styles": {
+      "table": "table surface/legs textures only",
+      "scene": "table plus floor/wall textures"
+    },
+    "style_detail": "official image RGB resized into existing native texture allocation;UV/material/light/camera unchanged;not full official scene XML recreation",
+    "masks": "MuJoCo GEOM ids;foreground=all non-arena geometry,including robot/objects/fixtures;not target-specific;majority>=0.5",
+    "changed_pixel_map": "descriptive only;not semantic foreground",
+    "arms": [
+      "Shift",
+      "post_full",
+      "L0_full",
+      "L3_full",
+      "post_bg_swap",
+      "L0_bg_swap",
+      "L3_bg_swap",
+      "post_random_swap",
+      "L0_random_swap",
+      "L3_random_swap",
+      "post_fg_swap",
+      "post_bg_drop",
+      "post_random_drop",
+      "post_wrong_task_full"
+    ],
+    "random": "same per-view selected-token count;private generator seed20261204+task*17+view;source-derived masks only",
+    "positive": "all same-state full replacements must reproduce clean first10 actions bit exactly",
+    "oracle_interpretation": "privileged mediation controls,not deployable adaptation;negative partial hybrid does not disprove all routers",
+    "noise": "private CPU seed0;same cloned z0 for every arm;native BF16 H50/E1/Euler10;no post-reset environment step",
+    "sequence": "capture all source clean features first;wrong-task donor=(task+1)%10;no outcome-dependent selection"
+  },
+  "technical_revision": {
+    "parent_manifest_sha256": "fcc9de8c2386fd2bd007b3fef7746dc7bd2ae72d0422a53c4c7c750dd5d6bb73",
+    "prior_revision": {
+      "parent_manifest_sha256": "96037412ade349c0be73eb51a709061a61293651bbb2960eb98529f7d5ebfd82",
+      "prior_revision": {
+        "parent_manifest_sha256": "983fc413071f87f003478119f42ebdb14ad58ef43bfd705eefaac801df1bf5c6",
+        "reason": "reset sensor RGB cache versus current renderer;force refresh at unchanged physical state",
+        "investigation_sha256": "6a13ead1e726eb4bc7b550f9c461f7c754893c63dd19b56da9b2049f14dae7c5",
+        "completed_oracle_pairs_before_fix": 0
+      },
+      "reason": "live MuJoCo exposes tex_data RGB buffer,not legacy tex_rgb;no method change",
+      "completed_oracle_pairs_before_fix": 0
+    },
+    "reason": "robosuite upload passes wrapper;native API requires underlying MuJoCo model;renderer-only preflight passed",
+    "renderer_preflight_sha256": "86cb231afd56c5ef5283e13255974b4fc38fb7c3900a766d1d44d458883df739",
+    "completed_oracle_pairs_before_fix": 0
+  }
+}

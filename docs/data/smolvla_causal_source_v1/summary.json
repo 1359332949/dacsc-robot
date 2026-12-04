@@ -1,0 +1,3027 @@
+{
+  "schema": "source_causal_v1",
+  "scope": "source10 init0 cached first frames;internal key-deletion dependence,not task correctness",
+  "association": {
+    "action": {
+      "xyz": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.26730998168498166,
+          "task_bootstrap95": [
+            0.20247315705128205,
+            0.3242035256410256
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.44375,
+          "task_bootstrap95": [
+            0.38125,
+            0.5125
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "rotation": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.2668040293040293,
+          "task_bootstrap95": [
+            0.19822470238095236,
+            0.3267888621794871
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.39375,
+          "task_bootstrap95": [
+            0.3375,
+            0.45
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "action7": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.280279304029304,
+          "task_bootstrap95": [
+            0.21483619505494506,
+            0.33943761446886445
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.45625,
+          "task_bootstrap95": [
+            0.3875,
+            0.525
+          ]
+        },
+        "undefined_spearman_views": 0
+      }
+    },
+    "language": {
+      "xyz": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.1505242673992674,
+          "task_bootstrap95": [
+            0.08584844322344325,
+            0.21253205128205127
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.2625,
+          "task_bootstrap95": [
+            0.2125,
+            0.3125
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "rotation": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.10608974358974359,
+          "task_bootstrap95": [
+            0.052668440934065926,
+            0.1689468864468864
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.2375,
+          "task_bootstrap95": [
+            0.20609375000000013,
+            0.28125
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "action7": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.16016025641025639,
+          "task_bootstrap95": [
+            0.09383253205128204,
+            0.22586326694139197
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.26875,
+          "task_bootstrap95": [
+            0.225,
+            0.3125
+          ]
+        },
+        "undefined_spearman_views": 0
+      }
+    },
+    "intersection": {
+      "xyz": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.23949862637362634,
+          "task_bootstrap95": [
+            0.17163238324175825,
+            0.30359375
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.3625,
+          "task_bootstrap95": [
+            0.30625,
+            0.41875
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "rotation": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.2191712454212454,
+          "task_bootstrap95": [
+            0.1661448031135531,
+            0.27004412774725267
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.3375,
+          "task_bootstrap95": [
+            0.29375,
+            0.38125
+          ]
+        },
+        "undefined_spearman_views": 0
+      },
+      "action7": {
+        "spearman": {
+          "n_tasks": 10,
+          "mean": 0.2524587912087912,
+          "task_bootstrap95": [
+            0.18141861263736261,
+            0.3222220695970695
+          ]
+        },
+        "top8_overlap": {
+          "n_tasks": 10,
+          "mean": 0.375,
+          "task_bootstrap95": [
+            0.31875,
+            0.43125
+          ]
+        },
+        "undefined_spearman_views": 0
+      }
+    }
+  },
+  "layer_analysis_exploratory": {
+    "action": [
+      {
+        "layer": 1,
+        "n_tasks": 10,
+        "mean": 0.16209020146520142,
+        "task_bootstrap95": [
+          0.08067857142857142,
+          0.23723477564102566
+        ]
+      },
+      {
+        "layer": 2,
+        "n_tasks": 10,
+        "mean": -0.025787545787545784,
+        "task_bootstrap95": [
+          -0.06760513965201465,
+          0.019830586080586046
+        ]
+      },
+      {
+        "layer": 3,
+        "n_tasks": 10,
+        "mean": 0.13738324175824174,
+        "task_bootstrap95": [
+          0.09349959935897433,
+          0.18048763736263732
+        ]
+      },
+      {
+        "layer": 4,
+        "n_tasks": 10,
+        "mean": 0.13047847985347985,
+        "task_bootstrap95": [
+          0.06814331501831501,
+          0.18628233745421244
+        ]
+      },
+      {
+        "layer": 5,
+        "n_tasks": 10,
+        "mean": 0.13594093406593405,
+        "task_bootstrap95": [
+          0.07888461538461537,
+          0.18759443681318677
+        ]
+      },
+      {
+        "layer": 6,
+        "n_tasks": 10,
+        "mean": 0.1300663919413919,
+        "task_bootstrap95": [
+          0.06164165521978022,
+          0.19242868589743584
+        ]
+      },
+      {
+        "layer": 7,
+        "n_tasks": 10,
+        "mean": 0.13373397435897436,
+        "task_bootstrap95": [
+          0.0775445856227106,
+          0.18385313644688642
+        ]
+      },
+      {
+        "layer": 8,
+        "n_tasks": 10,
+        "mean": 0.11204899267399264,
+        "task_bootstrap95": [
+          0.05921617445054944,
+          0.16393881639194133
+        ]
+      },
+      {
+        "layer": 9,
+        "n_tasks": 10,
+        "mean": 0.15010302197802197,
+        "task_bootstrap95": [
+          0.11129538690476189,
+          0.190428228021978
+        ]
+      },
+      {
+        "layer": 10,
+        "n_tasks": 10,
+        "mean": 0.2005975274725275,
+        "task_bootstrap95": [
+          0.12891157280219775,
+          0.2658684752747252
+        ]
+      },
+      {
+        "layer": 11,
+        "n_tasks": 10,
+        "mean": 0.18768543956043954,
+        "task_bootstrap95": [
+          0.12006387362637364,
+          0.24237179487179486
+        ]
+      },
+      {
+        "layer": 12,
+        "n_tasks": 10,
+        "mean": 0.12417582417582418,
+        "task_bootstrap95": [
+          0.07139417353479852,
+          0.1762255036630036
+        ]
+      },
+      {
+        "layer": 13,
+        "n_tasks": 10,
+        "mean": 0.17420558608058606,
+        "task_bootstrap95": [
+          0.10908304716117216,
+          0.23286515567765562
+        ]
+      },
+      {
+        "layer": 14,
+        "n_tasks": 10,
+        "mean": 0.1323282967032967,
+        "task_bootstrap95": [
+          0.07818183379120879,
+          0.1840113896520146
+        ]
+      },
+      {
+        "layer": 15,
+        "n_tasks": 10,
+        "mean": 0.18658882783882783,
+        "task_bootstrap95": [
+          0.10856891025641023,
+          0.2581771405677655
+        ]
+      },
+      {
+        "layer": 16,
+        "n_tasks": 10,
+        "mean": 0.02563186813186813,
+        "task_bootstrap95": [
+          -0.029363553113553115,
+          0.08164652014652013
+        ]
+      },
+      {
+        "layer": 17,
+        "n_tasks": 10,
+        "mean": 0.18199175824175823,
+        "task_bootstrap95": [
+          0.1037498282967033,
+          0.2578544528388278
+        ]
+      },
+      {
+        "layer": 18,
+        "n_tasks": 10,
+        "mean": 0.10239468864468863,
+        "task_bootstrap95": [
+          0.03629080815018316,
+          0.16614262820512818
+        ]
+      },
+      {
+        "layer": 19,
+        "n_tasks": 10,
+        "mean": 0.1304326923076923,
+        "task_bootstrap95": [
+          0.0640161401098901,
+          0.19880093864468856
+        ]
+      },
+      {
+        "layer": 20,
+        "n_tasks": 10,
+        "mean": 0.10509844322344322,
+        "task_bootstrap95": [
+          0.059399839743589734,
+          0.15088827838827837
+        ]
+      },
+      {
+        "layer": 21,
+        "n_tasks": 10,
+        "mean": 0.15423763736263735,
+        "task_bootstrap95": [
+          0.10654704670329669,
+          0.2010666208791208
+        ]
+      },
+      {
+        "layer": 22,
+        "n_tasks": 10,
+        "mean": 0.07278388278388279,
+        "task_bootstrap95": [
+          0.03169688644688644,
+          0.11323374542124541
+        ]
+      },
+      {
+        "layer": 23,
+        "n_tasks": 10,
+        "mean": 0.1859340659340659,
+        "task_bootstrap95": [
+          0.11986017628205124,
+          0.2530909455128205
+        ]
+      },
+      {
+        "layer": 24,
+        "n_tasks": 10,
+        "mean": 0.09738324175824176,
+        "task_bootstrap95": [
+          0.027974015567765576,
+          0.1628800366300366
+        ]
+      },
+      {
+        "layer": 25,
+        "n_tasks": 10,
+        "mean": 0.1585691391941392,
+        "task_bootstrap95": [
+          0.08563083791208789,
+          0.22553205128205125
+        ]
+      },
+      {
+        "layer": 26,
+        "n_tasks": 10,
+        "mean": 0.1567399267399267,
+        "task_bootstrap95": [
+          0.1060314789377289,
+          0.20674942765567764
+        ]
+      },
+      {
+        "layer": 27,
+        "n_tasks": 10,
+        "mean": 0.15050824175824176,
+        "task_bootstrap95": [
+          0.0813150183150183,
+          0.2213055746336995
+        ]
+      },
+      {
+        "layer": 28,
+        "n_tasks": 10,
+        "mean": 0.18213598901098896,
+        "task_bootstrap95": [
+          0.10903285256410256,
+          0.24718440934065933
+        ]
+      },
+      {
+        "layer": 29,
+        "n_tasks": 10,
+        "mean": 0.16548534798534797,
+        "task_bootstrap95": [
+          0.1306642628205128,
+          0.2029194139194139
+        ]
+      },
+      {
+        "layer": 30,
+        "n_tasks": 10,
+        "mean": 0.08061126373626372,
+        "task_bootstrap95": [
+          0.012975904304029298,
+          0.13952844551282048
+        ]
+      },
+      {
+        "layer": 31,
+        "n_tasks": 10,
+        "mean": 0.14616529304029302,
+        "task_bootstrap95": [
+          0.0758163347069597,
+          0.22701522435897428
+        ]
+      },
+      {
+        "layer": 32,
+        "n_tasks": 10,
+        "mean": 0.1423695054945055,
+        "task_bootstrap95": [
+          0.07375085851648353,
+          0.20620999313186805
+        ]
+      }
+    ],
+    "language": [
+      {
+        "layer": 1,
+        "n_tasks": 10,
+        "mean": 0.11653617216117214,
+        "task_bootstrap95": [
+          0.0670924336080586,
+          0.16786899038461536
+        ]
+      },
+      {
+        "layer": 2,
+        "n_tasks": 10,
+        "mean": 0.09413003663003662,
+        "task_bootstrap95": [
+          0.045727048992674,
+          0.14592565247252745
+        ]
+      },
+      {
+        "layer": 3,
+        "n_tasks": 10,
+        "mean": 0.10108974358974358,
+        "task_bootstrap95": [
+          0.04259769917582417,
+          0.1555467605311355
+        ]
+      },
+      {
+        "layer": 4,
+        "n_tasks": 10,
+        "mean": 0.08539377289377288,
+        "task_bootstrap95": [
+          0.024992387820512815,
+          0.1421222527472527
+        ]
+      },
+      {
+        "layer": 5,
+        "n_tasks": 10,
+        "mean": 0.0779418498168498,
+        "task_bootstrap95": [
+          0.012590430402930397,
+          0.14119505494505497
+        ]
+      },
+      {
+        "layer": 6,
+        "n_tasks": 10,
+        "mean": 0.107779304029304,
+        "task_bootstrap95": [
+          0.04456444597069596,
+          0.1668000801282051
+        ]
+      },
+      {
+        "layer": 7,
+        "n_tasks": 10,
+        "mean": 0.08318452380952379,
+        "task_bootstrap95": [
+          0.017909798534798533,
+          0.14721394230769227
+        ]
+      },
+      {
+        "layer": 8,
+        "n_tasks": 10,
+        "mean": 0.10172619047619047,
+        "task_bootstrap95": [
+          0.039072802197802195,
+          0.16097825091575088
+        ]
+      },
+      {
+        "layer": 9,
+        "n_tasks": 10,
+        "mean": 0.0939308608058608,
+        "task_bootstrap95": [
+          0.036674565018315015,
+          0.14777100503662996
+        ]
+      },
+      {
+        "layer": 10,
+        "n_tasks": 10,
+        "mean": 0.06124542124542125,
+        "task_bootstrap95": [
+          0.0006154990842490812,
+          0.12792874313186806
+        ]
+      },
+      {
+        "layer": 11,
+        "n_tasks": 10,
+        "mean": 0.11369963369963369,
+        "task_bootstrap95": [
+          0.06934752747252745,
+          0.15889251373626367
+        ]
+      },
+      {
+        "layer": 12,
+        "n_tasks": 10,
+        "mean": 0.09300595238095237,
+        "task_bootstrap95": [
+          0.02831078296703296,
+          0.15498242902930398
+        ]
+      },
+      {
+        "layer": 13,
+        "n_tasks": 10,
+        "mean": 0.11366529304029302,
+        "task_bootstrap95": [
+          0.04372991071428571,
+          0.17962087912087912
+        ]
+      },
+      {
+        "layer": 14,
+        "n_tasks": 10,
+        "mean": 0.13707188644688642,
+        "task_bootstrap95": [
+          0.07276785714285713,
+          0.19795953525641022
+        ]
+      },
+      {
+        "layer": 15,
+        "n_tasks": 10,
+        "mean": 0.1211263736263736,
+        "task_bootstrap95": [
+          0.0593193108974359,
+          0.17220043498168497
+        ]
+      },
+      {
+        "layer": 16,
+        "n_tasks": 10,
+        "mean": 0.12383470695970696,
+        "task_bootstrap95": [
+          0.06508854166666667,
+          0.1854379578754578
+        ]
+      },
+      {
+        "layer": 17,
+        "n_tasks": 10,
+        "mean": 0.14819597069597065,
+        "task_bootstrap95": [
+          0.09413610347985348,
+          0.20388713369963363
+        ]
+      },
+      {
+        "layer": 18,
+        "n_tasks": 10,
+        "mean": 0.11534569597069595,
+        "task_bootstrap95": [
+          0.058829784798534804,
+          0.16670570054945055
+        ]
+      },
+      {
+        "layer": 19,
+        "n_tasks": 10,
+        "mean": 0.1567925824175824,
+        "task_bootstrap95": [
+          0.10050200320512818,
+          0.20677701465201462
+        ]
+      },
+      {
+        "layer": 20,
+        "n_tasks": 10,
+        "mean": 0.1339903846153846,
+        "task_bootstrap95": [
+          0.0765701694139194,
+          0.1953343063186813
+        ]
+      },
+      {
+        "layer": 21,
+        "n_tasks": 10,
+        "mean": 0.0921863553113553,
+        "task_bootstrap95": [
+          0.028486549908424908,
+          0.14827455357142855
+        ]
+      },
+      {
+        "layer": 22,
+        "n_tasks": 10,
+        "mean": 0.12338369963369962,
+        "task_bootstrap95": [
+          0.056762820512820514,
+          0.18731971153846153
+        ]
+      },
+      {
+        "layer": 23,
+        "n_tasks": 10,
+        "mean": 0.10836538461538461,
+        "task_bootstrap95": [
+          0.062467777014652004,
+          0.1573222298534798
+        ]
+      },
+      {
+        "layer": 24,
+        "n_tasks": 10,
+        "mean": 0.10900183150183149,
+        "task_bootstrap95": [
+          0.055226705586080595,
+          0.16245638736263732
+        ]
+      },
+      {
+        "layer": 25,
+        "n_tasks": 10,
+        "mean": 0.13968864468864467,
+        "task_bootstrap95": [
+          0.08812625915750916,
+          0.18691592261904752
+        ]
+      },
+      {
+        "layer": 26,
+        "n_tasks": 10,
+        "mean": 0.14514423076923072,
+        "task_bootstrap95": [
+          0.07969528388278387,
+          0.2082845123626373
+        ]
+      },
+      {
+        "layer": 27,
+        "n_tasks": 10,
+        "mean": 0.1441620879120879,
+        "task_bootstrap95": [
+          0.09228869047619045,
+          0.193174336080586
+        ]
+      },
+      {
+        "layer": 28,
+        "n_tasks": 10,
+        "mean": 0.12604853479853478,
+        "task_bootstrap95": [
+          0.07934403617216115,
+          0.17361034798534797
+        ]
+      },
+      {
+        "layer": 29,
+        "n_tasks": 10,
+        "mean": 0.12226190476190475,
+        "task_bootstrap95": [
+          0.06357692307692307,
+          0.1802586996336996
+        ]
+      },
+      {
+        "layer": 30,
+        "n_tasks": 10,
+        "mean": 0.1698763736263736,
+        "task_bootstrap95": [
+          0.11448706501831502,
+          0.22187145146520143
+        ]
+      },
+      {
+        "layer": 31,
+        "n_tasks": 10,
+        "mean": 0.17899496336996337,
+        "task_bootstrap95": [
+          0.10263221153846154,
+          0.24031604853479854
+        ]
+      },
+      {
+        "layer": 32,
+        "n_tasks": 10,
+        "mean": 0.16788461538461535,
+        "task_bootstrap95": [
+          0.10031581959706959,
+          0.22987202380952385
+        ]
+      }
+    ]
+  },
+  "language": {
+    "erased": {
+      "xyz": {
+        "n_tasks": 10,
+        "mean": 0.15663469946011901,
+        "task_bootstrap95": [
+          0.10361428624950349,
+          0.20897987011820077
+        ]
+      },
+      "rotation": {
+        "n_tasks": 10,
+        "mean": 0.01622689957730472,
+        "task_bootstrap95": [
+          0.011522009460022674,
+          0.021526525836670772
+        ]
+      },
+      "action7": {
+        "n_tasks": 10,
+        "mean": 0.158399679325521,
+        "task_bootstrap95": [
+          0.10629965710919351,
+          0.2102006455650553
+        ]
+      },
+      "unchanged_first_action_count": 0
+    },
+    "replaced": {
+      "xyz": {
+        "n_tasks": 10,
+        "mean": 0.059470996260643005,
+        "task_bootstrap95": [
+          0.04981149515137076,
+          0.06934240879490972
+        ]
+      },
+      "rotation": {
+        "n_tasks": 10,
+        "mean": 0.008785233041271568,
+        "task_bootstrap95": [
+          0.006381440968252718,
+          0.011532762355636805
+        ]
+      },
+      "action7": {
+        "n_tasks": 10,
+        "mean": 0.06060340255498886,
+        "task_bootstrap95": [
+          0.05130332631058991,
+          0.07007145184092223
+        ]
+      },
+      "unchanged_first_action_count": 0
+    }
+  },
+  "concentration": {
+    "action": {
+      "argmax_token_histogram": {
+        "63": 20
+      },
+      "mean_top1_within_view_mass": 0.04550897139975643,
+      "boundary_argmax_count": 20,
+      "views": 20
+    },
+    "language": {
+      "argmax_token_histogram": {
+        "63": 20
+      },
+      "mean_top1_within_view_mass": 0.12066898328932033,
+      "boundary_argmax_count": 20,
+      "views": 20
+    },
+    "intersection": {
+      "argmax_token_histogram": {
+        "63": 20
+      },
+      "mean_top1_within_view_mass": 0.281993399636655,
+      "boundary_argmax_count": 20,
+      "views": 20
+    },
+    "deletion_xyz": {
+      "argmax_token_histogram": {
+        "1": 5,
+        "63": 8,
+        "57": 1,
+        "47": 1,
+        "25": 1,
+        "36": 1,
+        "38": 1,
+        "44": 1,
+        "43": 1
+      }
+    }
+  },
+  "top8_chance_overlap": 0.125,
+  "view_results": [
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.1855311355311355,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03970629993132412
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.41428571428571426,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03970629993132412
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.1964285714285714,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03970629993132412
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.1152014652014652,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.09989807892610308
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.12394688644688644,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.09989807892610308
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.11364468864468863,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.09989807892610308
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.20897435897435895,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2175399883261902
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.357051282051282,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2175399883261902
+    },
+    {
+      "task": 0,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.21268315018315015,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2175399883261902
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.3507783882783882,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04967839364394349
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.10819597069597069,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04967839364394349
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.35462454212454214,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04967839364394349
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.24258241758241753,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.1007152867674136
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.03273809523809523,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.1007152867674136
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.24798534798534794,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.1007152867674136
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.28131868131868126,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.2593164140670109
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.05306776556776556,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.2593164140670109
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.2863095238095238,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.2593164140670109
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.1603021978021978,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03931252147859148
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.46021062271062263,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03931252147859148
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.1720238095238095,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03931252147859148
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.20778388278388277,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11237185713911618
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.09848901098901097,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11237185713911618
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.2054029304029304,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11237185713911618
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.20187728937728935,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.24133008306363612
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.3355311355311355,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.24133008306363612
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.2079212454212454,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.24133008306363612
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": -0.002518315018315018,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.04856775018231353
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.35741758241758237,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04856775018231353
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.009981684981684981,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.04856775018231353
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": -0.07170329670329668,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.10684782465918308
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.19377289377289378,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.10684782465918308
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": -0.0619047619047619,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.10684782465918308
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": -0.027884615384615383,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.2679990145787534
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.309065934065934,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.2679990145787534
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": -0.016712454212454212,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 57,
+      "top1_mass": 0.2679990145787534
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.2714285714285714,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.042998311412820706
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.20050366300366299,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 29,
+      "top1_mass": 0.042998311412820706
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.27499999999999997,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.042998311412820706
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.15155677655677655,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.12893236563547805
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": -0.09743589743589744,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 29,
+      "top1_mass": 0.12893236563547805
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.14331501831501828,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.12893236563547805
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.3051282051282051,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.28808439417890763
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.05489926739926739,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 29,
+      "top1_mass": 0.28808439417890763
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.3013736263736263,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.28808439417890763
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.29281135531135527,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.05060395627738488
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.30586080586080583,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 45,
+      "top1_mass": 0.05060395627738488
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.2948260073260073,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.05060395627738488
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.10902014652014651,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13321767174226337
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.14775641025641026,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 45,
+      "top1_mass": 0.13321767174226337
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.10929487179487178,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13321767174226337
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.22532051282051277,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.32877624363950175
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.2624542124542124,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 45,
+      "top1_mass": 0.32877624363950175
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.2271978021978022,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.32877624363950175
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.3684523809523809,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04113629198145762
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.3664377289377289,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04113629198145762
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.38305860805860803,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04113629198145762
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.06053113553113553,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11880244726711381
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.08223443223443222,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11880244726711381
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.060622710622710616,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11880244726711381
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.23525641025641023,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2590524357252196
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.29560439560439555,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2590524357252196
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.24056776556776552,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.2590524357252196
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.34432234432234426,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.055086107451816226
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.22793040293040293,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.055086107451816226
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.34798534798534797,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.055086107451816226
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.2852106227106227,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.13747573434649618
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.17028388278388276,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13747573434649618
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.29116300366300363,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.13747573434649618
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.3211080586080586,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.35429530026259143
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.20485347985347982,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.35429530026259143
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.32651098901098896,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 47,
+      "top1_mass": 0.35429530026259143
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.4608974358974358,
+      "top8_overlap": 0.625,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.038811382695585865
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.3215201465201465,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.038811382695585865
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.47454212454212447,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.038811382695585865
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.22463369963369964,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11129846073963956
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.4513736263736263,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11129846073963956
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.27687728937728934,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11129846073963956
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.431043956043956,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.23542556343067889
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.45109890109890105,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.23542556343067889
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.4713369963369963,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.23542556343067889
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.30288461538461536,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.04774630721953983
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.23424908424908422,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 30,
+      "top1_mass": 0.04774630721953983
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.3495421245421245,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.04774630721953983
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.17211538461538461,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.11113136004569121
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.178021978021978,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 30,
+      "top1_mass": 0.11113136004569121
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.21927655677655675,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.11113136004569121
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.27399267399267396,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.2713074695061591
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.17426739926739926,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 30,
+      "top1_mass": 0.2713074695061591
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.3220238095238095,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 25,
+      "top1_mass": 0.2713074695061591
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.19478021978021975,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04030919064600825
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.39487179487179486,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04030919064600825
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.1989468864468864,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04030919064600825
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.08337912087912086,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.1280250452647967
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.11286630036630035,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.1280250452647967
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.08557692307692306,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.1280250452647967
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.17925824175824173,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.27374877327004954
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.28081501831501826,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.27374877327004954
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.18086080586080583,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.27374877327004954
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.38379120879120876,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.04908052810756366
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.09995421245421245,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04908052810756366
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.403525641025641,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.04908052810756366
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.5009157509157508,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.11124777522156767
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.001877289377289377,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11124777522156767
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.5140567765567765,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.11124777522156767
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.47706043956043953,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.2760486456156448
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.03740842490842491,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.2760486456156448
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.4950549450549451,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 36,
+      "top1_mass": 0.2760486456156448
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.2358974358974359,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.040587507742453025
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.39166666666666666,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 24,
+      "top1_mass": 0.040587507742453025
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.24432234432234431,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.040587507742453025
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": -0.230540293040293,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11458433866563077
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.12797619047619047,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 24,
+      "top1_mass": 0.11458433866563077
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": -0.21808608058608053,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.11458433866563077
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": -0.016254578754578752,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.24967590560945843
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.3495421245421245,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 24,
+      "top1_mass": 0.24967590560945843
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": -0.003937728937728938,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.24967590560945843
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.1586996336996337,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.0517431316739593
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.07742673992673992,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.0517431316739593
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.15673076923076923,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.0517431316739593
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.1301282051282051,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.12712343959795203
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.03768315018315018,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.12712343959795203
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.1296245421245421,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.12712343959795203
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.14358974358974358,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.3218983436125756
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.055448717948717946,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.3218983436125756
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.14253663003663003,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 38,
+      "top1_mass": 0.3218983436125756
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.5441849816849816,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04292084159418605
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.22875457875457875,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.04292084159418605
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.5556318681318682,
+      "top8_overlap": 0.75,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.04292084159418605
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.22916666666666663,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.1350402022946837
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.14514652014652013,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.1350402022946837
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.22806776556776556,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.1350402022946837
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.45357142857142857,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.30068486082680906
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.29464285714285715,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.30068486082680906
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.46373626373626375,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.30068486082680906
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.12032967032967032,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.05110963456800494
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": -0.17925824175824173,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 23,
+      "top1_mass": 0.05110963456800494
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.12174908424908423,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.05110963456800494
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": -0.007967032967032966,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.13849866468057756
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": -0.1911172161172161,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 23,
+      "top1_mass": 0.13849866468057756
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": -0.01268315018315018,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.13849866468057756
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.03049450549450549,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.34078394056227723
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": -0.19487179487179487,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 23,
+      "top1_mass": 0.34078394056227723
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.027197802197802195,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 44,
+      "top1_mass": 0.34078394056227723
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.04542124542124542,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.03993817038406018
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.48447802197802187,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.03993817038406018
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.06597985347985348,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.03993817038406018
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.0030677655677655677,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11309382875760467
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.16973443223443221,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11309382875760467
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.017078754578754577,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11309382875760467
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.01497252747252747,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.24369196396144835
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.356043956043956,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.24369196396144835
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.03731684981684981,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.24369196396144835
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.181547619047619,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.049931344005394826
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.345558608058608,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.049931344005394826
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.19826007326007322,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.049931344005394826
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.17463369963369962,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.11810359364526074
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.24478021978021974,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.11810359364526074
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.1866300366300366,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.11810359364526074
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.22788461538461535,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.29673957060466677
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.29967948717948717,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.29673957060466677
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.24258241758241753,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 43,
+      "top1_mass": 0.29673957060466677
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.44706959706959704,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.03995454528819946
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.3222069597069597,
+      "top8_overlap": 0.25,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.03995454528819946
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.4777930402930403,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.03995454528819946
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.3421245421245421,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.12842325034173466
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.06597985347985348,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.12842325034173466
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.3559065934065934,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.12842325034173466
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.5006410256410255,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.27176054736017835
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.3059065934065934,
+      "top8_overlap": 0.125,
+      "score_argmax": 63,
+      "dependence_argmax": 1,
+      "top1_mass": 0.27176054736017835
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.5365384615384615,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.27176054736017835
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "action",
+      "metric": "xyz",
+      "spearman": 0.299587912087912,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.05095721171052125
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "action",
+      "metric": "rotation",
+      "spearman": 0.1738095238095238,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.05095721171052125
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "action",
+      "metric": "action7",
+      "spearman": 0.3246336996336996,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.05095721171052125
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "language",
+      "metric": "xyz",
+      "spearman": 0.2886446886446886,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13854844004809988
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "language",
+      "metric": "rotation",
+      "spearman": 0.025686813186813186,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13854844004809988
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "language",
+      "metric": "action7",
+      "spearman": 0.31135531135531136,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.13854844004809988
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "xyz",
+      "spearman": 0.3226190476190476,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.34170853453134276
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "rotation",
+      "spearman": 0.1009157509157509,
+      "top8_overlap": 0.375,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.34170853453134276
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "signal": "intersection",
+      "metric": "action7",
+      "spearman": 0.348076923076923,
+      "top8_overlap": 0.5,
+      "score_argmax": 63,
+      "dependence_argmax": 63,
+      "top1_mass": 0.34170853453134276
+    }
+  ],
+  "language_rows": [
+    {
+      "xyz": 0.19620488584041595,
+      "rotation": 0.015254964120686054,
+      "action7": 0.19679738581180573,
+      "task": 0,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 4.5995254359443294e-05
+    },
+    {
+      "xyz": 0.04647582024335861,
+      "rotation": 0.016522154211997986,
+      "action7": 0.049542829394340515,
+      "task": 0,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 3.0259025158851927e-05
+    },
+    {
+      "xyz": 0.07580948621034622,
+      "rotation": 0.030423400923609734,
+      "action7": 0.08207583427429199,
+      "task": 1,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 5.0920292381739785e-05
+    },
+    {
+      "xyz": 0.06899286061525345,
+      "rotation": 0.009720807895064354,
+      "action7": 0.06969846785068512,
+      "task": 1,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 3.7444827838406525e-05
+    },
+    {
+      "xyz": 0.07517466694116592,
+      "rotation": 0.008279049769043922,
+      "action7": 0.07615270465612411,
+      "task": 2,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 8.52007381362263e-05
+    },
+    {
+      "xyz": 0.047402068972587585,
+      "rotation": 0.00977221317589283,
+      "action7": 0.04860981926321983,
+      "task": 2,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 8.832720763463087e-05
+    },
+    {
+      "xyz": 0.30785149335861206,
+      "rotation": 0.029113875702023506,
+      "action7": 0.30930575728416443,
+      "task": 3,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 7.869081445721626e-05
+    },
+    {
+      "xyz": 0.0725458487868309,
+      "rotation": 0.0058819311670959,
+      "action7": 0.07319159805774689,
+      "task": 3,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 6.999227592063839e-05
+    },
+    {
+      "xyz": 0.09155099838972092,
+      "rotation": 0.010300736874341965,
+      "action7": 0.09214189648628235,
+      "task": 4,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 6.409600750645339e-05
+    },
+    {
+      "xyz": 0.039906252175569534,
+      "rotation": 0.015943503007292747,
+      "action7": 0.04324634373188019,
+      "task": 4,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 4.4215540672798426e-05
+    },
+    {
+      "xyz": 0.013234867714345455,
+      "rotation": 0.010309591889381409,
+      "action7": 0.018223164603114128,
+      "task": 5,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 6.348381081511256e-05
+    },
+    {
+      "xyz": 0.08307185024023056,
+      "rotation": 0.00563245452940464,
+      "action7": 0.08354464173316956,
+      "task": 5,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 5.744699416321275e-05
+    },
+    {
+      "xyz": 0.17001280188560486,
+      "rotation": 0.00721977511420846,
+      "action7": 0.1701735258102417,
+      "task": 6,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 6.60823358749063e-05
+    },
+    {
+      "xyz": 0.040883634239435196,
+      "rotation": 0.00434719817712903,
+      "action7": 0.041286688297986984,
+      "task": 6,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 5.7100944311994084e-05
+    },
+    {
+      "xyz": 0.19066624343395233,
+      "rotation": 0.012665610760450363,
+      "action7": 0.19116085767745972,
+      "task": 7,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 7.174473204329956e-05
+    },
+    {
+      "xyz": 0.04552389681339264,
+      "rotation": 0.008039649575948715,
+      "action7": 0.04628843069076538,
+      "task": 7,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 8.022059598289388e-05
+    },
+    {
+      "xyz": 0.20822051167488098,
+      "rotation": 0.024202337488532066,
+      "action7": 0.20989665389060974,
+      "task": 8,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 7.402746604334709e-05
+    },
+    {
+      "xyz": 0.07952525466680527,
+      "rotation": 0.0044273557141423225,
+      "action7": 0.07976117730140686,
+      "task": 8,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 8.059358737533273e-05
+    },
+    {
+      "xyz": 0.23762103915214539,
+      "rotation": 0.01449965313076973,
+      "action7": 0.23806901276111603,
+      "task": 9,
+      "variant": "erased",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 5.850398484241737e-05
+    },
+    {
+      "xyz": 0.07038247585296631,
+      "rotation": 0.0075650629587471485,
+      "action7": 0.07086402922868729,
+      "task": 9,
+      "variant": "replaced",
+      "action_bit_exact": false,
+      "mean_abs_language_attention_change": 6.124553776665209e-05
+    }
+  ],
+  "audit_status": "PASS",
+  "audit_sha256": "e17a3f4ed8bf95b14441a2d2e20a2988d67e81ccfad17eacd41611748fbfd7db"
+}

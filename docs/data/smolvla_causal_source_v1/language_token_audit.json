@@ -1,0 +1,111 @@
+{
+  "processor_name": "HuggingFaceTB/SmolVLM2-500M-Instruct",
+  "tokenizer_sha256": "703e8af35b41d5cc63243761d2ec4b6742fc01c6efe06b7d6c8054d9cb5cd547",
+  "rows": [
+    {
+      "task": 0,
+      "counts": {
+        "true": 20,
+        "erased": 19,
+        "replaced": 20
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 1,
+      "counts": {
+        "true": 18,
+        "erased": 17,
+        "replaced": 18
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 2,
+      "counts": {
+        "true": 15,
+        "erased": 14,
+        "replaced": 15
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 3,
+      "counts": {
+        "true": 16,
+        "erased": 15,
+        "replaced": 16
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 4,
+      "counts": {
+        "true": 20,
+        "erased": 19,
+        "replaced": 20
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 5,
+      "counts": {
+        "true": 17,
+        "erased": 16,
+        "replaced": 17
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 6,
+      "counts": {
+        "true": 17,
+        "erased": 16,
+        "replaced": 17
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 7,
+      "counts": {
+        "true": 15,
+        "erased": 14,
+        "replaced": 15
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 8,
+      "counts": {
+        "true": 16,
+        "erased": 15,
+        "replaced": 16
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    },
+    {
+      "task": 9,
+      "counts": {
+        "true": 16,
+        "erased": 15,
+        "replaced": 16
+      },
+      "erased_same_length": false,
+      "replaced_same_length": true
+    }
+  ],
+  "same_length_counts": {
+    "erased": 0,
+    "replaced": 10
+  },
+  "scope": "tokenization-only posthoc confound check;no new model forward or data"
+}

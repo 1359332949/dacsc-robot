@@ -15,25 +15,33 @@ REPORTS={
  'docs/LEGACY_EVIDENCE_STORAGE.md','docs/SOH_TEMPORAL_GATE_V1.md','docs/SOH_TEMPORAL_GATE_PROTOCOL_V1.md','docs/SOH_STATEFIX_V1.md','docs/SOH_STATEFIX_PROTOCOL_V1.md','docs/SOH_STATEFIX_STAGE_REVIEW.md','docs/SOH_SUBSPACE_CONTRACT_V1.md','docs/SOH_SUBSPACE_CONTRACT_PROTOCOL_V1.md','docs/SOH_SPATIAL_HELDOUT_STAGE0_V1.md','docs/SOH_OBJECT_HELDOUT_STAGE0_V1.md','docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md','docs/SOH_SPATIAL9_CONFIRMATION_V1.md','docs/SOH_SPATIAL9_ADMISSION_V1.md','docs/SOH_SPATIAL9_CONFIRMATION_V2.md','docs/SOH_SPATIAL9_CONFIRMATION_V3.md'}
 DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/','docs/data/soh_spatial9_heldout_v1/','docs/data/soh_spatial9_confirmation_v1/','docs/data/soh_spatial9_confirmation_v2/','docs/data/soh_spatial9_confirmation_v3/')
 
-def choose(path,profile):
+def choose(path,profile,focus='all'):
+ if focus=='source-audit':
+  reports=path in ('docs/SMOLVLA_CAUSAL_SOURCE_PROTOCOL.md','docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md','docs/SMOLVLA_BORDER_LITERATURE_NOTES.md') or (path.startswith(('docs/data/smolvla_causal_source_v1/','docs/data/smolvla_source_oracle_v1/')) and path.endswith(('.json','.md','.png','.json.gz')))
+  code=path in ('AGENTS.md','scripts/package_review_bundle.py','scripts/phase3_smolvla_common.py','dacsc/smolvla_v1_hook.py',
+   'dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','scripts/audit_smolvla_causal_source.py',
+   'scripts/audit_smolvla_source_oracle.py','scripts/report_smolvla_causal_source.py',
+   'tests/test_smolvla_causal_probe.py','tests/test_smolvla_oracle_probe.py','tests/test_smolvla_causal_report.py')
+  return reports or (profile=='review' and code)
  report=path in REPORTS or (path.startswith(DATA) and path.endswith('.json'))
  report=report or path in ('docs/data/corp_main_table_v2/spatial_5arm.json','docs/data/corp_main_table_v2/object_5arm.json','docs/PRISM_STAGE1_PROTOCOL.md','docs/PRISM_STAGE1_FINDINGS.md','docs/SOH_COMPETENCE_AUDIT_PROTOCOL.md','docs/SOH_COMPETENCE_AUDIT_FINDINGS.md','docs/SOH_LIGHTING_SHADOW30_PROTOCOL.md','docs/SOH_LIGHTING_SHADOW30_FINDINGS.md')
  report=report or (path.startswith(('docs/data/prism_stage1_v1/','docs/data/soh_competence_audit_v1/','docs/data/soh_lighting_shadow30_v1/')) and path.endswith(('.json','.md','.png','.json.gz')))
  report=report or path in ('docs/SMOLVLA_BORDER_PROBE_PROTOCOL.md','docs/SMOLVLA_BORDER_PROBE_FINDINGS.md','docs/SMOLVLA_BORDER_LITERATURE_NOTES.md')
  report=report or (path.startswith('docs/data/smolvla_border_probe_v1/') and path.endswith(('.json','.md','.png','.json.gz')))
+ report=report or choose(path,'reports','source-audit')
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
  return code or report
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
  rev=subprocess.check_output(['git','rev-parse',a.ref+'^{commit}'],cwd=ROOT,text=True).strip()
  tree=subprocess.check_output(['git','ls-tree','-rz',rev],cwd=ROOT).split(b'\0');chosen=[]
  for entry in tree:
   if not entry:continue
   header,name=entry.split(b'\t',1);mode,kind,oid=header.decode().split();name=name.decode()
-  if kind=='blob' and mode=='100644' and choose(name,a.profile):chosen.append((name,oid))
-  elif kind=='blob' and mode=='100755' and choose(name,a.profile):chosen.append((name,oid))
+  if kind=='blob' and mode=='100644' and choose(name,a.profile,a.focus):chosen.append((name,oid))
+  elif kind=='blob' and mode=='100755' and choose(name,a.profile,a.focus):chosen.append((name,oid))
  assert chosen,'Empty bundle'
  out=a.out.expanduser().resolve();out.parent.mkdir(parents=True,exist_ok=True);tmp=out.with_suffix(out.suffix+'.pending');records=[]
  cat=subprocess.Popen(['git','cat-file','--batch'],cwd=ROOT,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
@@ -44,12 +52,14 @@ def main():
     content=cat.stdout.read(int(header[2]));assert cat.stdout.read(1)==b'\n'
     z.writestr(name,content)
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
-   manifest=dict(source_commit=rev,profile=a.profile,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
+   manifest=dict(source_commit=rev,profile=a.profile,focus=a.focus,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   latest = ('Start with docs/SMOLVLA_BORDER_PROBE_FINDINGS.md for the controlled same50 first-frame spatial probe;not a closed-loop success experiment.\n' if any(r['path']=='docs/SMOLVLA_BORDER_PROBE_FINDINGS.md' for r in records) else '')
+   latest = ('Start with docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md for source-init0 token dependence, language sensitivity and privileged source-render mediator controls;not task correctness or policy success.\n' if any(r['path']=='docs/SMOLVLA_CAUSAL_SOURCE_FINDINGS.md' for r in records) else '')
+   latest += ('Read docs/SMOLVLA_BORDER_PROBE_FINDINGS.md for the controlled same50 first-frame spatial probe;not a closed-loop success experiment.\n' if any(r['path']=='docs/SMOLVLA_BORDER_PROBE_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/SOH_LIGHTING_SHADOW30_FINDINGS.md for completed native Frozen30 shadow audit;Weber qualifies for later validation,not a new policy success result.\n' if any(r['path']=='docs/SOH_LIGHTING_SHADOW30_FINDINGS.md' for r in records) else '')
    latest += ('Start with docs/SOH_COMPETENCE_AUDIT_FINDINGS.md for the read-only optical gate audit: first-frame counts pass, full-trajectory Lighting safety remains untested.\n' if any(r['path']=='docs/SOH_COMPETENCE_AUDIT_FINDINGS.md' for r in records) else ('Start with docs/PRISM_STAGE1_FINDINGS.md for the completed forward-only negative probe; docs/PRISM_STAGE1_PROTOCOL.md records scope and literature boundaries.\n' if any(r['path']=='docs/PRISM_STAGE1_FINDINGS.md' for r in records) else ''))
-   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\n{latest}For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle. Use BUNDLE_MANIFEST.json for exact included files.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\nModel weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
+   guide=('This focused bundle covers source-init0 token dependence, text sensitivity and privileged known-style oracle controls only. No task-correctness labels or new policy-success claim.\n' if a.focus=='source-audit' else 'For Spatial9 confirmation read docs/SOH_SPATIAL9_CONFIRMATION_PROTOCOL_V1.md; prior failed admission qualifications remain in the bundle.\nRead docs/SMOLVLA_ACTMAD_PROTOCOL_V1.md for variant definitions and limitations.\n')
+   z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFocus: {a.focus}\n{latest}{guide}Use BUNDLE_MANIFEST.json for exact included files. Model weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()
  with zipfile.ZipFile(tmp) as z:
@@ -58,6 +68,6 @@ def main():
  if tmp.stat().st_size>a.max_mib*1048576:
   tmp.unlink();raise ValueError('Bundle exceeds configured size limit')
  tmp.replace(out)
- receipt=dict(file=out.name,source_commit=rev,profile=a.profile,files=len(records),bytes=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest())
+ receipt=dict(file=out.name,source_commit=rev,profile=a.profile,focus=a.focus,files=len(records),bytes=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest())
  out.with_suffix(out.suffix+'.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2))
 if __name__=='__main__':main()

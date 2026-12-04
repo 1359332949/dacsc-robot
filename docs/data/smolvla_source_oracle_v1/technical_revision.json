@@ -1,0 +1,17 @@
+{
+  "parent_manifest_sha256": "fcc9de8c2386fd2bd007b3fef7746dc7bd2ae72d0422a53c4c7c750dd5d6bb73",
+  "prior_revision": {
+    "parent_manifest_sha256": "96037412ade349c0be73eb51a709061a61293651bbb2960eb98529f7d5ebfd82",
+    "prior_revision": {
+      "parent_manifest_sha256": "983fc413071f87f003478119f42ebdb14ad58ef43bfd705eefaac801df1bf5c6",
+      "reason": "reset sensor RGB cache versus current renderer;force refresh at unchanged physical state",
+      "investigation_sha256": "6a13ead1e726eb4bc7b550f9c461f7c754893c63dd19b56da9b2049f14dae7c5",
+      "completed_oracle_pairs_before_fix": 0
+    },
+    "reason": "live MuJoCo exposes tex_data RGB buffer,not legacy tex_rgb;no method change",
+    "completed_oracle_pairs_before_fix": 0
+  },
+  "reason": "robosuite upload passes wrapper;native API requires underlying MuJoCo model;renderer-only preflight passed",
+  "renderer_preflight_sha256": "86cb231afd56c5ef5283e13255974b4fc38fb7c3900a766d1d44d458883df739",
+  "completed_oracle_pairs_before_fix": 0
+}

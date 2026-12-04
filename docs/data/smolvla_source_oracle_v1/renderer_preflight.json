@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "task": 0,
+  "results": {
+    "table": {
+      "changed_pixels": [
+        29954,
+        34796
+      ],
+      "uploads": [
+        {
+          "texture_id": 2,
+          "width": 1270,
+          "height": 1270,
+          "geom_names": [
+            "table_visual"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png",
+          "texture_buffer_field": "tex_data"
+        },
+        {
+          "texture_id": 3,
+          "width": 1270,
+          "height": 1270,
+          "geom_names": [
+            "table_leg1_visual",
+            "table_leg2_visual",
+            "table_leg3_visual",
+            "table_leg4_visual"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png",
+          "texture_buffer_field": "tex_data"
+        }
+      ]
+    },
+    "scene": {
+      "changed_pixels": [
+        47456,
+        34796
+      ],
+      "uploads": [
+        {
+          "texture_id": 1,
+          "width": 255,
+          "height": 255,
+          "geom_names": [
+            "floor"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/Bricks02_COL_VAR2_6K.png",
+          "texture_buffer_field": "tex_data"
+        },
+        {
+          "texture_id": 2,
+          "width": 1270,
+          "height": 1270,
+          "geom_names": [
+            "table_visual"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png",
+          "texture_buffer_field": "tex_data"
+        },
+        {
+          "texture_id": 3,
+          "width": 1270,
+          "height": 1270,
+          "geom_names": [
+            "table_leg1_visual",
+            "table_leg2_visual",
+            "table_leg3_visual",
+            "table_leg4_visual"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png",
+          "texture_buffer_field": "tex_data"
+        },
+        {
+          "texture_id": 4,
+          "width": 880,
+          "height": 880,
+          "geom_names": [
+            "wall_leftcorner_visual",
+            "wall_rightcorner_visual",
+            "wall_left_visual",
+            "wall_right_visual",
+            "wall_rear_visual",
+            "wall_front_visual"
+          ],
+          "asset": "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/Bricks02_COL_VAR2_6K.png",
+          "texture_buffer_field": "tex_data"
+        }
+      ]
+    }
+  },
+  "physical_camera_light_exact": true,
+  "texture_restore_pass": true
+}

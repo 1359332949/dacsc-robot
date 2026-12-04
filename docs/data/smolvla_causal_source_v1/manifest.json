@@ -1,0 +1,98 @@
+{
+  "schema": "source_causal_v1",
+  "source_commit": "0d633df72b39d858fc162e3a9830f0b17399abbb",
+  "code_sha256": {
+    "scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a",
+    "dacsc/smolvla_causal_probe.py": "2edc9ee2820884a69ad843938e0b09b7bc34b8a2721bf27f24327be2106c6c48",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "tests/test_smolvla_causal_probe.py": "91cbd91389e2b4a22e1408affc168fdcc09a8b868a0c20cb10c55553c9421930"
+  },
+  "source_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "selected": [
+    {
+      "task": 0,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+      "frame_sha256": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3"
+    },
+    {
+      "task": 1,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30",
+      "frame_sha256": "08bf25dd64a965e7c585172ce39e8f9ed6c1ed133b0fe00c56b8f895ae71ebfc"
+    },
+    {
+      "task": 2,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d",
+      "frame_sha256": "934c0bc3b7b0acfad8c1c95a9e77ac838b4aa490a36a417d4f191a74c14ce07a"
+    },
+    {
+      "task": 3,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae",
+      "frame_sha256": "d632865b7b5b8ba13a996bbd54424f89fc9865b81eb522e67db81427c81330b5"
+    },
+    {
+      "task": 4,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a",
+      "frame_sha256": "7ae9e67dfa87f40aac9926e17525ed120d2f452d1d659e94f5fba6db23a08238"
+    },
+    {
+      "task": 5,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b",
+      "frame_sha256": "6a2d84e9131f87232e6fea102c400039c603b8420f4392fe20115be0c85745ba"
+    },
+    {
+      "task": 6,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5",
+      "frame_sha256": "4698f17b4a8f648d59c5b8f272f83541cc0220a6975dc478ee7a3c4bf6b443f3"
+    },
+    {
+      "task": 7,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2",
+      "frame_sha256": "2ad5eb769484c35d69aaf13173f6cf2a7922270c6b7ed9ce87959ba2199d7f0d"
+    },
+    {
+      "task": 8,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1",
+      "frame_sha256": "5898cbbd19bc22b01b04f7a5943e4c401a0751ed0b869f10b78a0208e3f5c1e3"
+    },
+    {
+      "task": 9,
+      "init_index": 0,
+      "frame": 0,
+      "cache_sha256": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee",
+      "frame_sha256": "bb06eba8ba87351bc011c643a7ed0974cc55b8d8aa1959166e708f0016c01391"
+    }
+  ],
+  "protocol": {
+    "scope": "ten previously captured source-init0 first frames;no Dev50,Blind,P1 or environment action",
+    "visual_tokens": "2views x64;delete each single key in BOTH prefill and every Euler attention;no position compaction",
+    "controls": "native full image pass;cached visual pass;instrumentation-only pass must all be bit exact",
+    "noise": "one private CPU generator seed0;clone same explicit z0 per call;never let Euler mutate source noise",
+    "signals": "true-text language-to-visual prefill and first10 action-query-to-visual Flow;all32layers/all10Euler steps means primary;layer breakdown exploratory",
+    "dependence": "first executed clipped native7D action L2;XYZ and rotation separately;first10chunk retained;not task-correctness truth",
+    "language_variants": {
+      "erased": "replace first black bowl with object",
+      "replaced": "replace first black bowl with white plate"
+    },
+    "statistics": "per-view Spearman and Top8/64 overlap;intersection=normalized action*normalized language;no winner selection;task-balanced summaries",
+    "safety": "frozen parameters/buffers/versions;zero optimization;no subsequent experiment auto-launch",
+    "oracle_next": "separate source-init0 same-state known texture pairs;MuJoCo segmentation,not pixel equality;post/L0/L3 partial swaps with full-clean positive and equal-count random controls;not universal impossibility proof"
+  }
+}
