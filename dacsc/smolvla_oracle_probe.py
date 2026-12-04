@@ -50,6 +50,14 @@ class TextureChange:
         self.sim=suite._env.sim;self.kind=kind;self.table_file=table_file;self.scene_file=scene_file;self.saved={};self.audit=[]
         self.texture_field='tex_data' if hasattr(self.sim.model,'tex_data') else 'tex_rgb'
         self.texture_data=getattr(self.sim.model,self.texture_field)
+    def _upload(self,tid):
+        # Legacy robosuite upload_texture passes its wrapper to a native API.
+        # This runtime requires the underlying mujoco.MjModel explicitly.
+        import mujoco
+        context=self.sim._render_context_offscreen
+        context.gl_ctx.make_current()
+        native=getattr(self.sim.model,'_model',self.sim.model)
+        mujoco.mjr_uploadTexture(native,context.con,int(tid))
     def __enter__(self):
         m=self.sim.model;uses={};selected=set()
         for i in range(m.ngeom):
@@ -73,7 +81,7 @@ class TextureChange:
         try:
             for tid,addr,size,img in prepared:
                 self.texture_data[addr:addr+size]=img.reshape(-1)
-                self.sim._render_context_offscreen.upload_texture(tid)
+                self._upload(tid)
         except BaseException:
             self.__exit__()
             raise
@@ -82,7 +90,7 @@ class TextureChange:
         m=self.sim.model
         for tid,data in self.saved.items():
             a=int(m.tex_adr[tid]);self.texture_data[a:a+len(data)]=data
-            self.sim._render_context_offscreen.upload_texture(tid)
+            self._upload(tid)
 
 
 def occupancy(mask,connector):
