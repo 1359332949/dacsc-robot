@@ -17,10 +17,10 @@ DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs
 
 def choose(path,profile,focus='all'):
  if focus=='source-contraction':
-  reports=path in ('docs/SOURCE_CONTRACTION_PROTOCOL.md','docs/SOURCE_CONTRACTION_FINDINGS.md') or (path.startswith('docs/data/source_contraction_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
+  reports=path in ('docs/SOURCE_CONTRACTION_PROTOCOL.md','docs/SOURCE_CONTRACTION_FINDINGS.md','docs/NATIVE_PULLBACK_CENSUS_PROTOCOL.md') or (path.startswith('docs/data/source_contraction_v1/') and path.endswith(('.json','.json.gz','.png','.log')))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/source_contraction.py','dacsc/pullback_moments.py',
    'scripts/probe_source_contraction.py','scripts/report_source_contraction.py','scripts/preflight_source_contraction.py','scripts/describe_source_metric_overlap.py','scripts/diagnose_source_geometry.py','scripts/evaluate_source_contraction_v2.py','scripts/audit_source_contraction_capture.py','scripts/audit_source_geometry_activity.py',
-   'scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py','scripts/phase3_smolvla_common.py',
+   'scripts/audit_smolvla_causal_source.py','scripts/audit_smolvla_source_oracle.py','scripts/phase3_smolvla_common.py','dacsc/smolvla_v1_hook.py',
    'dacsc/smolvla_causal_probe.py','dacsc/smolvla_oracle_probe.py','tests/test_source_contraction.py','tests/test_source_contraction_properties.py')
   return reports or (profile=='review' and code)
  if focus=='native-census':

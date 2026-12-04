@@ -41,7 +41,7 @@ def main():
     assert g['passthrough']==(g['score']<=c['radii'][r['task']][v])
    assert all(np.isfinite(v) and v>=0 for v in r[arm]['error'].values())
  assert all(r['oracle_action_replay_bit_exact'] for r in e['textures'])
- source={arm:dict(full_chunk_bit_exact=sum(r[arm]['native_bit_exact'] for r in e['clean']),
+ source={arm:dict(full_chunk_bit_exact=sum(r[arm]['native_bit_exact'] for r in e['clean']),first6_changed_frames=sum(any(v>0 for v in r[arm]['error'].values()) for r in e['clean']),active_frames=sum(any(not g['passthrough'] for g in r[arm]['gate']) for r in e['clean']),
   max_xyz_drift=max(r[arm]['error']['xyz'] for r in e['clean']),max_rotation_drift=max(r[arm]['error']['rotation'] for r in e['clean']),
   active_views=sum(not g['passthrough'] for r in e['clean'] for g in r[arm]['gate'])) for arm in ('candidate','control')}
  texture={};rng=np.random.default_rng(20261204);sample=rng.integers(0,10,(10000,10))
@@ -84,7 +84,7 @@ def plot(e,summary):
  import matplotlib
  matplotlib.use('Agg')
  import matplotlib.pyplot as plt
- fig,axes=plt.subplots(1,2,figsize=(11,4.5),layout='constrained')
+ fig,axes=plt.subplots(1,3,figsize=(15,4.5),layout='constrained')
  for v in range(2):
   curves=np.array([r['localization'][v]['cumulative_high_to_low'] for r in e['textures']])
   x=np.arange(1,961)/960;axes[0].plot(x,np.median(curves,0),label=f'view{v}')
@@ -94,6 +94,9 @@ def plot(e,summary):
   vals=[r[arm]['error']['xyz']-r['shift']['xyz'] for r in e['textures']]
   axes[1].scatter(np.arange(20)+i*.15,vals,s=22,label=arm,alpha=.75)
  axes[1].axhline(0,color='gray',linestyle=':');axes[1].set(xlabel='Source task/style pair',ylabel='XYZ command error change vs Shift',title='Negative = closer to Clean Frozen');axes[1].legend()
+ vals=[r['candidate']['error']['xyz'] for r in e['clean']]
+ colors=['#b6342c' if any(not g['passthrough'] for g in r['candidate']['gate']) else '#999999' for r in e['clean']]
+ axes[2].scatter(np.arange(len(vals)),vals,c=colors,s=10);axes[2].set(xlabel='Held-source frame index',ylabel='XYZ command drift from Frozen',title='214 Clean frames (red = active gate)')
  fig.suptitle('Finite contraction diagnostic | source only; action distance is not success')
  fig.savefig(OUT/'finite_diagnostic.png',dpi=150);plt.close(fig)
 
