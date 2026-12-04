@@ -1,0 +1,14 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+Traceback (most recent call last):
+  File "/hy-tmp/patch-diag/scripts/preflight_source_contraction.py", line 37, in <module>
+    if __name__=='__main__':main()
+  File "/hy-tmp/patch-diag/scripts/preflight_source_contraction.py", line 12, in main
+    cal=read(OUT/'calibration.json');fits,_=getfits(0,cal)
+  File "/hy-tmp/patch-diag/scripts/audit_smolvla_causal_source.py", line 15, in read
+    def read(p):return json.loads(Path(p).read_text())
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/hy-tmp/patch-diag/runs/source_contraction_v1/calibration.json'

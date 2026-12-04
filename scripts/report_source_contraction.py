@@ -2,7 +2,7 @@
 from pathlib import Path
 import numpy as np
 from audit_smolvla_causal_source import read,write,sha
-from probe_source_contraction import OUT,CENSUS,lock
+from probe_source_contraction import OUT,CENSUS,ORACLE,lock
 
 
 def main():
@@ -44,6 +44,21 @@ def main():
  source={arm:dict(full_chunk_bit_exact=sum(r[arm]['native_bit_exact'] for r in e['clean']),first6_changed_frames=sum(any(v>0 for v in r[arm]['error'].values()) for r in e['clean']),active_frames=sum(any(not g['passthrough'] for g in r[arm]['gate']) for r in e['clean']),
   max_xyz_drift=max(r[arm]['error']['xyz'] for r in e['clean']),max_rotation_drift=max(r[arm]['error']['rotation'] for r in e['clean']),
   active_views=sum(not g['passthrough'] for r in e['clean'] for g in r[arm]['gate'])) for arm in ('candidate','control')}
+ # Native raw distance was computed on float32 arrays; JSON candidate arrays
+ # were promoted to float64. Recompute baseline from the sealed action replay
+ # in float64 as well, preserving original raw error values and drift audit.
+ precision=[]
+ for r in e['textures']:
+  original=read(ORACLE/'tasks'/f"task{r['task']}.json")
+  clean=np.asarray(original['clean_action'],dtype=np.float64)
+  shifted=np.asarray(original['results'][r['style']]['arms']['Shift']['action'],dtype=np.float64)
+  for comp,sl in [('xyz',slice(0,3)),('rotation',slice(3,6))]:
+   baseline=float(np.linalg.norm(shifted[sl]-clean[sl]));old=r['shift'][comp]
+   assert abs(baseline-old)<1e-6*max(1.,baseline)
+   precision.append(dict(task=r['task'],style=r['style'],component=comp,raw_float32_norm=old,canonical_float64_norm=baseline))
+   r['shift'][comp]=baseline
+   for arm in ('candidate','control'):
+    if all(g['passthrough'] for g in r[arm]['gate']):assert r[arm]['error'][comp]==baseline
  texture={};rng=np.random.default_rng(20261204);sample=rng.integers(0,10,(10000,10))
  for comp in ('xyz','rotation'):
   totals=np.array([[sum(r['shift'][comp] for r in e['textures'] if r['task']==t),
@@ -71,7 +86,7 @@ def main():
   texture=texture['xyz']['candidate_recovery']>0 and texture['xyz']['advantage_ci95'][0]>0)
  audit=dict(status='PASS',scope='independent saved-evidence consistency,not a second rollout',manifest_sha256=sha(OUT/'manifest.json'),
   evaluation_sha256=sha(OUT/'evaluation.json'),evaluation_revision_sha256=sha(OUT/'evaluation_revision.json'),calibration_sha256=sha(OUT/'calibration.json'),native_census_first_actions_bit_exact=len(primal),capture_numeric_audit_sha256=sha(OUT/'capture_numeric_audit.json'),
-  geometry_activity_sha256=sha(OUT/'geometry_activity.json'),source_feature_sum_checks=moment,inner_fits_exclude_both_tasks=True,oracle_clean_shift_action_replays=40)
+  distance_precision_alignment=precision,inactive_texture_errors_exact_at_float64=True,geometry_activity_sha256=sha(OUT/'geometry_activity.json'),source_feature_sum_checks=moment,inner_fits_exclude_both_tasks=True,oracle_clean_shift_action_replays=40)
  write(OUT/'independent_audit.json',audit)
  summary=dict(audit_status='PASS',audit_sha256=sha(OUT/'independent_audit.json'),manifest_sha256=sha(OUT/'manifest.json'),
   clean=source,texture=texture,geometry=geo,gates=gates,admitted=all(gates.values()),

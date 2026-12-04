@@ -1,0 +1,93 @@
+{
+  "audit_status": "PASS",
+  "audit_sha256": "b2efb2d7fec0569575fbb1fae811585fead79b44e1641aa296a9832caaa90e2f",
+  "manifest_sha256": "43a5135ec26524e42b89a563e9f50080e7273400ffe59c46b6ee59f7048ba6de",
+  "clean": {
+    "candidate": {
+      "full_chunk_bit_exact": 207,
+      "first6_changed_frames": 7,
+      "active_frames": 7,
+      "max_xyz_drift": 0.01628550043997308,
+      "max_rotation_drift": 0.001029175484771565,
+      "active_views": 7
+    },
+    "control": {
+      "full_chunk_bit_exact": 207,
+      "first6_changed_frames": 7,
+      "active_frames": 7,
+      "max_xyz_drift": 0.0066793309585641,
+      "max_rotation_drift": 0.0009186491650959751,
+      "active_views": 7
+    }
+  },
+  "texture": {
+    "xyz": {
+      "shift_error_sum": 1.181301753138999,
+      "candidate_error_sum": 1.181301753138999,
+      "control_error_sum": 1.181301753138999,
+      "candidate_recovery": 0.0,
+      "control_recovery": 0.0,
+      "candidate_recovery_ci95": [
+        0.0,
+        0.0
+      ],
+      "advantage_over_control": 0.0,
+      "advantage_ci95": [
+        0.0,
+        0.0
+      ],
+      "active_views": 0
+    },
+    "rotation": {
+      "shift_error_sum": 0.17218583859202893,
+      "candidate_error_sum": 0.17218583859202893,
+      "control_error_sum": 0.17218583859202893,
+      "candidate_recovery": 0.0,
+      "control_recovery": 0.0,
+      "candidate_recovery_ci95": [
+        0.0,
+        0.0
+      ],
+      "advantage_over_control": 0.0,
+      "advantage_ci95": [
+        0.0,
+        0.0
+      ],
+      "active_views": 0
+    }
+  },
+  "geometry": {
+    "total": 40,
+    "valid": 32,
+    "excluded": 8,
+    "defined_xyz": 32,
+    "active_views": 0,
+    "valid_tasks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+    ],
+    "minimum_cosine": 0.9999999555064719,
+    "amplitude_range": [
+      0.9999999555064719,
+      1.0000000497175006
+    ]
+  },
+  "gates": {
+    "clean": false,
+    "geometry": false,
+    "texture": false
+  },
+  "admitted": false,
+  "euclidean_full_strength_map_norm_range": [
+    1.9231909520360353,
+    2.2461844323516744
+  ],
+  "scope": "known-style source-state finite diagnostic;no correctness,success,unseen-style or blanket impossibility claim"
+}

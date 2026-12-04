@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "43a5135ec26524e42b89a563e9f50080e7273400ffe59c46b6ee59f7048ba6de",
+  "branches": [
+    {
+      "branch": "forced_reject",
+      "finite": true,
+      "native_bit_exact": true,
+      "counts": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "branch": "forced_accept",
+      "finite": true,
+      "native_bit_exact": false,
+      "counts": {
+        "encoder": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    }
+  ],
+  "parameters_buffers_versions_unchanged": true,
+  "source_only": true,
+  "code_sha256": "85a8f4e327f0ed5a69f5d727898834c33f077ac885f3afbe8ccab708530eb78f"
+}

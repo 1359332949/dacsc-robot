@@ -1,0 +1,9 @@
+{
+  "schema": "source_contraction_geometry_refresh_v2",
+  "source_commit": "7a0aa6ab87032c4c02a51166f201a48596aed580",
+  "evaluation_code_sha256": "f40e6e5b4a787d13d9fc242b65edf8de4b6d047a05411ca8877ff6b8d819edb3",
+  "reason": "Task0 derived position cache differed by 1.41028882e-8m after sim.forward; refresh both base and moved geometry branches, preserve full sim state and 1e-9 assertion.",
+  "operator_calibration_and_retention_thresholds_unchanged": true,
+  "original_script_unchanged": true,
+  "failed_attempt_preserved": "attempts/geometry_stale_kinematics/"
+}

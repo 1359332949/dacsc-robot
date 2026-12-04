@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "scope": "independent saved-evidence consistency,not a second rollout",
+  "manifest_sha256": "43a5135ec26524e42b89a563e9f50080e7273400ffe59c46b6ee59f7048ba6de",
+  "evaluation_sha256": "9090fa9887d0c83346bc24ec0fa51297b393d938327eebb606482e7d930b24ea",
+  "evaluation_revision_sha256": "ab2ecbf9fe298106243d61436aa62514867d62eba6b6ddc45baf6f2e64ba9fe5",
+  "calibration_sha256": "9e8c59470fc465e3c5705437c64614b0ec111b0acb66ab2d001d8624de49f5d8",
+  "native_census_first_actions_bit_exact": 214,
+  "capture_numeric_audit_sha256": "cddb761143a384e5189fbc3280e2f355c3a4a8c641988466921158533028e600",
+  "geometry_activity_sha256": "7305b54a721b2ee3a50fe64d64f698eba97982260e223ae35673d3414629cc38",
+  "source_feature_sum_checks": [
+    {
+      "task": 0,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 0,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 1,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 1,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 2,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 2,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 3,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 3,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 4,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 4,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 5,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 5,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 6,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 6,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 7,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 7,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 8,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 8,
+      "view": 1,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 9,
+      "view": 0,
+      "sum_max_error": 0.0
+    },
+    {
+      "task": 9,
+      "view": 1,
+      "sum_max_error": 0.0
+    }
+  ],
+  "inner_fits_exclude_both_tasks": true,
+  "oracle_clean_shift_action_replays": 40
+}
