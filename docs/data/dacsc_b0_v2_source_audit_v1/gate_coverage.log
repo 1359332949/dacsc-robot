@@ -1,0 +1,82 @@
+/hy-tmp/patch-diag/scripts/audit_b0_gate_source_coverage.py:37: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  bias_rms=float(bridge.up.bias.double().square().mean().sqrt()),gated_branch_rms=float(branch.double().square().mean().sqrt())))
+[
+  {
+    "epoch": 0,
+    "task_views": 20,
+    "gate_mean_across_views": 0.4469690182013437,
+    "median_view_gate_mean": 0.44863472948782146,
+    "min_view_gate_mean": 0.417731505818665,
+    "max_view_gate_mean": 0.4702541916631162,
+    "mean_fraction_below_1e_3": 0.0,
+    "median_gated_branch_rms": 0.0,
+    "bias_rms": 0.0
+  },
+  {
+    "epoch": 1,
+    "task_views": 20,
+    "gate_mean_across_views": 5.261088930269657e-05,
+    "median_view_gate_mean": 4.867912230984582e-05,
+    "min_view_gate_mean": 2.9973527231740883e-05,
+    "max_view_gate_mean": 8.819293093467967e-05,
+    "mean_fraction_below_1e_3": 0.984375,
+    "median_gated_branch_rms": 6.214953367414896e-05,
+    "bias_rms": 0.009527755884170458
+  },
+  {
+    "epoch": 5,
+    "task_views": 20,
+    "gate_mean_across_views": 3.931086868646447e-06,
+    "median_view_gate_mean": 3.479837508297767e-06,
+    "min_view_gate_mean": 1.9379193177558373e-06,
+    "max_view_gate_mean": 6.888322076109688e-06,
+    "mean_fraction_below_1e_3": 1.0,
+    "median_gated_branch_rms": 7.951417203482228e-06,
+    "bias_rms": 0.032574247554440945
+  },
+  {
+    "epoch": 10,
+    "task_views": 20,
+    "gate_mean_across_views": 0.015625485197076787,
+    "median_view_gate_mean": 0.01562502396910332,
+    "min_view_gate_mean": 0.015624942855357418,
+    "max_view_gate_mean": 0.01563186846582492,
+    "mean_fraction_below_1e_3": 0.984375,
+    "median_gated_branch_rms": 0.025036204266258643,
+    "bias_rms": 0.05040917635112784
+  },
+  {
+    "epoch": 14,
+    "task_views": 20,
+    "gate_mean_across_views": 0.04895716828291977,
+    "median_view_gate_mean": 0.03485653297049865,
+    "min_view_gate_mean": 0.016023538778348296,
+    "max_view_gate_mean": 0.10569235614794861,
+    "mean_fraction_below_1e_3": 0.89765625,
+    "median_gated_branch_rms": 0.08492576199461072,
+    "bias_rms": 0.05989255053255951
+  },
+  {
+    "epoch": 15,
+    "task_views": 20,
+    "gate_mean_across_views": 0.07169333429987779,
+    "median_view_gate_mean": 0.06869006972452485,
+    "min_view_gate_mean": 0.015659584315299475,
+    "max_view_gate_mean": 0.14115607258548182,
+    "mean_fraction_below_1e_3": 0.88984375,
+    "median_gated_branch_rms": 0.6846562753926445,
+    "bias_rms": 0.06088974056447245
+  },
+  {
+    "epoch": 30,
+    "task_views": 20,
+    "gate_mean_across_views": 0.5034602649937204,
+    "median_view_gate_mean": 0.49309354100483915,
+    "min_view_gate_mean": 0.3526153108739436,
+    "max_view_gate_mean": 0.7107849801795965,
+    "mean_fraction_below_1e_3": 0.04765625,
+    "median_gated_branch_rms": 0.9037075307791649,
+    "bias_rms": 0.059448057783250206
+  }
+]

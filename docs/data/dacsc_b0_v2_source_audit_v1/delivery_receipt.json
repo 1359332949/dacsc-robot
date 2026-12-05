@@ -1,0 +1,29 @@
+{
+  "scope": "Read-only source checkpoints and fixed full-loss gradient probes;zero optimizer steps,no source/target data changes,no evaluation metrics accessed,no new training",
+  "code_sha256": {
+    "scripts/audit_b0_training_claims.py": "4d90516e59dd640676d7883cb0076e46460e32d28b1aafb66458e41563dfd305",
+    "scripts/audit_b0_gate_source_coverage.py": "10e6d3ff52e78a42019f6ea5f2cdbb8602d6fe90af65a8eee7d23c8aff1a485d"
+  },
+  "files": {
+    "summary.json": {
+      "sha256": "ba3e3a571bc1040adb1956eefded80746bc1cc28025ec80a7dfb52fa79be15d5",
+      "bytes": 29986
+    },
+    "checkpoint_audit.json": {
+      "sha256": "b496468762d70d5a824e5ec353480fbd3c59ff902524b083b35578aa3a9aec8f",
+      "bytes": 25637
+    },
+    "gate_source_coverage.json": {
+      "sha256": "be854a8f35e2f55ac6f5366030b91aa385fbea0d377d5ac2b02f795a97084e38",
+      "bytes": 60819
+    },
+    "audit.log": {
+      "sha256": "fc8a8ef2f9840d3dd569983c243a5524ce55cdb9a96e74c4b715adfcc47cf5a6",
+      "bytes": 1976
+    },
+    "gate_coverage.log": {
+      "sha256": "e4abb4f7092066aa137fc7bfe4305f08401d17004fa5f36e1075c95632e1b160",
+      "bytes": 3028
+    }
+  }
+}
