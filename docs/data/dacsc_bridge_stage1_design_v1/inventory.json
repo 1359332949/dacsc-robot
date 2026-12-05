@@ -1,0 +1,425 @@
+{
+  "schema": "bridge_stage1_source_inventory_v1",
+  "status": "AUDIT_COMPLETE_DATA_NOT_READY",
+  "source_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "script_sha256": "6114220499aac07e1daaacab9b7c6f7c0eb1db302ecdff31f0124109cc8900f1",
+  "source_frames": 214,
+  "all_task_caches_checked": 10,
+  "full_simulator_state_caches": 0,
+  "saved_per_frame_mask_caches": 0,
+  "first_frame_both_views_exactly_aligned_tasks": [],
+  "rows": [
+    {
+      "task": 0,
+      "frames": 15,
+      "cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "429d22e8b344f4987ff25cbbdb6486c524c48515e8fc2559edfe1926efaf6f0a",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.09019607305526733,
+          "differing_pixels": 36
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039217591285706,
+          "differing_pixels": 2103
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "frames": 19,
+      "cache_sha256": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "8a5e5292ff9fa5223b50aaf55e5838e2da35c813b48ee9a43fa1117e2aa14203",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.07058823108673096,
+          "differing_pixels": 70
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039214611053467,
+          "differing_pixels": 1753
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "frames": 32,
+      "cache_sha256": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "3313339311bf55708fc0629d60256da55760ba6a4a34f8b35087e643f3d287c5",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.11764705181121826,
+          "differing_pixels": 51
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039216101169586,
+          "differing_pixels": 1609
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "frames": 15,
+      "cache_sha256": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "9bcfdb0c0e68598db96366754c7cbca5289c964f6c72168f5f58700dadd45aed",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.11372551321983337,
+          "differing_pixels": 36
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039217591285706,
+          "differing_pixels": 1709
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "frames": 22,
+      "cache_sha256": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "a94ca9d01a995d6c7757854e9e47d5872355736c3f9932a3b7e883cf1d72023e",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.039215683937072754,
+          "differing_pixels": 24
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18431374430656433,
+          "differing_pixels": 584
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "frames": 32,
+      "cache_sha256": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "85424dd0bb32b3849ea1ef5b06bb15f3c62ff3288593d9bfdc74f51f42bca3f0",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.12941177189350128,
+          "differing_pixels": 72
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.1882353127002716,
+          "differing_pixels": 2392
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "frames": 22,
+      "cache_sha256": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "1ab5bc896c9e0fbeb28b05388441d531042553f76f67488766832bf6f550f95a",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.0627450942993164,
+          "differing_pixels": 29
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.16862747073173523,
+          "differing_pixels": 1404
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "frames": 19,
+      "cache_sha256": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "f03446a2cdc4a01bf65a6d312b6eb4a4f9e300131c2f1bc4e070a1914051e8d0",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.09803920984268188,
+          "differing_pixels": 58
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18823528289794922,
+          "differing_pixels": 2932
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "frames": 17,
+      "cache_sha256": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "4b787aca1ec44f399c512f52048f8742802d61b7c2d5cc801ae15213423eefc9",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.06666666269302368,
+          "differing_pixels": 41
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039217591285706,
+          "differing_pixels": 1536
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "frames": 21,
+      "cache_sha256": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee",
+      "cache_keys": [
+        "batches",
+        "rng_after"
+      ],
+      "observation_keys": [
+        "observation.images.image",
+        "observation.images.image2",
+        "observation.state",
+        "task"
+      ],
+      "full_simulator_state_saved": false,
+      "per_frame_masks_saved": false,
+      "rng_after_only": true,
+      "existing_initial_mask_asset_sha256": "63aa5ad8487aed62b47cc50f5cda2a1ca3cbd8d257c94600286fd73a0fda8306",
+      "existing_first_frame_mask_alignment": [
+        {
+          "view": 0,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.06666666269302368,
+          "differing_pixels": 17
+        },
+        {
+          "view": 1,
+          "mask_shape": [
+            256,
+            256
+          ],
+          "original_cache_image_matches_oracle_rgb": false,
+          "maximum_normalized_rgb_difference": 0.18039214611053467,
+          "differing_pixels": 1744
+        }
+      ]
+    }
+  ],
+  "no_policy_no_environment_no_training": true,
+  "decision": "Do not assume214 exact masks exist; strict source replay alignment or separately versioned new collection is required."
+}

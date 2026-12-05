@@ -1,0 +1,18 @@
+{
+  "scope": "pinned runtime source inspection;not a tested native-exposure mask hook",
+  "rows": [
+    {
+      "qualified_name": "robosuite.utils.binding_utils.MjSim.render",
+      "file": "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/utils/binding_utils.py",
+      "file_sha256": "5ac3c9da0cb9f85d694c6147103268df65151f751612a6c575ae0da4eb4988e4",
+      "function_sha256": "2ad6f14b011b770979b565618254a7c6d7d8402770818ccf76fa0233f8ebda8b"
+    },
+    {
+      "qualified_name": "robosuite.environments.robot_env.RobotEnv._create_camera_sensors",
+      "file": "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/environments/robot_env.py",
+      "file_sha256": "a0b39012c175272a2037a7a66a771d416b905a5a7b847e53c60a0588407398af",
+      "function_sha256": "1da87e9fa9e9da5c8abb8fd26ca7335fc2f8d82c4c81ab83277ce12bdb1e5b12"
+    }
+  ],
+  "note": "The camera RGB observable calls sim.render before returning/caching its image;future hook should collect exposure-aligned labels there,not by fresh rendering after reset/step."
+}

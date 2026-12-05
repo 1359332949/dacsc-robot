@@ -1,0 +1,73 @@
+{
+  "status": "PREFLIGHT_PASS_NOT_TRAINED",
+  "source_task": 0,
+  "source_frame": 0,
+  "source_cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+  "source_frame_sha256": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3",
+  "parameters": 1087809,
+  "all_checks": {
+    "native_output_bit_exact": true,
+    "normalized_full32_bit_exact": true,
+    "native_max_abs_diff": 0.0,
+    "full32_max_abs_diff": 0.0,
+    "calls": {
+      "encoder": 2,
+      "prefill": 1,
+      "flow": 10
+    },
+    "all_six_cut_features_bit_exact": true,
+    "shapes": {
+      "L0": [
+        [
+          1,
+          1024,
+          768
+        ],
+        [
+          1,
+          1024,
+          768
+        ]
+      ],
+      "L3": [
+        [
+          1,
+          1024,
+          768
+        ],
+        [
+          1,
+          1024,
+          768
+        ]
+      ],
+      "post": [
+        [
+          1,
+          64,
+          960
+        ],
+        [
+          1,
+          64,
+          960
+        ]
+      ]
+    }
+  },
+  "zero_bridge_full50_equal_frozen": true,
+  "native_up_projection_gradient_norm": 1.1749768257141113,
+  "bridge_and_backbone_parameters_unchanged": true,
+  "backbone_buffers_versions_unchanged": true,
+  "optimizer_steps": 0,
+  "no_environment_no_dev_no_blind": true,
+  "note": "Reuses the census tape for smoke testing only; a training tape must detach frozen vision and start autograd at the bridge,not keep L0 leaves.",
+  "seconds": 9.30063319997862,
+  "code_sha256": {
+    "dacsc/post_bridge.py": "f8b5639a73cf5125bc7aac1c7c6b7622cdbf4c8b2b288bb870067ee1569ee8d8",
+    "scripts/preflight_post_bridge.py": "1e100d58aa43da44d49bf69963066fe575e402caf426299c66ef3bfa4cb21c71",
+    "tests/test_post_bridge.py": "a9b2c7a0e254da5d656b03129682576d2b44064fd406a220cf6ad4183072cf7b",
+    "scripts/preflight_native_pullback.py": "d73a72beb41353583a8c05920f6a98d9e1035c491b14f1b42c46549d9dcb6175",
+    "dacsc/native_action_tape.py": "6a85a11f4538a976326b1d5975e403061b476b2d8aaae3e346d94d13302ba2b2"
+  }
+}

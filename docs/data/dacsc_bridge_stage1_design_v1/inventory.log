@@ -1,0 +1,13 @@
+{
+  "schema": "bridge_stage1_source_inventory_v1",
+  "status": "AUDIT_COMPLETE_DATA_NOT_READY",
+  "source_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "script_sha256": "6114220499aac07e1daaacab9b7c6f7c0eb1db302ecdff31f0124109cc8900f1",
+  "source_frames": 214,
+  "all_task_caches_checked": 10,
+  "full_simulator_state_caches": 0,
+  "saved_per_frame_mask_caches": 0,
+  "first_frame_both_views_exactly_aligned_tasks": [],
+  "no_policy_no_environment_no_training": true,
+  "decision": "Do not assume214 exact masks exist; strict source replay alignment or separately versioned new collection is required."
+}

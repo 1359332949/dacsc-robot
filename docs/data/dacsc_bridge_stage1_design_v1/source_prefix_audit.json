@@ -1,0 +1,56 @@
+{
+  "status": "STOPPED_RENDER_ALIGNMENT_MISMATCH",
+  "source_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "source_task": 0,
+  "init_index": 0,
+  "reconstructed_samples": 0,
+  "source_environment_steps": 0,
+  "rows": [
+    {
+      "source_task": 0,
+      "init_index": 0,
+      "source_frame": 0,
+      "step": 0,
+      "expected_frame_sha256": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3",
+      "observed_frame_sha256": "c324084a22eb230012400c877d55ce799ab587550c5422cfdc419965f70314c3",
+      "cached_batch_exact": true,
+      "comparisons": {
+        "observation.images.image": {
+          "exact": true,
+          "max_abs": 0.0,
+          "nonmatching_elements": 0
+        },
+        "observation.images.image2": {
+          "exact": true,
+          "max_abs": 0.0,
+          "nonmatching_elements": 0
+        },
+        "observation.state": {
+          "exact": true,
+          "max_abs": 0.0,
+          "nonmatching_elements": 0
+        },
+        "task": {
+          "exact": true
+        }
+      },
+      "render_error": "render-to-observation mismatch"
+    }
+  ],
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "source_cache_unchanged": true,
+  "parameters_buffers_versions_unchanged": true,
+  "no_training_no_dev_no_blind": true,
+  "not_a_closed_loop_success_result": true,
+  "all214_masks_ready": false,
+  "seconds": 4.715876329923049,
+  "code_sha256": {
+    "scripts/audit_bridge_source_prefix.py": "e080024dcd3b8ffbbb283e9290aec2eb39eae8408ed61ab6d6fd0ca78737d140",
+    "scripts/phase4_soh_train.py": "ae14c143990da665a2826778a944bdcc64433d9d6b8dab82527e4d39a7497322",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "dacsc/smolvla_oracle_probe.py": "aa31864598d0c089487a8f4959b5f4cbe6ef0986f710ec08d38d89bb65bafaef"
+  }
+}

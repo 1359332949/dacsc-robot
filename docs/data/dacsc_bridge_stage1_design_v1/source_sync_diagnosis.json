@@ -1,0 +1,99 @@
+{
+  "status": "SYNCHRONIZED_NEW_EXAMPLE_ONLY_NOT_OLD_CACHE_RECOVERY",
+  "source_task": 0,
+  "init_index": 0,
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "comparisons": [
+    {
+      "camera": "agentview",
+      "orientation": "identity",
+      "before_forward_vs_reset_observation": {
+        "max_channel_delta": 23,
+        "differing_pixels": 36,
+        "mean_abs": 0.0012563069661458333
+      },
+      "after_forward_vs_reset_observation": {
+        "max_channel_delta": 23,
+        "differing_pixels": 57,
+        "mean_abs": 0.0017649332682291667
+      },
+      "after_forward_vs_refreshed_observation": {
+        "max_channel_delta": 0,
+        "differing_pixels": 0,
+        "mean_abs": 0.0
+      },
+      "refreshed_vs_reset_observation": {
+        "max_channel_delta": 23,
+        "differing_pixels": 57,
+        "mean_abs": 0.0017649332682291667
+      }
+    },
+    {
+      "camera": "robot0_eye_in_hand",
+      "orientation": "identity",
+      "before_forward_vs_reset_observation": {
+        "max_channel_delta": 46,
+        "differing_pixels": 2103,
+        "mean_abs": 0.030064900716145832
+      },
+      "after_forward_vs_reset_observation": {
+        "max_channel_delta": 88,
+        "differing_pixels": 3212,
+        "mean_abs": 0.0541839599609375
+      },
+      "after_forward_vs_refreshed_observation": {
+        "max_channel_delta": 0,
+        "differing_pixels": 0,
+        "mean_abs": 0.0
+      },
+      "refreshed_vs_reset_observation": {
+        "max_channel_delta": 88,
+        "differing_pixels": 3212,
+        "mean_abs": 0.0541839599609375
+      }
+    }
+  ],
+  "derived_pose_changes_from_forward": {
+    "geom_xpos": 6.506585541542209e-06,
+    "geom_xmat": 2.718715435171687e-05,
+    "cam_xpos": 1.5644513865400306e-06,
+    "cam_xmat": 2.601458462792028e-05
+  },
+  "explicit_environment_steps": 0,
+  "no_policy_no_training_no_dev": true,
+  "old_cache_sha256": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+  "state_sha256": "2fd99dcf077ec11b7282de163293ec6c58ef1b099c3cb168d1fa5f608ef972e1",
+  "new_example_sha256": "751f00e31904662b03a0fbd91e9fb8b91d86a5f053ced203fc452b726b04929a",
+  "mask_render_audit": [
+    {
+      "camera": "agentview",
+      "orientation": "identity",
+      "mean_abs_error": 0.0,
+      "max_channel_error": 0,
+      "differing_pixels": 0,
+      "foreground_fraction": 0.28778076171875
+    },
+    {
+      "camera": "robot0_eye_in_hand",
+      "orientation": "identity",
+      "mean_abs_error": 0.0,
+      "max_channel_error": 0,
+      "differing_pixels": 0,
+      "foreground_fraction": 0.4603424072265625
+    }
+  ],
+  "coordinates": {
+    "rgb": "native observation orientation",
+    "fg_view": "actor180degree-rotated orientation",
+    "fg_observation_view": "native observation orientation;pixel-aligned with stored RGB"
+  },
+  "note": "One separately versioned new RGB/state/mask example. Does not replace or prove exact recovery of the old214 frames.",
+  "code_sha256": {
+    "scripts/diagnose_bridge_source_sync.py": "0724488f6b85c6f3df90d5cddf5c9b0a2424649a3671871ec761388ca8428bb0",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "dacsc/smolvla_oracle_probe.py": "aa31864598d0c089487a8f4959b5f4cbe6ef0986f710ec08d38d89bb65bafaef"
+  }
+}
