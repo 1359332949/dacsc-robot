@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/hy-tmp/patch-diag/scripts/run_bridge_stage0.py", line 5, in <module>
+    from probe_bridge_stage0 import OUT, ROOT, write, sha
+  File "/hy-tmp/patch-diag/scripts/probe_bridge_stage0.py", line 7, in <module>
+    from audit_smolvla_causal_source import (ROOT, SOURCE, RECEIPT, RECEIPT_HASH, BASE_HASH,
+  File "/hy-tmp/patch-diag/scripts/audit_smolvla_causal_source.py", line 6, in <module>
+    from phase3_smolvla_common import load_actor,rng_hash
+  File "/hy-tmp/patch-diag/scripts/phase3_smolvla_common.py", line 7, in <module>
+    from roboeval.policies.smolvla import SmolVLAPolicy
+ModuleNotFoundError: No module named 'roboeval'

@@ -1,0 +1,17 @@
+{
+  "decision": "FINITE_PROBE_NO_GO_NOT_IMPOSSIBILITY",
+  "gates": {
+    "L3": {
+      "separation": false,
+      "fixed_bias_oracle_actions": false,
+      "loto_mean_actions": false,
+      "loto_mean_clean": true
+    },
+    "post": {
+      "separation": false,
+      "fixed_bias_oracle_actions": false,
+      "loto_mean_actions": false,
+      "loto_mean_clean": false
+    }
+  }
+}

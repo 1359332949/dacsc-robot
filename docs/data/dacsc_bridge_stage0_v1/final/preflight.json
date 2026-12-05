@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "cut": "L3",
+      "zero_full50_bit_exact": true,
+      "nonzero_full50_finite": true
+    },
+    {
+      "cut": "post",
+      "zero_full50_bit_exact": true,
+      "nonzero_full50_finite": true
+    }
+  ],
+  "native_full50_replay": true,
+  "manifest_sha256": "14be1521a1f3b03582b5d470db4995a306082baff9585d497f8e8a5d5e7d8aa2",
+  "calls": {
+    "encoder": 2,
+    "prefill": 1,
+    "flow": 10
+  }
+}
