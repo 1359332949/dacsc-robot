@@ -51,6 +51,16 @@ def lock():
     return m
 
 
+def make_groups(tape,batch_size):
+    assert len(tape)==6420 and batch_size in (1,2,4,8)
+    groups=[]
+    for epoch in range(30):
+        rows=tape[214*epoch:214*(epoch+1)]
+        for i in range(0,214,batch_size):groups.append((epoch,rows[i:i+batch_size]))
+    assert sum(len(g) for _,g in groups)==6420
+    return groups
+
+
 def train(resume=False):
     m=lock();frames=base.source_frames();receipt=base.read(base.OUT/'cache_receipt.json')
     tape=torch.load(base.OUT/'random_tape.pt',map_location='cpu',weights_only=False)
@@ -72,10 +82,7 @@ def train(resume=False):
             assert len(kept)==start_update;log.write_text(''.join(s+'\n' for s in kept))
     else:assert not latest.exists() and not log.exists()
     clean_cache={k:torch.load(base.OUT/f'cache/clean_t{k[0]}_f{k[1]}.pt',map_location='cpu',weights_only=False)['cache'] for k in frames}
-    groups=[]
-    for epoch in range(30):
-        group=tape[214*epoch:214*(epoch+1)]
-        for i in range(0,214,m['batch_size']):groups.append((epoch,group[i:i+m['batch_size']]))
+    groups=make_groups(tape,m['batch_size'])
     assert len(groups)==m['updates'] and sum(len(g) for _,g in groups)==6420
     params=list(bridge.parameters());started=time.monotonic();draws=sum(len(g) for _,g in groups[:start_update])
     with log.open('a',buffering=1) as stream:
