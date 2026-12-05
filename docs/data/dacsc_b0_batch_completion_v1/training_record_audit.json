@@ -1,0 +1,74 @@
+{
+  "status": "TRAINING_RECORD_AUDIT_PASS_NOT_METHOD_ADMISSION",
+  "updates": 810,
+  "source_draws": 6420,
+  "epochs": 30,
+  "full_draw_order_exact": true,
+  "all30_checkpoints_exist": true,
+  "all_losses_gradnorm_lr_finite": true,
+  "manifest_sha256": "36c26caed08b4b567234b1c4aab735e763128bda072f6e3216a9fc308e18a912",
+  "training_complete_sha256": "d503e8c119809ce8039b55ade036b6a26b1909bcf5cc773ddbd24790612cd375",
+  "epoch_weighted_means": {
+    "1": {
+      "loss": 0.22676150424412003,
+      "feature_bg": 0.2194726112011437,
+      "action_bg": 0.06864333831679041,
+      "feature_clean": 4.512539562238217e-06,
+      "action_clean": 0.0018611206159280683
+    },
+    "10": {
+      "loss": 0.23008320284115907,
+      "feature_bg": 0.222739817104607,
+      "action_bg": 0.06427236141584744,
+      "feature_clean": 0.00014407220802478772,
+      "action_clean": 0.00540874664515048
+    },
+    "20": {
+      "loss": 0.17999156034268204,
+      "feature_bg": 0.1723654420576363,
+      "action_bg": 0.06419305621742089,
+      "feature_clean": 0.00048618343937271665,
+      "action_clean": 0.004913334212500915
+    },
+    "30": {
+      "loss": 0.169691342558439,
+      "feature_bg": 0.1647136035923646,
+      "action_bg": 0.04288325744254567,
+      "feature_clean": 0.00031244453906612555,
+      "action_clean": 0.002271448463314674
+    }
+  },
+  "total_logged_update_seconds": 3877.641515746247,
+  "checkpoint_sha256": {
+    "epoch01.pt": "2c9ff3dbe09737178866897c7f91d2fecf28ff5363fefe33917d0d84510dccdb",
+    "epoch02.pt": "136cf0c4aa9291fabcadd739627c21e387a645f9d5d5e4c11ea065d13fbf64db",
+    "epoch03.pt": "2e8ccb1ebd8111e0af9fa4b13034391f0687891826d4ad35a1d6df52c8b6997a",
+    "epoch04.pt": "e6dc41eb522ee19d980b020759facfed4a764c5581c3014f3274ddcf43c76ba1",
+    "epoch05.pt": "e6b3856a676f342f1ff9cf6c0a56b33263c6f8a18e3c8e923e948537e54b4663",
+    "epoch06.pt": "42074add593bc477fe717aa1401a1b350588227fb90895975dd7ea80ad1dfc89",
+    "epoch07.pt": "2a1777908c69668da37f26b2dbe5d764f14301b90e8d1cc2a7ec18de35405ad5",
+    "epoch08.pt": "1e340ac724d6895b3ce67285cdd606ae0a6093f440f9cc4d02533d73b4be944d",
+    "epoch09.pt": "5ac37e4dd371ab5f3c679b82dedf1db55878e3ea6418a1acc351eb82b5afcc76",
+    "epoch10.pt": "f33e7b36d2b90e2367e2c577e28427bca274af80165828c2f41ff5438340dcba",
+    "epoch11.pt": "4f40c95dcbbc86187754e6f4ef6cb50b6d12904101417fa9c67b4bf0653bc5a0",
+    "epoch12.pt": "fbbabe5cc8e015c89643b7c58252b7bb9049353d2b26f121ce03ce22299a9583",
+    "epoch13.pt": "a9235194788cc58b3c5a668b3cc36c521d0932a0e2bc212e21c91cbc14001f86",
+    "epoch14.pt": "14d8141d59cf085c3fc78278a1b8b63d48e66f9b6dd6f015b362270653deb6a3",
+    "epoch15.pt": "91499ee669641134c7b28de7a2585774fe7ee130d169f01962d3cfa6057109aa",
+    "epoch16.pt": "8bfc4fa6d5ff3c29e8d88b1baa04c8bf42ecc1d192a2caef58ed28c125dc7abf",
+    "epoch17.pt": "077d09771aa5cbd0e10d7bd65435955cb1d0507cf3e7ed4fbb8ef4f9efcb1c90",
+    "epoch18.pt": "6d8909e7852ad6f1d1238a506ebdda9f1bb0cd61f5005862dd9f032e6ee581fc",
+    "epoch19.pt": "b72abb1efd30276f04493c641f6301f52315713aa2bafa0a03d84cf128fe33f6",
+    "epoch20.pt": "9e3b8b864138e13966131453c3bcbc399616b67846113f5bf4df933b881b2252",
+    "epoch21.pt": "31cf1bc302bbf38c5486acce6267479a76e88d4d355bb25248c99652f9da9c90",
+    "epoch22.pt": "ae976a5927e43f3a0869e1d639eb3144ab6e0ca70bffb43eb5bb7f7481cece6e",
+    "epoch23.pt": "e6772824a93b6ac198e60bda86ba366e24972b7eaae90a33a1143c0846d47f74",
+    "epoch24.pt": "f63783c088383daf22df137e8c34d3e7d6c6b101098f30a01a3b42f4249e4574",
+    "epoch25.pt": "ed97fa777586e06d1883bcf8453ec28ab2ae2531cb7542b9513a6eda61faf23d",
+    "epoch26.pt": "e6a8371d7f5c53b82b1f55abe45d8c6a9fa073eb1c5deee5419c0061e92e67b2",
+    "epoch27.pt": "b569184c1fb7e8375dabd7e4ecbf492adad2b039803d3f8317163cb3547b97e7",
+    "epoch28.pt": "15fd0da3d5bfec4d89c1e7e045c4faf036113ee30f7e6a447d10f118c12e5f9b",
+    "epoch29.pt": "950f5438886df7b12d5a34021241540ef31ebfe96cb331896431f63d5780dc87",
+    "epoch30.pt": "e49dfdee5fc8e044a69dac844045a403074a4ded0c15b55e01ce7db5031c2c01"
+  }
+}
