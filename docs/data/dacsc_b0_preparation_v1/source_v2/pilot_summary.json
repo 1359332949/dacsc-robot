@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "compared_source_steps": 14,
+  "explicit_steps_per_arm": 6,
+  "renderer": {
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+  },
+  "parameters_buffers_versions_unchanged": true,
+  "no_training_no_dev_no_blind": true,
+  "scope": "source task0/task7 prefixes;per-exposure exact guards remain mandatory in full capture",
+  "raw_audit_sha256": "c7704b096f0fe93c97c26287d64c90657d0920c673b7cab301f0cc6b52c058e2"
+}

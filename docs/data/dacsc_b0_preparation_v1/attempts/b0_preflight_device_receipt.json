@@ -1,0 +1,24 @@
+{
+  "archive": "/hy-tmp/patch-diag/runs/_attempt_archives/b0_preflight_device_mismatch.tar.gz",
+  "archive_sha256": "b9b5d29a533a8353fb360f2f77a306cebbbb8057d44de40d2559d373330492e4",
+  "files": {
+    "submitted_code_receipt.json": "d0a4d1bc8beedca22cf0b1e7f92bd6bb976cd3adc7595e0728fd6b8d412692bd",
+    "prepare.log": "ba9c9b802e3de3dc7bcec43240900c5c45ab75eff5567cb2441ffa9b4aa2f59f",
+    "manifest.json": "4d4873d3d10a487e998b05d19a37e533ec59020f31ca09d8cf9d4baf8a8894f9",
+    "run.log": "fb18afc695f8f854b17ac44137629a02a6f6e652699283c7dd68a213966dfe7a",
+    "initial_bridge.pt": "eb682d275fe110077a2070b47cb7b43af0fbdfb0ff7fab9f94cd6b2f8f3eefe0",
+    "case0_spec.pt": "760ac7ea83849a889e8664f4bf4460c1b89e45862e03d9f9346b5ff3c2148ca8",
+    "implementation_snapshot/scripts/preflight_b0_losses.py": "e60da0d113ec4a6556a3bab9f0616be487ae3102f3c93dfcbdaabdf6422a3eac",
+    "implementation_snapshot/scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a",
+    "implementation_snapshot/scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "implementation_snapshot/dacsc/post_action_tape.py": "9f7921f9a79f54d17ab63e0c9a43723d01c07785c2c2505a8e2824fdc70fbfc1",
+    "implementation_snapshot/dacsc/post_bridge.py": "f8b5639a73cf5125bc7aac1c7c6b7622cdbf4c8b2b288bb870067ee1569ee8d8",
+    "implementation_snapshot/dacsc/procedural_background.py": "826168d68047b4b6be2c7eed64253a7ec5bb08c29891cb3a162cc08282184fb7",
+    "implementation_snapshot/dacsc/native_action_tape.py": "6a85a11f4538a976326b1d5975e403061b476b2d8aaae3e346d94d13302ba2b2",
+    "implementation_snapshot/dacsc/smolvla_causal_probe.py": "2edc9ee2820884a69ad843938e0b09b7bc34b8a2721bf27f24327be2106c6c48",
+    "implementation_snapshot/docs/DACSC_B0_PREFLIGHT_PROTOCOL.md": "6a2ebcc3e3baa37bee75c07c95b40bfe734b17e15b449dd3f3617d7da986e606",
+    "implementation_snapshot/tests/test_procedural_background.py": "60f616a28b00414d287b8794f47b464c075998ca36ec7d63e03d00265c8b7379"
+  },
+  "retained_directory": "/hy-tmp/patch-diag/runs/dacsc_b0_preflight_v1_device_attempt",
+  "optimizer_steps": 0
+}

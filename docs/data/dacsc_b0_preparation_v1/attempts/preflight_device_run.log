@@ -1,0 +1,22 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+Traceback (most recent call last):
+  File "/hy-tmp/patch-diag/scripts/preflight_b0_losses.py", line 174, in <module>
+    p=argparse.ArgumentParser();p.add_argument('stage',choices=('prepare','run'));args=p.parse_args();globals()[args.stage]()
+  File "/hy-tmp/patch-diag/scripts/preflight_b0_losses.py", line 129, in run
+    clean_cache=capture_native_post(policy,batch,noise);bg_cache=capture_native_post(policy,bg,noise)
+  File "/hy-tmp/patch-diag/dacsc/post_action_tape.py", line 46, in capture_native_post
+    with torch.no_grad():actions=policy.predict_action_chunk(dict(batch),noise=noise.clone())
+  File "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/modeling_smolvla.py", line 419, in predict_action_chunk
+    batch = self._prepare_batch(batch)
+  File "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/modeling_smolvla.py", line 412, in _prepare_batch
+    batch = self.normalize_inputs(batch)
+  File "/hy-tmp/smolvla_venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1776, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/hy-tmp/smolvla_venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1787, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/hy-tmp/smolvla_venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/hy-tmp/lerobot_community_revision/lerobot/common/policies/normalize.py", line 172, in forward
+    batch[key] = (batch[key] - mean) / (std + 1e-8)
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!

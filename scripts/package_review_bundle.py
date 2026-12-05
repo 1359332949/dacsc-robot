@@ -16,6 +16,10 @@ REPORTS={
 DATA=('docs/data/phase4_closeout_20261201/','docs/data/smolvla_actmad_v1/','docs/data/soh_temporal_gate_v1/','docs/data/soh_statefix_v1/','docs/data/soh_subspace_contract_v1/','docs/data/soh_spatial_heldout_v1/','docs/data/soh_object_heldout_v1/','docs/data/soh_spatial9_heldout_v1/','docs/data/soh_spatial9_confirmation_v1/','docs/data/soh_spatial9_confirmation_v2/','docs/data/soh_spatial9_confirmation_v3/')
 
 def choose(path,profile,focus='all'):
+ if focus=='b0-prep':
+  reports=path in ('docs/DACSC_B0_PREPARATION_FINDINGS.md','docs/DACSC_B0_FINAL_PROTOCOL.md','docs/DACSC_B0_PREFLIGHT_PROTOCOL.md','docs/DACSC_SOURCE_V2_PROTOCOL.md') or (path.startswith('docs/data/dacsc_b0_preparation_v1/') and path.endswith(('.json','.png','.log','.md')))
+  code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/exposure_capture.py','dacsc/isolated_segmentation.py','dacsc/post_bridge.py','dacsc/post_action_tape.py','dacsc/procedural_background.py','dacsc/native_action_tape.py','dacsc/smolvla_causal_probe.py','scripts/phase3_smolvla_common.py','scripts/audit_smolvla_causal_source.py','scripts/capture_bridge_source_v2.py','scripts/run_source_v2_capture.py','scripts/preflight_b0_losses.py','scripts/audit_source_v2_native_sequence.py','scripts/audit_source_v2_repeatability.py','scripts/preview_b0_augmentation.py','scripts/export_b0_preparation.py','tests/test_exposure_capture.py','tests/test_procedural_background.py','tests/test_post_action_tape.py','tests/test_post_bridge.py')
+  return reports or (profile=='review' and code)
  if focus=='bridge-stage1-design':
   reports=path in ('docs/DACSC_BRIDGE_STAGE1_MINIMAL_PROTOCOL_DRAFT.md','docs/DACSC_BRIDGE_STAGE1_DESIGN_REVIEW.md') or (path.startswith('docs/data/dacsc_bridge_stage1_design_v1/') and path.endswith(('.json','.json.gz','.log','.md')))
   code=path in ('AGENTS.md','scripts/package_review_bundle.py','dacsc/post_bridge.py','tests/test_post_bridge.py',
@@ -81,12 +85,13 @@ def choose(path,profile,focus='all'):
  report=report or choose(path,'reports','soh-pair')
  report=report or choose(path,'reports','bridge-stage0')
  report=report or choose(path,'reports','bridge-stage1-design')
+ report=report or choose(path,'reports','b0-prep')
  if profile=='reports':return report
  code=path=='AGENTS.md' or path in ('.gitattributes','.gitignore') or (path.startswith(('dacsc/','scripts/','tests/','experiments/','.github/')) and path.endswith(('.py','.sh','.toml','.yaml','.yml','.txt')))
  return code or report
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec','native-census','source-contraction','pixel-canon','soh-pair','bridge-stage0','bridge-stage1-design'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--profile',choices=('review','reports'),default='review');p.add_argument('--focus',choices=('all','source-audit','ameb-spec','native-census','source-contraction','pixel-canon','soh-pair','bridge-stage0','bridge-stage1-design','b0-prep'),default='all');p.add_argument('--ref',default='HEAD');p.add_argument('--out',type=Path,required=True);p.add_argument('--max-mib',type=float,default=5.);a=p.parse_args()
  rev=subprocess.check_output(['git','rev-parse',a.ref+'^{commit}'],cwd=ROOT,text=True).strip()
  tree=subprocess.check_output(['git','ls-tree','-rz',rev],cwd=ROOT).split(b'\0');chosen=[]
  for entry in tree:
@@ -106,7 +111,8 @@ def main():
     records.append(dict(path=name,git_blob=oid,bytes=len(content),sha256=hashlib.sha256(content).hexdigest()))
    manifest=dict(source_commit=rev,profile=a.profile,focus=a.focus,files=records,scope='Exact committed source/reports only; no weights, raw trajectories, .git or nested archives. Not a standalone model/environment distribution.')
    z.writestr('BUNDLE_MANIFEST.json',json.dumps(manifest,indent=2)+'\n')
-   latest = ('Read docs/DACSC_BRIDGE_STAGE1_DESIGN_REVIEW.md and the explicitly DRAFT protocol. The bridge is untrained; source-data mask alignment is NOT ready; preflight PASS is not training or method success.\n' if any(r['path']=='docs/DACSC_BRIDGE_STAGE1_DESIGN_REVIEW.md' for r in records) else '')
+   latest = ('Read docs/DACSC_B0_PREPARATION_FINDINGS.md: preparation only; zero training updates. Source v2 ready, native replay has disclosed limitations. Final protocol is design-frozen; training code/RNG tape still require sealing before training.\n' if a.focus=='b0-prep' else '')
+   latest += ('Read docs/DACSC_BRIDGE_STAGE1_DESIGN_REVIEW.md and the explicitly DRAFT protocol. The bridge is untrained; source-data mask alignment is NOT ready; preflight PASS is not training or method success.\n' if any(r['path']=='docs/DACSC_BRIDGE_STAGE1_DESIGN_REVIEW.md' for r in records) else '')
    latest += ('Read docs/DACSC_BRIDGE_STAGE0_FINDINGS.md for finite source-only subspace and action probes. Oracle references are privileged; audit PASS is not deployment safety and a failed probe does not prove LoRA necessary.\n' if any(r['path']=='docs/DACSC_BRIDGE_STAGE0_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/SOH_PAIR_ABLATION_V1_FINDINGS.md for the completed source-only NO-GO result; data audits PASS does not mean candidate acceptance.\n' if any(r['path']=='docs/SOH_PAIR_ABLATION_V1_FINDINGS.md' for r in records) else '')
    latest += ('Read docs/SOH_PAIR_ABLATION_V1_STATUS.md for a dated progress snapshot and docs/SOH_PAIR_ABLATION_V1_PROTOCOL.md for the fixed experiment. Preflight PASS is not final training/evaluation evidence.\n' if any(r['path']=='docs/SOH_PAIR_ABLATION_V1_STATUS.md' for r in records) else '')
@@ -125,6 +131,7 @@ def main():
    if a.focus=='soh-pair':guide='Paired-state Flow-surrogate loss ablation. Source-only two matched training arms and always-on native diagnostic pipeline;check STATUS before interpreting results. No weights/tensor tapes/raw images or closed-loop success claims.\n'
    if a.focus=='bridge-stage0':guide='Zero-training source-only LOTO subspace/finite-action screen. Fixed-bias oracle and K1 source-mean diagnostic are distinct; no new environment steps, Dev/Blind or automatic LoRA training.\n'
    if a.focus=='bridge-stage1-design':guide='Design/data-readiness audit and untrained nonlinear post-Connector prototype only. No optimizer steps, trained checkpoints, new target trials or Blind access. Do not relabel the single synchronized new RGB/mask demo as recovery of the old214 frames.\n'
+   if a.focus=='b0-prep':guide='Source v2 and five-case native no-update preflight only. No trained B0, target trials, Dev/Blind or policy success results.\n'
    z.writestr('START_HERE.txt',f'Source commit: {rev}\nProfile: {a.profile}\nFocus: {a.focus}\n{latest}{guide}Use BUNDLE_MANIFEST.json for exact included files. Model weights, simulator assets and raw evidence are separate. Reports reflect only this commit.\n')
  finally:
   cat.stdin.close();cat.wait()

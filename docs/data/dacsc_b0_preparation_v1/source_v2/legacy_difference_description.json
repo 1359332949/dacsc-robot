@@ -1,0 +1,238 @@
+{
+  "scope": "descriptive old-versus-v2 differences;not attribution of cause or hook effect",
+  "mismatched_frames": 8,
+  "rows": [
+    {
+      "task": 7,
+      "frame": 11,
+      "step": 66,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.1764705926179886,
+          "nonmatching_elements": 2889,
+          "max_delta_u8": 45,
+          "nonmatching_pixels": 1118
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.35686278343200684,
+          "nonmatching_elements": 15310,
+          "max_delta_u8": 91,
+          "nonmatching_pixels": 8547
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.00023561716079711914,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 12,
+      "step": 72,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.2705882489681244,
+          "nonmatching_elements": 7311,
+          "max_delta_u8": 69,
+          "nonmatching_pixels": 2584
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.3607843518257141,
+          "nonmatching_elements": 29711,
+          "max_delta_u8": 92,
+          "nonmatching_pixels": 15965
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0001603737473487854,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 13,
+      "step": 78,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.29411765933036804,
+          "nonmatching_elements": 6849,
+          "max_delta_u8": 75,
+          "nonmatching_pixels": 2439
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.29411765933036804,
+          "nonmatching_elements": 19150,
+          "max_delta_u8": 75,
+          "nonmatching_pixels": 11007
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0004933774471282959,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 14,
+      "step": 84,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.31372547149658203,
+          "nonmatching_elements": 4530,
+          "max_delta_u8": 80,
+          "nonmatching_pixels": 1730
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.20392155647277832,
+          "nonmatching_elements": 19385,
+          "max_delta_u8": 52,
+          "nonmatching_pixels": 9964
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0008140876889228821,
+          "nonmatching_elements": 7
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 15,
+      "step": 90,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.4117647111415863,
+          "nonmatching_elements": 17338,
+          "max_delta_u8": 105,
+          "nonmatching_pixels": 5867
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.2549019455909729,
+          "nonmatching_elements": 44064,
+          "max_delta_u8": 65,
+          "nonmatching_pixels": 19117
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.00039389729499816895,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 16,
+      "step": 96,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.458823561668396,
+          "nonmatching_elements": 21141,
+          "max_delta_u8": 117,
+          "nonmatching_pixels": 7131
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.3372548818588257,
+          "nonmatching_elements": 35809,
+          "max_delta_u8": 86,
+          "nonmatching_pixels": 15792
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0017995089292526245,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 17,
+      "step": 102,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.48627451062202454,
+          "nonmatching_elements": 24836,
+          "max_delta_u8": 124,
+          "nonmatching_pixels": 8381
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.23529410362243652,
+          "nonmatching_elements": 48848,
+          "max_delta_u8": 60,
+          "nonmatching_pixels": 19819
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0013381987810134888,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    },
+    {
+      "task": 7,
+      "frame": 18,
+      "step": 108,
+      "components": {
+        "observation.images.image": {
+          "tensor_equal": false,
+          "max_abs": 0.5960784554481506,
+          "nonmatching_elements": 24800,
+          "max_delta_u8": 152,
+          "nonmatching_pixels": 8357
+        },
+        "observation.images.image2": {
+          "tensor_equal": false,
+          "max_abs": 0.21568626165390015,
+          "nonmatching_elements": 62373,
+          "max_delta_u8": 55,
+          "nonmatching_pixels": 24292
+        },
+        "observation.state": {
+          "tensor_equal": false,
+          "max_abs": 0.0013167858123779297,
+          "nonmatching_elements": 8
+        },
+        "task": {
+          "equal": true
+        }
+      }
+    }
+  ]
+}

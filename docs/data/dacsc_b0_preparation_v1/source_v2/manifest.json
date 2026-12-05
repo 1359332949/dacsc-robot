@@ -1,0 +1,50 @@
+{
+  "schema": "native_source_exposure_v2",
+  "source_commit": "03049d6b9c9800e5bd98d85c52895106ed323fa6",
+  "code_sha256": {
+    "dacsc/exposure_capture.py": "f06c7c95ab743f6428462654be4a4c313fe1038bc92ce0a51690d0781bfdac10",
+    "dacsc/isolated_segmentation.py": "b77f9f01e6deae6446373baf9ee106462c18a3cc55caa266060c709ce05f09f7",
+    "tests/test_exposure_capture.py": "41ac0c9abb320cbd2e66add53a05f03aaf66277b5b804aadbc73858ad1b1baa3",
+    "scripts/capture_bridge_source_v2.py": "d526123b0879858ac7ec58feb1c8bbf3031238a81f2289812fb64c526f67097b",
+    "docs/DACSC_SOURCE_V2_PROTOCOL.md": "f91078fcf28c24830b523217a101da4b2c79dc01e7c99ea5f71c7e879d6fca53",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a"
+  },
+  "source_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "init_index": 0,
+  "seed": 0,
+  "stride": 6,
+  "max_steps": 220,
+  "max_frames_per_task": 32,
+  "base_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "legacy_receipt_sha256": "a30d47dc15ddc4a72a5ad59a8e6d561a7c1713bfb9ae5c34ebc1d82d8fb29222",
+  "native_libraries": {
+    "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/utils/binding_utils.py": "5ac3c9da0cb9f85d694c6147103268df65151f751612a6c575ae0da4eb4988e4",
+    "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/environments/robot_env.py": "a0b39012c175272a2037a7a66a771d416b905a5a7b847e53c60a0588407398af",
+    "/hy-tmp/patch-diag/runs/repro_baseline_v2_20261126/author_audit/mujoco327/mujoco/renderer.py": "458ed1f75d3b19b328b7e251dc7a7318a97e2d41bca4627773cd6af764abfdd7"
+  },
+  "legacy_caches": {
+    "0": "a24f3ecb4cc9fe649169c54079fa1d59b2088fe0612c9fa9241a1401d1c2c4e9",
+    "1": "4b05c1dc9780127317f7206924ae69fea6d87ab6593543fc52a2d7daf699cf30",
+    "2": "37bc29c9b2cd43463b8145e29bdce58e2786fc9589fa6b337a0e17361d89655d",
+    "3": "afebd818c3c857c02c988149f79a1a790fff43a283d4605d32f4489f91eaf1ae",
+    "4": "8ec320a6c1af376d2c998ac114323ede63276ce7a957e73f3348493d28e9b49a",
+    "5": "669585d42077205253bb140aac510bef7c72890d16cc5624404b52801876908b",
+    "6": "bea91e25d768b43e33a1b2d64c219bcadf81ba46026e25ee19aa7b5c59f318f5",
+    "7": "3ade78cf6f79f497f0dbfb5036e85efbf94b8d23f876a86fa50a68a2b798a9b2",
+    "8": "510f64fc9fac8fe5800507f92444dc66b04eae55867fde1b67c1bf04e62d89c1",
+    "9": "370ebe77ddba43eb2d79b6f3256f6ff9085ebd2823cf4b609bdf5e9d78bbf8ee"
+  },
+  "scope": "native source RGB/seg/state capture;no optimizer,target trials,Dev50 or Blind;not success evaluation"
+}

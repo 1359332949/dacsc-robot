@@ -1,0 +1,36 @@
+{
+  "status": "NATIVE_REPLAY_NOT_BIT_EXACT",
+  "comparisons": [
+    {
+      "task": 3,
+      "lengths": [
+        87,
+        87
+      ],
+      "mismatching_steps": 0,
+      "first_difference": null,
+      "all_equal": true
+    },
+    {
+      "task": 7,
+      "lengths": [
+        112,
+        112
+      ],
+      "mismatching_steps": 50,
+      "first_difference": {
+        "step": 62,
+        "different_keys": [
+          "input_sha256",
+          "rgb_sha256",
+          "action"
+        ]
+      },
+      "all_equal": false
+    }
+  ],
+  "script_sha256": "79a09c209bca93483db981259ed25bb3169d4775389c90cd1efb7058a384ab2b",
+  "no_sidecar_no_training_no_dev_no_blind": true,
+  "note": "Both sequences have no capture sidecar;does not certify universal nondeterminism or identify its underlying mechanism.",
+  "raw_audit_sha256": "36602f6854024b0ceb26fe74f3172dd72032de7a08cd6e67bbcf294aab45a8fa"
+}

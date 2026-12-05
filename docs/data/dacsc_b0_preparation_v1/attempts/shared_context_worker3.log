@@ -1,0 +1,93 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+SOURCE_V2_TASK_COMPLETE 3 15 87
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+[Warning]: datasets path /hy-tmp/LIBERO-vanilla/datasets does not exist!
+Traceback (most recent call last):
+  File "/hy-tmp/patch-diag/scripts/capture_bridge_source_v2.py", line 234, in <module>
+    (lambda:worker(args.shard,args.workers))() if args.stage=='worker' else globals()[args.stage]()
+  File "/hy-tmp/patch-diag/scripts/capture_bridge_source_v2.py", line 234, in <lambda>
+    (lambda:worker(args.shard,args.workers))() if args.stage=='worker' else globals()[args.stage]()
+  File "/hy-tmp/patch-diag/scripts/capture_bridge_source_v2.py", line 152, in worker
+    suite,_,obs=setup_case(task,0)
+  File "/hy-tmp/patch-diag/scripts/phase3_smolvla_common.py", line 69, in setup_case
+    obs=suite.reset(spec)
+  File "/hy-tmp/upstream_repro/harness_pkg/roboeval/suites/libero_spatial.py", line 195, in reset
+    obs, _, _, _ = self._env.step(dummy)
+  File "/hy-tmp/LIBERO-vanilla/libero/libero/envs/env_wrapper.py", line 88, in step
+    return self.env.step(action)
+  File "/hy-tmp/LIBERO-vanilla/libero/libero/envs/bddl_base_domain.py", line 806, in step
+    obs, reward, done, info = super().step(action)
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/environments/base.py", line 395, in step
+    self._update_observables()
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/environments/base.py", line 324, in _update_observables
+    observable.update(timestep=self.model_timestep, obs_cache=self._obs_cache, force=force)
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/utils/observables.py", line 234, in update
+    obs = np.array(self._filter(self._corrupter(self._sensor(obs_cache))))
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/environments/robot_env.py", line 404, in camera_rgb
+    img = self.sim.render(
+  File "/hy-tmp/patch-diag/dacsc/exposure_capture.py", line 92, in render
+    if not np.array_equal(rgb,repeat):raise RuntimeError('exposure sidecar changed repeated native RGB')
+RuntimeError: exposure sidecar changed repeated native RGB
+Exception ignored in: <function MjRenderContext.__del__ at 0x7f652489e9e0>
+Traceback (most recent call last):
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+Exception ignored in: <function EGLGLContext.__del__ at 0x7f652489e830>
+Traceback (most recent call last):
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/hy-tmp/corp_venv/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>

@@ -1,0 +1,38 @@
+{
+  "status": "DATA_READY",
+  "manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "source_tasks": 10,
+  "source_init_indices": [
+    0
+  ],
+  "source_frames": 214,
+  "task_counts": [
+    15,
+    19,
+    32,
+    15,
+    22,
+    32,
+    22,
+    19,
+    17,
+    21
+  ],
+  "source_steps": 1315,
+  "legacy_inputs_equal": 206,
+  "receipt_sha256": {
+    "0": "becea7f6004476976ce95fc87f53cb18e7217b6c059f33677e826f9db06631a3",
+    "1": "3fcff07ffdb252a58d8cb53c1a829ed1579cf4a7c1c7cb63fa8bea933be257f6",
+    "2": "ba38c32201d70430a27c06114a36c5f96c492e49b7b20bf620bbef7b0f3b4d76",
+    "3": "260750744b3f85157cd845c7a16c01fdf2b5aedfbe74e7bafe03c0f17f34961c",
+    "4": "4a38c5d6c4738fceae651db8fc7120d246b5282fb025061aa36731e5163bbc8a",
+    "5": "8d91825125bacf7b3dc7d917e08f7f1db16badf3f35963820e8584a5b3e9f3b7",
+    "6": "addce20ff9995deb19ed549441bb33a54794dc7c076f76deb658da208e2d09fd",
+    "7": "cab5eca4f140df627c1fb6bbded879766ce11b0fbffaa433cfae20bd55bb560a",
+    "8": "47f1d40fc663ffc89b133182d462f1fbaff0a20529fadf97f2a812785af5fe32",
+    "9": "009df4f21be3ce21ea01b70020eb5808dc3a7693bfbfdc321e47cf7f85c423f7"
+  },
+  "pilot_sha256": "c7704b096f0fe93c97c26287d64c90657d0920c673b7cab301f0cc6b52c058e2",
+  "no_training_no_dev_no_blind": true,
+  "note": "Exposure-aligned source v2;not historical full-physics recovery or new success evaluation. Unequal per-task source counts retained."
+}

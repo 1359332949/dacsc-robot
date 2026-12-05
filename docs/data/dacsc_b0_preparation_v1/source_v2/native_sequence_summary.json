@@ -1,0 +1,30 @@
+{
+  "status": "MISMATCH_REQUIRES_ATTRIBUTION",
+  "dataset_manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "script_sha256": "6d263bf331e8be62367ab16ecaf422dcbe2983a01be63a3a1c1745bf5b2ef3c3",
+  "source_only_no_training_no_dev_no_blind": true,
+  "note": "Contemporaneous unhooked3->7 sequence againstv2;does not by itself identify why historical214 differs.",
+  "rows": [
+    {
+      "task": 3,
+      "source_steps": 87,
+      "sampled_inputs_checked": 15,
+      "all_equal": true,
+      "mismatch_count": 0,
+      "first_mismatch": null
+    },
+    {
+      "task": 7,
+      "source_steps": 112,
+      "sampled_inputs_checked": 19,
+      "all_equal": false,
+      "mismatch_count": 69,
+      "first_mismatch": {
+        "step": 53,
+        "kind": "action",
+        "max_abs": 0.004094421863555908
+      }
+    }
+  ],
+  "raw_audit_sha256": "d71a384943cb4831d6caecf24f468060c39f020fc43083639aee6939cf8447d0"
+}

@@ -1,0 +1,60 @@
+{
+  "source_task": 0,
+  "source_frame": 0,
+  "sidecar_sha256": "b2580f6df9b9e07a8ca5442398cbdc5adf24b27833a357b1c6b2cc50ea101a07",
+  "rows": [
+    {
+      "view": 0,
+      "hard_proof": {
+        "foreground_bit_exact": true,
+        "alpha_foreground_max": 0.0,
+        "no_effect": false,
+        "background_changed_fraction": 1.0,
+        "alpha_background_mean": 0.9572078585624695,
+        "shade_min": 1.0,
+        "shade_max": 1.0,
+        "approximation": "source RGB-luma guidance plus blending;not exact preservation of physical shadows"
+      },
+      "shade_proof": {
+        "foreground_bit_exact": true,
+        "alpha_foreground_max": 0.0,
+        "no_effect": false,
+        "background_changed_fraction": 1.0,
+        "alpha_background_mean": 0.5743247270584106,
+        "shade_min": 0.4000000059604645,
+        "shade_max": 1.270110845565796,
+        "approximation": "source RGB-luma guidance plus blending;not exact preservation of physical shadows"
+      },
+      "hard_spec_sha256": "18794543e3445a4fe8b69da24079d74aee5b2d985c80b62644298440e4092ed8",
+      "shade_spec_sha256": "4d555bb07fa537924f64145a9b4d346ca0733e0279cfed607da0f9d736e345d3"
+    },
+    {
+      "view": 1,
+      "hard_proof": {
+        "foreground_bit_exact": true,
+        "alpha_foreground_max": 0.0,
+        "no_effect": false,
+        "background_changed_fraction": 1.0,
+        "alpha_background_mean": 0.9350717067718506,
+        "shade_min": 1.0,
+        "shade_max": 1.0,
+        "approximation": "source RGB-luma guidance plus blending;not exact preservation of physical shadows"
+      },
+      "shade_proof": {
+        "foreground_bit_exact": true,
+        "alpha_foreground_max": 0.0,
+        "no_effect": false,
+        "background_changed_fraction": 1.0,
+        "alpha_background_mean": 0.5610430240631104,
+        "shade_min": 0.4000000059604645,
+        "shade_max": 1.0838977098464966,
+        "approximation": "source RGB-luma guidance plus blending;not exact preservation of physical shadows"
+      },
+      "hard_spec_sha256": "a072eb779dac24df2874fe2a23e127f9a1d6e8cc160fc1a376ee6a987070448f",
+      "shade_spec_sha256": "c4c9b0aa6785b517eafd0786b0b017d7e14e40b0e874369f3479ca9c0b5e5422"
+    }
+  ],
+  "figure_sha256": "dc9e84933feb0afde2075ff5e6d13596ad860aa507d1e8b5970db42e98cd700d",
+  "script_sha256": "099bff4b7e3dc9806a7fa30bdf0d92d7659890561d5b58d125385d5c44040a0a",
+  "scope": "one predetermined matched-texture illustration;not trained performance or a physical lighting proof"
+}

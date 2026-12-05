@@ -1,0 +1,74 @@
+{
+  "schema": "b0_no_update_preflight_v1",
+  "source_commit": "161242f42a483ab61d0ed9e70895d62a8af181f5",
+  "code_sha256": {
+    "scripts/preflight_b0_losses.py": "dd571bd967317678babd454dba379ee1b09145767874fe2b81f6331bec1e87b5",
+    "dacsc/post_action_tape.py": "9f7921f9a79f54d17ab63e0c9a43723d01c07785c2c2505a8e2824fdc70fbfc1",
+    "dacsc/post_bridge.py": "f8b5639a73cf5125bc7aac1c7c6b7622cdbf4c8b2b288bb870067ee1569ee8d8",
+    "dacsc/procedural_background.py": "826168d68047b4b6be2c7eed64253a7ec5bb08c29891cb3a162cc08282184fb7",
+    "docs/DACSC_B0_PREFLIGHT_PROTOCOL.md": "6a2ebcc3e3baa37bee75c07c95b40bfe734b17e15b449dd3f3617d7da986e606",
+    "tests/test_procedural_background.py": "60f616a28b00414d287b8794f47b464c075998ca36ec7d63e03d00265c8b7379",
+    "scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "dacsc/native_action_tape.py": "6a85a11f4538a976326b1d5975e403061b476b2d8aaae3e346d94d13302ba2b2",
+    "dacsc/smolvla_causal_probe.py": "2edc9ee2820884a69ad843938e0b09b7bc34b8a2721bf27f24327be2106c6c48"
+  },
+  "dataset_audit_sha256": "ec7eda45a839bd7d77d65ca966e42c18db1d765bc576721043a4ded0bd43f4a6",
+  "dataset_manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "task_receipt_sha256": {
+    "0": "becea7f6004476976ce95fc87f53cb18e7217b6c059f33677e826f9db06631a3",
+    "1": "3fcff07ffdb252a58d8cb53c1a829ed1579cf4a7c1c7cb63fa8bea933be257f6",
+    "2": "ba38c32201d70430a27c06114a36c5f96c492e49b7b20bf620bbef7b0f3b4d76",
+    "3": "260750744b3f85157cd845c7a16c01fdf2b5aedfbe74e7bafe03c0f17f34961c",
+    "4": "4a38c5d6c4738fceae651db8fc7120d246b5282fb025061aa36731e5163bbc8a"
+  },
+  "cases": [
+    {
+      "task": 0,
+      "frame": 0,
+      "family": "fourier",
+      "recipe": "hard",
+      "noise_seed": 31000000
+    },
+    {
+      "task": 1,
+      "frame": 0,
+      "family": "fractal",
+      "recipe": "shade_mix",
+      "noise_seed": 31000001
+    },
+    {
+      "task": 2,
+      "frame": 0,
+      "family": "stripes",
+      "recipe": "hard",
+      "noise_seed": 31000002
+    },
+    {
+      "task": 3,
+      "frame": 0,
+      "family": "wood",
+      "recipe": "shade_mix",
+      "noise_seed": 31000003
+    },
+    {
+      "task": 4,
+      "frame": 0,
+      "family": "checker",
+      "recipe": "shade_mix",
+      "noise_seed": 31000004
+    }
+  ],
+  "native_code_sha256": {
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/modeling_smolvla.py": "66b69b8fa8ae7f2a53d514b8366d17498804452a5d62cf168a4bd018a37caf7c",
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/smolvlm_with_expert.py": "10a3c3cd28a7526dd55681a0d5c74631284f3c1dfa4d9ad3a9194ee1dfc6b6a3",
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/normalize.py": "d293546b6e42fb816b1a385aa0bb50ff2834826447f3dac648bdb42c4a08760f"
+  },
+  "initialization_seed": 0,
+  "stress_seed": 20261205,
+  "stress_up_std": 0.005,
+  "lambda_rule": "median of five zero-init gradient norm F/A;must be finite in[.001,1000];Clean multiplier1",
+  "base_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "optimizer_steps": 0,
+  "no_style_outcomes_no_dev_no_blind": true
+}
