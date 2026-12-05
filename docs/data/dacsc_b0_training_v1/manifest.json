@@ -1,0 +1,57 @@
+{
+  "schema": "dacsc_b0_training_v1",
+  "source_commit": "4003e235477efb57447e4dc37a26445a3fe8e33a",
+  "code_sha256": {
+    "scripts/train_dacsc_b0.py": "8bc805630dfd54ef09cfa49575006ebff207204b7c4c39d826eb6fe2f7a7e06e",
+    "scripts/run_dacsc_b0.py": "5544bdf4f65c40fb6e990b54021231fa119fdf5862b2282e52f501432de426c0",
+    "dacsc/b0_training_plan.py": "3d28d6a3753737743ef2b8bb03be6d720289246911003aab8133609861e2a45e",
+    "dacsc/post_bridge.py": "f8b5639a73cf5125bc7aac1c7c6b7622cdbf4c8b2b288bb870067ee1569ee8d8",
+    "dacsc/post_action_tape.py": "9f7921f9a79f54d17ab63e0c9a43723d01c07785c2c2505a8e2824fdc70fbfc1",
+    "dacsc/procedural_background.py": "826168d68047b4b6be2c7eed64253a7ec5bb08c29891cb3a162cc08282184fb7",
+    "dacsc/native_action_tape.py": "6a85a11f4538a976326b1d5975e403061b476b2d8aaae3e346d94d13302ba2b2",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "scripts/audit_smolvla_causal_source.py": "d0d1e8e0088624ab459493dc4e212ed7fd88e0b56f89807827a178654835fd0a",
+    "dacsc/smolvla_causal_probe.py": "2edc9ee2820884a69ad843938e0b09b7bc34b8a2721bf27f24327be2106c6c48",
+    "docs/DACSC_B0_FINAL_PROTOCOL.md": "139d52edaa66c5f6ec1fdac7399fd350828721f9899a975af715d751a65e18e7",
+    "docs/DACSC_B0_RUN_PROTOCOL.md": "f383b586d3473284a2369a3ae27be8a49948d416ed9d225920c366253628f71d",
+    "tests/test_b0_training_plan.py": "ce92471b6282a5bc5e0bd7f1cc8968d2e92138aa81d908eccc13312909201422"
+  },
+  "data_manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "data_audit_sha256": "ec7eda45a839bd7d77d65ca966e42c18db1d765bc576721043a4ded0bd43f4a6",
+  "preflight_summary_sha256": "435f28e176c4e25e69350f595f1b40aea3a1b3686aca357faaba677d72d17ba9",
+  "initial_checkpoint_sha256": "eb682d275fe110077a2070b47cb7b43af0fbdfb0ff7fab9f94cd6b2f8f3eefe0",
+  "random_tape_sha256": "547f594608b6963a0453d7c05acf3d7e859cd267ec72a2b2a0b2f5c2ced4e519",
+  "native_code_sha256": {
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/modeling_smolvla.py": "66b69b8fa8ae7f2a53d514b8366d17498804452a5d62cf168a4bd018a37caf7c",
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/smolvla/smolvlm_with_expert.py": "10a3c3cd28a7526dd55681a0d5c74631284f3c1dfa4d9ad3a9194ee1dfc6b6a3",
+    "/hy-tmp/lerobot_community_revision/lerobot/common/policies/normalize.py": "d293546b6e42fb816b1a385aa0bb50ff2834826447f3dac648bdb42c4a08760f"
+  },
+  "base_parameter_sha256": "2910e8f470bee65604f66083efb5425e0551cc4533ce57dbb15116db88bcca4b",
+  "updates": 6420,
+  "epochs": 30,
+  "source_frames": 214,
+  "lambda_action": 0.10331801156527444,
+  "lambda_clean": 1.0,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "T_max": 6420,
+    "eta_min": 0.0
+  },
+  "clip_grad_norm": 1.0,
+  "microbatch": 1,
+  "scheduler_step_after_optimizer": true,
+  "background_clean_sequential_backward": true,
+  "final_epoch_only": true,
+  "no_dev_no_blind_no_stage1b": true,
+  "cache_must_be_fully_sealed_before_updates": true
+}
