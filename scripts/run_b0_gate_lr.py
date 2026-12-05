@@ -1,5 +1,5 @@
 """Matched108-step source-only gate learning-rate diagnostic; no target evaluation."""
-import argparse,copy,dataclasses,hashlib,json,os,signal,subprocess,sys,time,traceback
+import argparse,copy,dataclasses,gc,hashlib,json,os,signal,subprocess,sys,time,traceback
 from pathlib import Path
 import numpy as np
 import torch
@@ -232,7 +232,11 @@ def report():
 
 
 def all_stages():
-    prepare();preflight();children=[];start=time.monotonic()
+    prepare();preflight();gc.collect();torch.cuda.empty_cache()
+    assert torch.cuda.memory_allocated()<512*2**20,'preflight supervisor retained live model tensors'
+    free=int(subprocess.check_output(['nvidia-smi','--query-gpu=memory.free','--format=csv,noheader,nounits'],text=True).strip())
+    assert free>=23000,('insufficient free GPU memory for both fixed B8 arms',free)
+    children=[];start=time.monotonic()
     try:
         for name in ARMS:
             dest=OUT/name;dest.mkdir(exist_ok=True)
