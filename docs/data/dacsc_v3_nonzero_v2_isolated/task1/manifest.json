@@ -1,0 +1,35 @@
+{
+  "script_sha256": "b2c15775898196bd34502e5c6e28d6e831e0b81ada60679c37c565007447d8bd",
+  "actor_source_sha256": "749fc880851a791c2c01f89b853fc7a4384dfc882b93f81ab617bd932de97d4b",
+  "frame_indices": [
+    1,
+    11
+  ],
+  "steps": [
+    6,
+    66
+  ],
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "family": "stripes",
+  "no_policy_weights_loaded": true,
+  "orientation_scope": "real _build_observation image path; synthetic proprio only for image test; original batch preserved",
+  "dependencies": {
+    "dacsc/exposure_capture.py": "f06c7c95ab743f6428462654be4a4c313fe1038bc92ce0a51690d0781bfdac10",
+    "dacsc/isolated_segmentation.py": "b77f9f01e6deae6446373baf9ee106462c18a3cc55caa266060c709ce05f09f7",
+    "dacsc/procedural_background.py": "826168d68047b4b6be2c7eed64253a7ec5bb08c29891cb3a162cc08282184fb7",
+    "scripts/audit_dacsc_v3_feasibility.py": "0bd2370db4246453c65544902c58d521a26d17d5f0b9a737a1202bf6077aaee9",
+    "scripts/seal_dacsc_v3_source_plan_v2.py": "82552672e9051256889d5c6e043e66460d1eb56b704b5d15af824da50f1a8c9b",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0"
+  }
+}

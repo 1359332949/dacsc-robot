@@ -1,0 +1,21 @@
+{
+  "status": "INCOMPLETE_NOT_ZERO_OVERLAP_PASS",
+  "metadata_only": true,
+  "files": {
+    "docs/data/static_visual_v2_suite/final/dev_manifest.json": "d3e0d8c642cd215c879d2f0174663ff5ec585cd5c6d6b531a213c26e9fb982c0",
+    "docs/data/static_visual_v2_suite/final/blind_manifest.json": "fa239db22933e2e62608c9cb08521577c3c76b758925c0da18ad49533c666b1f"
+  },
+  "dev_case_count": 100,
+  "dev_init_index_counts": {
+    "0": 100
+  },
+  "local_blind_manifest_cases": 0,
+  "no_global_blind_absence_claim": true,
+  "no_rgb_actions_outcomes_opened": true,
+  "missing": [
+    "complete physical-state exclusion catalog",
+    "candidate train/validation physical coordinates",
+    "old32 displaced-endpoint coordinates and distance proof",
+    "contact/support validity for new geometry pairs"
+  ]
+}

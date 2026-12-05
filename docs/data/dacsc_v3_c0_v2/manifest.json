@@ -1,0 +1,30 @@
+{
+  "script_sha256": "24ccc07bac4682182c74b35a4803471bdfde419517c77ed282d6e486cb0f155c",
+  "plan_seal_sha256": "0500464f8186a7771d7b9e17a1bc9c805792beebdeb8e94b9aad6e685291ac7d",
+  "stage": "PHYSICS_BEFORE_VLA",
+  "mujoco_version": "3.2.7",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "init_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "no_policy_loaded": true,
+  "no_policy_outputs": true,
+  "old32_reference": "reconstructed canonical init0 + archived offsets; not archived full-state proof",
+  "threshold_source_xy_m": 0.005,
+  "offset_m": 0.015,
+  "penetration_tolerance_m": 0.0001
+}

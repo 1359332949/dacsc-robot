@@ -1,0 +1,35 @@
+{
+  "schema": "dacsc_v3_source_plan_v1",
+  "status": "DESIGN_SEALED_COLLECTION_NOT_ADMITTED",
+  "seed": 20261205,
+  "source_only": true,
+  "actual_new_capture_count": 0,
+  "actual_training_updates": 0,
+  "scheduled_draws": 6420,
+  "planned_updates": 810,
+  "batch_size": 8,
+  "blocks": 30,
+  "block_draws": 214,
+  "training_source_state_upper_bound": 360,
+  "source_validation_state_upper_bound": 120,
+  "new_geometry_candidate_pairs": 40,
+  "arms": [
+    "A00_single_2d",
+    "A10_single_3d",
+    "A11_multi_3d"
+  ],
+  "code_sha256": {
+    "scripts/seal_dacsc_v3_source_plan.py": "a7c01eac24ee8e1e106cb17e26a3e72eff5b9b8333b816fe84f13e792ca10957",
+    "docs/DACSC_V3_SOURCE_PROTOCOL.md": "280fb675aed8ae2d7108b88f8719ad39db11660c084111657345abd7dceb279c",
+    "docs/DACSC_V3_SOURCE_REVIEW.md": "ad6f27eb64b81bc5eacd1d1e3e743c90e72f8628c7ebd77dfa24cc26acacee77"
+  },
+  "artifact_sha256": {
+    "planned_draws.json": "c776f418cacdea2891dadd419023e64a304f4d92f76c5a5fa559d25a7a17157b",
+    "candidate_cases.json": "3fe617f657f11e19c5987c5ee92142ae3dd7493f1f64414f0276b2cace5ad20e",
+    "analytical_counterexample.json": "9f8cfaa87d451f2c9d365436a29a861cba89baa9fb8927c3c8b80a77a4f06261",
+    "exclusion_metadata_status.json": "f1fff394a1367b35fb3a8b36595c1c82a9c425aeb420289bbc8484da8e0c38b4",
+    "literature_receipt.json": "14c7650a9ccb2e453e28a6c819e1a0a291f028e360639cbb95db9aeff1a08313"
+  },
+  "prerequisite_status": "PENDING_C0_EXCLUSIONS_NONZERO_FRAME_ORIENTATION_CACHE_PREFLIGHT",
+  "no_collection_training_or_target_evaluation_authorized_by_this_seal": true
+}

@@ -1,0 +1,612 @@
+{
+  "rows": [
+    {
+      "task": 0,
+      "frame": 1,
+      "step": 6,
+      "scope": "table-only",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 29275,
+          "two_d_changed": 29275,
+          "three_d_changed": 29954,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.47614330741134336,
+            "luma_std": 0.1969197738535998,
+            "neighbor_difference": 0.01200196617887351
+          },
+          "two_d_metric": {
+            "luma_mean": 0.4464063702871285,
+            "luma_std": 0.21676650186735533,
+            "neighbor_difference": 0.04054108269655902
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4182824543313419,
+            "luma_std": 0.19206016621021632,
+            "neighbor_difference": 0.03113555190311418
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 34088,
+          "two_d_changed": 34088,
+          "three_d_changed": 35587,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.516035823842965,
+            "luma_std": 0.24192564247788587,
+            "neighbor_difference": 0.016468431108227603
+          },
+          "two_d_metric": {
+            "luma_mean": 0.4516609803801892,
+            "luma_std": 0.2457476176061154,
+            "neighbor_difference": 0.04897771204584775
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4392808348412607,
+            "luma_std": 0.23725506729114249,
+            "neighbor_difference": 0.03150303854887543
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "table": 4902912063362428176
+      }
+    },
+    {
+      "task": 0,
+      "frame": 1,
+      "step": 6,
+      "scope": "wall-only",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 16667,
+          "two_d_changed": 16667,
+          "three_d_changed": 17379,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.47614330741134336,
+            "luma_std": 0.1969197738535998,
+            "neighbor_difference": 0.01200196617887351
+          },
+          "two_d_metric": {
+            "luma_mean": 0.51294895608341,
+            "luma_std": 0.22079268690715056,
+            "neighbor_difference": 0.02925011824178201
+          },
+          "three_d_metric": {
+            "luma_mean": 0.43831991374894685,
+            "luma_std": 0.21607660611368373,
+            "neighbor_difference": 0.025035123858612073
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 0,
+          "two_d_changed": 0,
+          "three_d_changed": 0,
+          "two_d_no_effect": true,
+          "three_d_no_effect": true,
+          "clean_metric": {
+            "luma_mean": 0.516035823842965,
+            "luma_std": 0.24192564247788587,
+            "neighbor_difference": 0.016468431108227603
+          },
+          "two_d_metric": {
+            "luma_mean": 0.516035823842965,
+            "luma_std": 0.24192564247788587,
+            "neighbor_difference": 0.016468431108227603
+          },
+          "three_d_metric": {
+            "luma_mean": 0.516035823842965,
+            "luma_std": 0.24192564247788587,
+            "neighbor_difference": 0.016468431108227603
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "wall": 157821415352877998
+      }
+    },
+    {
+      "task": 0,
+      "frame": 1,
+      "step": 6,
+      "scope": "table+wall",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 45942,
+          "two_d_changed": 45942,
+          "three_d_changed": 47303,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.47614330741134336,
+            "luma_std": 0.1969197738535998,
+            "neighbor_difference": 0.01200196617887351
+          },
+          "two_d_metric": {
+            "luma_mean": 0.48321201895919497,
+            "luma_std": 0.24320506596222594,
+            "neighbor_difference": 0.05778923475946751
+          },
+          "three_d_metric": {
+            "luma_mean": 0.38045905579810047,
+            "luma_std": 0.20105872493087806,
+            "neighbor_difference": 0.04409148519800077
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 34088,
+          "two_d_changed": 34088,
+          "three_d_changed": 35587,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.516035823842965,
+            "luma_std": 0.24192564247788587,
+            "neighbor_difference": 0.016468431108227603
+          },
+          "two_d_metric": {
+            "luma_mean": 0.4516609803801892,
+            "luma_std": 0.2457476176061154,
+            "neighbor_difference": 0.04897771204584775
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4392808348412607,
+            "luma_std": 0.23725506729114249,
+            "neighbor_difference": 0.03150303854887543
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "table": 4902912063362428176,
+        "wall": 157821415352877998
+      }
+    },
+    {
+      "task": 0,
+      "frame": 11,
+      "step": 66,
+      "scope": "table-only",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 26965,
+          "two_d_changed": 26965,
+          "three_d_changed": 27598,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.46718091605392154,
+            "luma_std": 0.2061142877355409,
+            "neighbor_difference": 0.014437046923058439
+          },
+          "two_d_metric": {
+            "luma_mean": 0.4382142445403454,
+            "luma_std": 0.21728858666471312,
+            "neighbor_difference": 0.019972282637687428
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4159538998831955,
+            "luma_std": 0.20058304683980951,
+            "neighbor_difference": 0.017639277207083814
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 38049,
+          "two_d_changed": 38049,
+          "three_d_changed": 38360,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.5668699366072113,
+            "luma_std": 0.21936366232930807,
+            "neighbor_difference": 0.021243455906382165
+          },
+          "two_d_metric": {
+            "luma_mean": 0.48664434339336327,
+            "luma_std": 0.2252254671545306,
+            "neighbor_difference": 0.028488058667339486
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4962360074989468,
+            "luma_std": 0.22985223538625957,
+            "neighbor_difference": 0.02247360984957708
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "table": 4772463588924158428
+      }
+    },
+    {
+      "task": 0,
+      "frame": 11,
+      "step": 66,
+      "scope": "wall-only",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 14371,
+          "two_d_changed": 14371,
+          "three_d_changed": 15157,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.46718091605392154,
+            "luma_std": 0.2061142877355409,
+            "neighbor_difference": 0.014437046923058439
+          },
+          "two_d_metric": {
+            "luma_mean": 0.5128689222986558,
+            "luma_std": 0.23275363293101456,
+            "neighbor_difference": 0.022346737438725492
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4411694338211359,
+            "luma_std": 0.21908921960229566,
+            "neighbor_difference": 0.024026125216262975
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 0,
+          "two_d_changed": 0,
+          "three_d_changed": 0,
+          "two_d_no_effect": true,
+          "three_d_no_effect": true,
+          "clean_metric": {
+            "luma_mean": 0.5668699366072113,
+            "luma_std": 0.21936366232930807,
+            "neighbor_difference": 0.021243455906382165
+          },
+          "two_d_metric": {
+            "luma_mean": 0.5668699366072113,
+            "luma_std": 0.21936366232930807,
+            "neighbor_difference": 0.021243455906382165
+          },
+          "three_d_metric": {
+            "luma_mean": 0.5668699366072113,
+            "luma_std": 0.21936366232930807,
+            "neighbor_difference": 0.021243455906382165
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "wall": 6956163994616490379
+      }
+    },
+    {
+      "task": 0,
+      "frame": 11,
+      "step": 66,
+      "scope": "table+wall",
+      "views": [
+        {
+          "view": 0,
+          "restored": true,
+          "visible_target_pixels": 41336,
+          "two_d_changed": 41336,
+          "three_d_changed": 42725,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.46718091605392154,
+            "luma_std": 0.2061142877355409,
+            "neighbor_difference": 0.014437046923058439
+          },
+          "two_d_metric": {
+            "luma_mean": 0.48390225078507965,
+            "luma_std": 0.24809744631214467,
+            "neighbor_difference": 0.02788197315335448
+          },
+          "three_d_metric": {
+            "luma_mean": 0.38994245149500234,
+            "luma_std": 0.20757807854104307,
+            "neighbor_difference": 0.027175585628123798
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        },
+        {
+          "view": 1,
+          "restored": true,
+          "visible_target_pixels": 38049,
+          "two_d_changed": 38049,
+          "three_d_changed": 38360,
+          "two_d_no_effect": false,
+          "three_d_no_effect": false,
+          "clean_metric": {
+            "luma_mean": 0.5668699366072113,
+            "luma_std": 0.21936366232930807,
+            "neighbor_difference": 0.021243455906382165
+          },
+          "two_d_metric": {
+            "luma_mean": 0.48664434339336327,
+            "luma_std": 0.2252254671545306,
+            "neighbor_difference": 0.028488058667339486
+          },
+          "three_d_metric": {
+            "luma_mean": 0.4962360074989468,
+            "luma_std": 0.22985223538625957,
+            "neighbor_difference": 0.02247360984957708
+          },
+          "archived_rgb_equal": true,
+          "actor_orientation_pass": true
+        }
+      ],
+      "materials": [
+        {
+          "surface": "table",
+          "material": 1,
+          "texrepeat": [
+            1.0,
+            1.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            2
+          ]
+        },
+        {
+          "surface": "wall",
+          "material": 3,
+          "texrepeat": [
+            3.0,
+            3.0
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "textures": [
+            4
+          ]
+        }
+      ],
+      "camera_exposures_equal": true,
+      "integration_and_derived_restore": true,
+      "material_seeds": {
+        "table": 4772463588924158428,
+        "wall": 6956163994616490379
+      }
+    }
+  ]
+}

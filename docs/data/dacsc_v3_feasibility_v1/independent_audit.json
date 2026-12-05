@@ -1,0 +1,543 @@
+{
+  "status": "PASS",
+  "scope": "artifact hashes; source input hashes; raw restoration and changed-pixel counts; not independent re-render",
+  "manifest_sha256": "8fca995f2a6cde8cdb5395c9b2aae807e9a583b2a559cc7bb85ad33373a8bf72",
+  "summary_sha256": "78f752b2438b04475d6c060283d876001aa691a2eff18d86f925f23da7133f45",
+  "verifier_sha256": "e9e3f36f0546df8152e27783f4381895bd2599c9aa6a8d6b7942a921bdc2eb35",
+  "restore_checks": 60,
+  "source_frames": 214,
+  "tasks": [
+    {
+      "task": 0,
+      "source_hashes_unchanged": true,
+      "frames": 15
+    },
+    {
+      "task": 1,
+      "source_hashes_unchanged": true,
+      "frames": 19
+    },
+    {
+      "task": 2,
+      "source_hashes_unchanged": true,
+      "frames": 32
+    },
+    {
+      "task": 3,
+      "source_hashes_unchanged": true,
+      "frames": 15
+    },
+    {
+      "task": 4,
+      "source_hashes_unchanged": true,
+      "frames": 22
+    },
+    {
+      "task": 5,
+      "source_hashes_unchanged": true,
+      "frames": 32
+    },
+    {
+      "task": 6,
+      "source_hashes_unchanged": true,
+      "frames": 22
+    },
+    {
+      "task": 7,
+      "source_hashes_unchanged": true,
+      "frames": 19
+    },
+    {
+      "task": 8,
+      "source_hashes_unchanged": true,
+      "frames": 17
+    },
+    {
+      "task": 9,
+      "source_hashes_unchanged": true,
+      "frames": 21
+    }
+  ],
+  "checks": [
+    {
+      "task": 0,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29954,
+      "foreground_changed": 351
+    },
+    {
+      "task": 0,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 34796,
+      "foreground_changed": 415
+    },
+    {
+      "task": 0,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17530,
+      "foreground_changed": 694
+    },
+    {
+      "task": 0,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 0,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 47454,
+      "foreground_changed": 1044
+    },
+    {
+      "task": 0,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 34796,
+      "foreground_changed": 415
+    },
+    {
+      "task": 1,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29631,
+      "foreground_changed": 405
+    },
+    {
+      "task": 1,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 37514,
+      "foreground_changed": 517
+    },
+    {
+      "task": 1,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17334,
+      "foreground_changed": 595
+    },
+    {
+      "task": 1,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 1,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 46941,
+      "foreground_changed": 999
+    },
+    {
+      "task": 1,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 37514,
+      "foreground_changed": 517
+    },
+    {
+      "task": 2,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29849,
+      "foreground_changed": 400
+    },
+    {
+      "task": 2,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 34776,
+      "foreground_changed": 542
+    },
+    {
+      "task": 2,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17321,
+      "foreground_changed": 617
+    },
+    {
+      "task": 2,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 2,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 47165,
+      "foreground_changed": 1012
+    },
+    {
+      "task": 2,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 34776,
+      "foreground_changed": 542
+    },
+    {
+      "task": 3,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 30600,
+      "foreground_changed": 320
+    },
+    {
+      "task": 3,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 36316,
+      "foreground_changed": 546
+    },
+    {
+      "task": 3,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17394,
+      "foreground_changed": 594
+    },
+    {
+      "task": 3,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 3,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 47970,
+      "foreground_changed": 912
+    },
+    {
+      "task": 3,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 36316,
+      "foreground_changed": 546
+    },
+    {
+      "task": 4,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29023,
+      "foreground_changed": 320
+    },
+    {
+      "task": 4,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 36925,
+      "foreground_changed": 411
+    },
+    {
+      "task": 4,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17116,
+      "foreground_changed": 344
+    },
+    {
+      "task": 4,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 4,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 46139,
+      "foreground_changed": 664
+    },
+    {
+      "task": 4,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 36925,
+      "foreground_changed": 411
+    },
+    {
+      "task": 5,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 30019,
+      "foreground_changed": 376
+    },
+    {
+      "task": 5,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 35942,
+      "foreground_changed": 507
+    },
+    {
+      "task": 5,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17350,
+      "foreground_changed": 547
+    },
+    {
+      "task": 5,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 5,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 47342,
+      "foreground_changed": 899
+    },
+    {
+      "task": 5,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 35942,
+      "foreground_changed": 507
+    },
+    {
+      "task": 6,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29894,
+      "foreground_changed": 385
+    },
+    {
+      "task": 6,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 36465,
+      "foreground_changed": 545
+    },
+    {
+      "task": 6,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 16985,
+      "foreground_changed": 241
+    },
+    {
+      "task": 6,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 6,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 46864,
+      "foreground_changed": 622
+    },
+    {
+      "task": 6,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 36465,
+      "foreground_changed": 545
+    },
+    {
+      "task": 7,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 31122,
+      "foreground_changed": 266
+    },
+    {
+      "task": 7,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 37474,
+      "foreground_changed": 395
+    },
+    {
+      "task": 7,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17008,
+      "foreground_changed": 189
+    },
+    {
+      "task": 7,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 7,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 48128,
+      "foreground_changed": 453
+    },
+    {
+      "task": 7,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 37474,
+      "foreground_changed": 395
+    },
+    {
+      "task": 8,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 29762,
+      "foreground_changed": 431
+    },
+    {
+      "task": 8,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 36578,
+      "foreground_changed": 389
+    },
+    {
+      "task": 8,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17382,
+      "foreground_changed": 618
+    },
+    {
+      "task": 8,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 8,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 47112,
+      "foreground_changed": 1017
+    },
+    {
+      "task": 8,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 36578,
+      "foreground_changed": 389
+    },
+    {
+      "task": 9,
+      "variant": "table-only",
+      "view": 0,
+      "restored": true,
+      "changed": 31128,
+      "foreground_changed": 379
+    },
+    {
+      "task": 9,
+      "variant": "table-only",
+      "view": 1,
+      "restored": true,
+      "changed": 36580,
+      "foreground_changed": 503
+    },
+    {
+      "task": 9,
+      "variant": "wall-only",
+      "view": 0,
+      "restored": true,
+      "changed": 17036,
+      "foreground_changed": 249
+    },
+    {
+      "task": 9,
+      "variant": "wall-only",
+      "view": 1,
+      "restored": true,
+      "changed": 0,
+      "foreground_changed": 0
+    },
+    {
+      "task": 9,
+      "variant": "table+wall",
+      "view": 0,
+      "restored": true,
+      "changed": 48148,
+      "foreground_changed": 612
+    },
+    {
+      "task": 9,
+      "variant": "table+wall",
+      "view": 1,
+      "restored": true,
+      "changed": 36580,
+      "foreground_changed": 503
+    }
+  ]
+}

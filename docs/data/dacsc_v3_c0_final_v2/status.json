@@ -1,0 +1,56 @@
+{
+  "status": "STOP_C0",
+  "automatic_collection_admitted": false,
+  "automatic_training_admitted": false,
+  "policy_outputs": 0,
+  "training_updates": 0,
+  "components": [
+    {
+      "name": "fixed_material_pool",
+      "status": "PASS",
+      "requested_inputs_upper_bound": 7229
+    },
+    {
+      "name": "physical_geometry_subset",
+      "status": "PASS",
+      "valid": 29,
+      "planned": 40,
+      "tasks": 9,
+      "missing_tasks": [
+        5
+      ]
+    },
+    {
+      "name": "initial_validation_xy",
+      "status": "FAIL",
+      "task2_init2_distance_mm": 0.6663656126043183,
+      "task8_init1_distance_mm": 4.526369981555597,
+      "threshold_mm": 5
+    },
+    {
+      "name": "geometry_endpoint_distance",
+      "status": "FAIL",
+      "train_near_pairs": 4,
+      "old32_reconstructed_near_pairs": 1
+    },
+    {
+      "name": "nonzero_source_init0_replay",
+      "status": "PASS",
+      "restore_checks": 120,
+      "orientation_checks": 40
+    },
+    {
+      "name": "new_init_trajectory_availability",
+      "status": "NOT_RUN_AFTER_STOP"
+    },
+    {
+      "name": "native_action_cache_preflight",
+      "status": "NOT_RUN_AFTER_STOP"
+    },
+    {
+      "name": "global_history_blind_physical_independence",
+      "status": "NOT_CERTIFIED"
+    }
+  ],
+  "independent_audit_status": "AUDIT_PASS_EXPERIMENT_STOP_C0"
+}

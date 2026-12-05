@@ -1,0 +1,1005 @@
+{
+  "status": "FAIL_PHYSICAL_COVERAGE",
+  "planned": 40,
+  "valid": 0,
+  "excluded": 40,
+  "valid_tasks": [],
+  "axis_sign_counts": {
+    "0_-1": 0,
+    "0_1": 0,
+    "1_-1": 0,
+    "1_1": 0
+  },
+  "rows": [
+    {
+      "task": 0,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -1.4832923624173017e-09,
+        "plate_1_g3": -1.4832923624173017e-09
+      },
+      "contacts": {
+        "table_collision": -2.505256153883923e-05
+      },
+      "target_position": [
+        -0.06220014081284516,
+        0.20107927687625562,
+        0.8986660793779092
+      ],
+      "state_sha256": "9acb09e95823058c42b16e6785c8b1048276e64415373961fac709a4d19206ae"
+    },
+    {
+      "task": 0,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -1.4832923624173017e-09,
+        "plate_1_g3": -1.4832923624173017e-09
+      },
+      "contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -0.003425704336732945,
+        "plate_1_g3": -0.003425704336732945,
+        "plate_1_g10": -0.0004907849030526332,
+        "plate_1_g4": -0.004345539085026481
+      },
+      "target_position": [
+        -0.03220014081284516,
+        0.20107927687625562,
+        0.8986660793779092
+      ],
+      "state_sha256": "7379c34687b33663a68d8cd54abacd49ace26cbc492f40915c74a0a9463eff08"
+    },
+    {
+      "task": 0,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -1.4832923624173017e-09,
+        "plate_1_g3": -1.4832923624173017e-09
+      },
+      "contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -2.6678294094716927e-07,
+        "plate_1_g3": -2.6678294094716927e-07
+      },
+      "target_position": [
+        -0.04720014081284516,
+        0.18607927687625564,
+        0.8986660793779092
+      ],
+      "state_sha256": "5be74d8418d0b7ed843798f6ae323416b14bb21108c522f9c4959efe6d51935f"
+    },
+    {
+      "task": 0,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -1.4832923624173017e-09,
+        "plate_1_g3": -1.4832923624173017e-09
+      },
+      "contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g4": -0.0014739336915985204
+      },
+      "target_position": [
+        -0.04720014081284516,
+        0.2160792768762556,
+        0.8986660793779092
+      ],
+      "state_sha256": "fbb7ea73cff859bae0d99571e7fcf036a8488d1d429ac92df7c73ca90e463f48"
+    },
+    {
+      "task": 1,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.20103337786687864,
+        0.33225109590235585,
+        0.8984038856841015
+      ],
+      "state_sha256": "da211c9aed802a43fe3cbb126b0b2bbfbf3ae707f7ffa92010600beb1bc5cd1a"
+    },
+    {
+      "task": 1,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.1710333778668786,
+        0.33225109590235585,
+        0.8984038856841015
+      ],
+      "state_sha256": "e68e63b106a4640e4488bccbb44212aeab07de91c4f1c1d0fd13a08423c22d9c"
+    },
+    {
+      "task": 1,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.18603337786687862,
+        0.31725109590235584,
+        0.8984038856841015
+      ],
+      "state_sha256": "987a224ccdcbe3989b87dd906f5502a6993df1431b179792cc198e23e0a19f74"
+    },
+    {
+      "task": 1,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.18603337786687862,
+        0.34725109590235587,
+        0.8984038856841015
+      ],
+      "state_sha256": "bc5eba616bbb10382ea5c486d68618642b859be053fbbfe1d70dc99e8249fb33"
+    },
+    {
+      "task": 2,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.08999154926640153,
+        0.008538601448851381,
+        0.8984038856841015
+      ],
+      "state_sha256": "35b5f09c486984d3b4aa2f97d501bfe3d301930ac60dd41d3212e4f78b3fc0ba"
+    },
+    {
+      "task": 2,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.05999154926640153,
+        0.008538601448851381,
+        0.8984038856841015
+      ],
+      "state_sha256": "92176fd8e640505abbe540f6925d0881fc29dca13a483f8234fc3f81de41b4e2"
+    },
+    {
+      "task": 2,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.07499154926640153,
+        -0.006461398551148618,
+        0.8984038856841015
+      ],
+      "state_sha256": "95c20a6f745405fdd1693fa55ea34dc6de4de2c7bf6c59ed4d0085cc36302fe4"
+    },
+    {
+      "task": 2,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        -0.07499154926640153,
+        0.02353860144885138,
+        0.8984038856841015
+      ],
+      "state_sha256": "3c489b0ece2454fac66ab856542f00b48364b2ed9a387df8e6dee06c165d7e20"
+    },
+    {
+      "task": 3,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "contacts": {},
+      "target_position": [
+        0.055141291065467474,
+        0.015522553648790202,
+        0.9171638481513267
+      ],
+      "state_sha256": "65bfe0684ebbaf3227fac9c618b65eb9dc0a33999dc68d98c1193b1dba8aee41"
+    },
+    {
+      "task": 3,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "contacts": {
+        "cookies_1_g1": -6.672783820460411e-08
+      },
+      "target_position": [
+        0.08514129106546747,
+        0.015522553648790202,
+        0.9171638481513267
+      ],
+      "state_sha256": "c4e05b1031e24c8487c1ed88db6c436d70683a4d451f8992c51c2d84ce041b54"
+    },
+    {
+      "task": 3,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "contacts": {
+        "cookies_1_g1": -3.0762289160956996e-07
+      },
+      "target_position": [
+        0.07014129106546747,
+        0.0005225536487902024,
+        0.9171638481513267
+      ],
+      "state_sha256": "3e72e5cbc04643dcfc5fa71688be33c506dedb88bc8620eefd3d8a9dd2204394"
+    },
+    {
+      "task": 3,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "contacts": {},
+      "target_position": [
+        0.07014129106546747,
+        0.030522553648790203,
+        0.9171638481513267
+      ],
+      "state_sha256": "f6e88576675eb53587d89e68468bf4b3e9b3768fba5f0cfbda38965e07ffb70b"
+    },
+    {
+      "task": 4,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261377653e-08
+      },
+      "target_position": [
+        0.06659394474412254,
+        -0.14297270002721524,
+        1.0625599683749734
+      ],
+      "state_sha256": "0f9f5d94040b6e3c7b809f15668a0bd02f81096384d9169580024a384462345c"
+    },
+    {
+      "task": 4,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "target_position": [
+        0.09659394474412254,
+        -0.14297270002721524,
+        1.0625599683749734
+      ],
+      "state_sha256": "c028154650bd0e3f5fe1cc2ce7b497d986f9633929ab5bb32dc5177b3c7b7fb2"
+    },
+    {
+      "task": 4,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "target_position": [
+        0.08159394474412254,
+        -0.15797270002721525,
+        1.0625599683749734
+      ],
+      "state_sha256": "7e422b222912f24be0f6753f9412ab24777b30ecaf10c467f1ca0b9e35c3852f"
+    },
+    {
+      "task": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "target_position": [
+        0.08159394474412254,
+        -0.12797270002721522,
+        1.0625599683749734
+      ],
+      "state_sha256": "e47af673e1649cbf3775a71399a04f22853e310458a96b55034f93bc5c94fa96"
+    },
+    {
+      "task": 5,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.90020268284084e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844892489516e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871739406505e-07
+      },
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g16": -0.005220186442802956,
+        "glazed_rim_porcelain_ramekin_1_g17": -0.002844815826314922,
+        "glazed_rim_porcelain_ramekin_1_g18": -0.0006824798886581755,
+        "glazed_rim_porcelain_ramekin_1_g13": -0.0006400756367235406,
+        "glazed_rim_porcelain_ramekin_1_g14": -0.004915172026598249,
+        "glazed_rim_porcelain_ramekin_1_g15": -0.0039047152369826445,
+        "glazed_rim_porcelain_ramekin_1_g3": -0.0017059031408201437
+      },
+      "target_position": [
+        -0.2262796504350098,
+        0.18872383041942062,
+        0.9343992920324368
+      ],
+      "state_sha256": "5a61aed7f86c410734ad3ac5cd482eda00a877115bcea082e0cbc7cd2d9a93fc"
+    },
+    {
+      "task": 5,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.90020268284084e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844892489516e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871739406505e-07
+      },
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -0.001617654646456715,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.005290546519510181,
+        "glazed_rim_porcelain_ramekin_1_g2": -0.007421457051656386,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.007400543378476766,
+        "glazed_rim_porcelain_ramekin_1_g10": -0.005868752943190347,
+        "glazed_rim_porcelain_ramekin_1_g11": -0.0027012319408386714,
+        "glazed_rim_porcelain_ramekin_1_g12": -0.000497358199779625
+      },
+      "target_position": [
+        -0.19627965043500983,
+        0.18872383041942062,
+        0.9343992920324368
+      ],
+      "state_sha256": "af4a4c3bf31a3b0e9239a17d8d03f1f5304a94cd320ada903963243314291abe"
+    },
+    {
+      "task": 5,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.90020268284084e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844892489516e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871739406505e-07
+      },
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g17": -0.005317896649297008,
+        "glazed_rim_porcelain_ramekin_1_g18": -0.0052519512863848615,
+        "glazed_rim_porcelain_ramekin_1_g5": -0.006548984703783582,
+        "glazed_rim_porcelain_ramekin_1_g6": -0.006548984703783582,
+        "glazed_rim_porcelain_ramekin_1_g7": -0.006514501361061975,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.005933353419680192,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.0011832561453463287,
+        "glazed_rim_porcelain_ramekin_1_g16": -0.0007628321168277954
+      },
+      "target_position": [
+        -0.21127965043500982,
+        0.17372383041942063,
+        0.9343992920324368
+      ],
+      "state_sha256": "454d27311836e2e53495f4671bd2e7d9043f0bcc8306ac7a32f65364df4e42d3"
+    },
+    {
+      "task": 5,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.90020268284084e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844892489516e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871739406505e-07
+      },
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g10": -0.0011905916743033323,
+        "glazed_rim_porcelain_ramekin_1_g11": -0.004138669970164066,
+        "glazed_rim_porcelain_ramekin_1_g12": -0.005469240496693283,
+        "glazed_rim_porcelain_ramekin_1_g4": -0.006237288970026633,
+        "glazed_rim_porcelain_ramekin_1_g13": -0.006039032088640301,
+        "glazed_rim_porcelain_ramekin_1_g14": -0.00303030178901343,
+        "glazed_rim_porcelain_ramekin_1_g15": -0.00017934893663177492
+      },
+      "target_position": [
+        -0.21127965043500982,
+        0.2037238304194206,
+        0.9343992920324368
+      ],
+      "state_sha256": "f68bb144d5edb44f26cf312c98f41d855bfebef32be729f277ea809e1f7838a2"
+    },
+    {
+      "task": 6,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        0.10718783098078015,
+        -0.05639340386345026,
+        0.8984038856841015
+      ],
+      "state_sha256": "3f2c67773c4ca97c283c4af28055471591c84006eb4ec34c67cb40829bed2275"
+    },
+    {
+      "task": 6,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        0.13718783098078013,
+        -0.05639340386345026,
+        0.8984038856841015
+      ],
+      "state_sha256": "4868982dd3d7abca6a77980f9dbeb11ee2cc3af057e49dffea54e7722bf4c217"
+    },
+    {
+      "task": 6,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "target_position": [
+        0.12218783098078015,
+        -0.07139340386345025,
+        0.8984038856841015
+      ],
+      "state_sha256": "f274f332906dc72942e3736296ffefb29887afe4df9b096a347c75a9bfc5f34b"
+    },
+    {
+      "task": 6,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "contacts": {
+        "table_collision": -3.836068508900102e-06,
+        "cookies_1_g1": -0.001255384964212375
+      },
+      "target_position": [
+        0.12218783098078015,
+        -0.04139340386345026,
+        0.8984038856841015
+      ],
+      "state_sha256": "06f98e7c3b3d9f7a82ed5acb459dc66f7c14f7081131883e404dfca948192382"
+    },
+    {
+      "task": 7,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "target_position": [
+        -0.2814398409326619,
+        -0.13413402047834785,
+        0.928903229525664
+      ],
+      "state_sha256": "668056e719fab8edc653ab60b42321a9c6e3aed37a661b6d57c21ae0cdfdccff"
+    },
+    {
+      "task": 7,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "target_position": [
+        -0.25143984093266186,
+        -0.13413402047834785,
+        0.928903229525664
+      ],
+      "state_sha256": "16843506d72e9c2b47237a0d77d24e08847938240eb6f068f016dcb80a6d5e15"
+    },
+    {
+      "task": 7,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "target_position": [
+        -0.2664398409326619,
+        -0.14913402047834784,
+        0.928903229525664
+      ],
+      "state_sha256": "0dafe193b6cad8499ee5eb34ea19283ee9b971f2fc9019d218cf85ac9579aacd"
+    },
+    {
+      "task": 7,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "target_position": [
+        -0.2664398409326619,
+        -0.11913402047834785,
+        0.928903229525664
+      ],
+      "state_sha256": "16996390ffbf75c0964f6d2f8e208ecf978f001de420b1431770f5d7c2621eb0"
+    },
+    {
+      "task": 8,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "target_position": [
+        -0.0011295525044273634,
+        0.32423048026432943,
+        0.8984038548678486
+      ],
+      "state_sha256": "8077f74bb815c75fe7e947c3f4d76b99dd692ec74fd4cccfa07b2552b169d035"
+    },
+    {
+      "task": 8,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "target_position": [
+        0.028870447495572635,
+        0.32423048026432943,
+        0.8984038548678486
+      ],
+      "state_sha256": "222ad24b92225c9b8f0a356920a37d248cb18fd2161bc5fddbc1981005b5cb2a"
+    },
+    {
+      "task": 8,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "contact_identity_changed"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "contacts": {
+        "table_collision": -3.8600291940390865e-06,
+        "plate_1_g4": -1.8529265444426624e-05
+      },
+      "target_position": [
+        0.013870447495572636,
+        0.3092304802643294,
+        0.8984038548678486
+      ],
+      "state_sha256": "693bd95d24034e815dadefb9c90eda3f06ef6404464c257f83763d2319eab43c"
+    },
+    {
+      "task": 8,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "target_position": [
+        0.013870447495572636,
+        0.33923048026432945,
+        0.8984038548678486
+      ],
+      "state_sha256": "658964ef3fc0da95026d6dc66b159d7615eee195f0c151da2d598f451bb2d2ec"
+    },
+    {
+      "task": 9,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "target_position": [
+        0.015110106647059952,
+        -0.29342173470267857,
+        1.126399968394474
+      ],
+      "state_sha256": "d0c92b75fb84f56b14d9a3a00c53132120f70cf4defdff702ad7c5f2c9d227a7"
+    },
+    {
+      "task": 9,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "target_position": [
+        0.04511010664705995,
+        -0.29342173470267857,
+        1.126399968394474
+      ],
+      "state_sha256": "d791ebe2c454661b1d94b3249ebe8169db4519ef45eb98953ba3be36fe715389"
+    },
+    {
+      "task": 9,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "target_position": [
+        0.030110106647059952,
+        -0.3084217347026786,
+        1.126399968394474
+      ],
+      "state_sha256": "15499037e2b85c66f1a4d66fcc8f7bdd78dc0d6b71f384012e8492493d6f11b2"
+    },
+    {
+      "task": 9,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact"
+      ],
+      "base_supports": [],
+      "supports": [],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "target_position": [
+        0.030110106647059952,
+        -0.27842173470267856,
+        1.126399968394474
+      ],
+      "state_sha256": "6f9ea7a621f7a707415c954af619a1fb085f2f4505348e384fb17a815e55ad90"
+    }
+  ],
+  "subset_decided_without_policy_outputs": true
+}

@@ -1,0 +1,53 @@
+{
+  "status": "DESIGN_SEALED_PENDING_C0",
+  "parent_seal_sha256": "63d1c9d8ef9d194462c990eff093279c4b85f200bf36f48c5bfa4b76a134fa51",
+  "candidate_train_inits": [
+    0,
+    1,
+    2
+  ],
+  "candidate_source_validation_init": 3,
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sample_steps": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66
+  ],
+  "geometry": {
+    "offset_m": 0.015,
+    "penetration_tolerance_m": 0.0001,
+    "rule": "physics-only before any VLA outputs",
+    "minimum_valid_pairs": 24,
+    "minimum_tasks": 8,
+    "minimum_per_axis_sign": 4,
+    "invalid_rows_retained": true,
+    "denominator": "sealed physical VALID subset, never reselected by action response"
+  },
+  "planned_draws_sha256": "0bcd202f4f3bf7e73c8b4fb554ba02ccf449c845e6a329faa8ce012d3164c7a7",
+  "pool_audit_sha256": "c664daec8a5b416cbb1e607397d07c50a83a97875e78a0e1075d90d179703cc4",
+  "code_sha256": {
+    "scripts/seal_dacsc_v3_source_plan_v2.py": "82552672e9051256889d5c6e043e66460d1eb56b704b5d15af824da50f1a8c9b",
+    "docs/DACSC_V3_SOURCE_PROTOCOL_V2.md": "981eeea69da91f43e417f8025cd6a5e4da9376415181fb0897e0adc17f45064f"
+  },
+  "no_training_until_all_c0_pass": true
+}

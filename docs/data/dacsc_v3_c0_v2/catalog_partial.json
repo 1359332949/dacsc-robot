@@ -1,0 +1,8376 @@
+{
+  "rows": [
+    {
+      "task": 0,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "2fd99dcf077ec11b7282de163293ec6c58ef1b099c3cb168d1fa5f608ef972e1",
+      "canonical_qpos_sha256": "aedf38856bf689ae6000eaabeb51f3e6a07ba01f52a5b9d69c61f3d925857672",
+      "target_position": [
+        -0.0634743669788058,
+        0.20202566461895705,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.06347436697969927,
+        0.20202566461956376,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 0,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "8091c2e3e2bd6c48738bf6a01fcc1151067b77aa1f333c6eac33602c68b23446",
+      "canonical_qpos_sha256": "ca887fd35c1f32ba17e6b123b83a9140d9d7487cacddfebbe260020b03d0793b",
+      "target_position": [
+        -0.06430681439238266,
+        0.19694192532901414,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.06430681439327612,
+        0.19694192532962085,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 0,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "ff3771f70aa006eb8dca41ff9fc5c56779223ef1b2b32e6635ffa84f5ffb76bf",
+      "canonical_qpos_sha256": "dc0ae4d1b693d0b379d09e5088f0b892008daf7cb354fc1b283b16320f194961",
+      "target_position": [
+        -0.09867560318366475,
+        0.1974720260374156,
+        0.899005844855046
+      ],
+      "native_cached_target_position": [
+        -0.09867575657625101,
+        0.19747202328347066,
+        0.8990059968497888
+      ],
+      "contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 0,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "3d55a63be4422d704b71b48e290830f9ffb521121047fb6c14f40145b83c3215",
+      "canonical_qpos_sha256": "5a95e5eaf2a1ce5bee84803119673b382f3e548cb55a0bd472dca7ebffc13ef9",
+      "target_position": [
+        -0.04720014081284516,
+        0.20107927687625562,
+        0.8986660793779092
+      ],
+      "native_cached_target_position": [
+        -0.04720012013396871,
+        0.20107927643038684,
+        0.8986660696556058
+      ],
+      "contacts": {
+        "table_collision": -2.505256153883923e-05,
+        "plate_1_g2": -1.4832923624173017e-09,
+        "plate_1_g3": -1.4832923624173017e-09
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "70072382931592e522c55618c605e0ea969d18f4c6b76602aa377bb9e85d1a20",
+      "canonical_qpos_sha256": "3d47061f6777a3741c6d6f4d622e3a9ef07cf6d83c5812a7f0f0ae1cfb64ec49",
+      "target_position": [
+        -0.19484799124803148,
+        0.31522075594224097,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.19484799124892493,
+        0.3152207559428477,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "de453ae8db411ee2e3b0542bf11b333938b7203f497776af7078ee42bf3f1610",
+      "canonical_qpos_sha256": "04c2c49cc99239ce63e57cc9d9e27b7d41a563648c1fb5bb51b287f26e1fac5d",
+      "target_position": [
+        -0.1652700743153826,
+        0.3131683717418181,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.16527007431627605,
+        0.31316837174242484,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "ffa59c81d12981f55979f6451baba3c89693be1773b68d342173c0da5be91e93",
+      "canonical_qpos_sha256": "33a57e74b8ba6cbcc9c91d20175ba5639670d25082f9fa82ac27204649d9ff9c",
+      "target_position": [
+        -0.17692425808455878,
+        0.3084077394768394,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.17692425808545223,
+        0.30840773947744615,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "91e2ca535ecd78523bbc2deaec4bb18a1d5e2b52fa978a59d6420f84c07cdd82",
+      "canonical_qpos_sha256": "4ef0e1609ea19952fb2a208cb731dd0d277b41aac5da284160e3da3e8354b188",
+      "target_position": [
+        -0.18603337786687862,
+        0.33225109590235585,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.18603337786777208,
+        0.3322510959029626,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "3eef240575db2d069812aec79753dba1e3592a31682ccee84d61a9ec290973cd",
+      "canonical_qpos_sha256": "883f6ed74ac60654800ac36ec572308d4c271fc944ca21a938b3addadde6d31b",
+      "target_position": [
+        -0.07499154926640153,
+        0.014961109880627824,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.074991549267295,
+        0.014961109881234547,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "b7882de5f4da956a93f18a8820fff6044d5d31dbd5a6291b214c96da98101d02",
+      "canonical_qpos_sha256": "faaebe0593461bfde64ae0d220acb4863a0ea75e3ef0072793d656b7f440c954",
+      "target_position": [
+        -0.07499154926640153,
+        -0.0031532350964715026,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.074991549267295,
+        -0.0031532350958647795,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "df332d534651ac024017a9ab755943ca99aa251611a9f1f23dbeb6817637db90",
+      "canonical_qpos_sha256": "8c4b98cb824c50bb6fa791355104c50907f2193bfcd05a5241d0e028a9603313",
+      "target_position": [
+        -0.07499154926640153,
+        0.007872235836247063,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.074991549267295,
+        0.007872235836853786,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 2,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "4a995dbcff89e205a11bc714c74db148f2e386616ed32fdb7299308b3a3e1c53",
+      "canonical_qpos_sha256": "ed6aa2a88cd8c9f272d67493449c0e46e9ddb4322b50be53a67526b2db064534",
+      "target_position": [
+        -0.07499154926640153,
+        0.008538601448851381,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        -0.074991549267295,
+        0.008538601449458104,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "6cbd920a55392e8c1b88806005c11d4a237c0b068740b96dea3cdfa95eb5d4f6",
+      "canonical_qpos_sha256": "1e5e4dae8008cc3ecd35e4ba7291768226f2474047ed3b8eaa4c1889ff78611e",
+      "target_position": [
+        0.06787929100217979,
+        0.023735256913124933,
+        0.9171638481513267
+      ],
+      "native_cached_target_position": [
+        0.06787929100036509,
+        0.023735256925413912,
+        0.9171638354541051
+      ],
+      "contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "259cdc7044320f44d4e400f8fe16720ef2a0e6ab99d06621c0b2bfe78ba8e94b",
+      "canonical_qpos_sha256": "dd3bb83a4acb43199d0a7cb21d7183df416dc92ea64c78b478db0d9bdef186b1",
+      "target_position": [
+        0.07741580145642596,
+        0.042488271095570684,
+        0.9171638481513267
+      ],
+      "native_cached_target_position": [
+        0.07741580145461126,
+        0.04248827110785967,
+        0.9171638354541051
+      ],
+      "contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "6385b4e836e64f887ec20c6a47cbec1b9aeffd71825bb7e61d6306bdfeefc311",
+      "canonical_qpos_sha256": "e68374cf3e5fa8928285c4ca15680a40fc89b9d70768c0557c6446ca851689f7",
+      "target_position": [
+        0.08310020521385944,
+        0.020018592802284435,
+        0.9171638481513267
+      ],
+      "native_cached_target_position": [
+        0.08310020521204474,
+        0.020018592814573414,
+        0.9171638354541051
+      ],
+      "contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 3,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "6c6e3ef999ef77541f8a895e75e1754a5f8bc40b3fee440b85daa2266e7542f5",
+      "canonical_qpos_sha256": "aecc6679680f47f0db5d157285495786668e24ac184ccd92bb48ec3d9f4dc17a",
+      "target_position": [
+        0.07014129106546747,
+        0.015522553648790202,
+        0.9171638481513267
+      ],
+      "native_cached_target_position": [
+        0.07014129106365277,
+        0.01552255366107918,
+        0.9171638354541051
+      ],
+      "contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "af931095b1d52698cfa90df23ffd166560d0b5056e0cfb9f3c4b21ced90b290d",
+      "canonical_qpos_sha256": "54a32829c9c8d582c5795e747c001cba4099b617c0be63586dea8c445fbc1d48",
+      "target_position": [
+        0.08514477251313744,
+        -0.12999603671349672,
+        1.0625599683749734
+      ],
+      "native_cached_target_position": [
+        0.08514477251816921,
+        -0.12999603670372462,
+        1.0625599683749698
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "53ec85f7e55b123a1b66f915d069c289bd9a4a0a13acd188877107808c254390",
+      "canonical_qpos_sha256": "1e181401dbc96e9c5ac9840c59441d1e0e8ca3796aa5c16c897f00ad8e28d574",
+      "target_position": [
+        0.0867060914330689,
+        -0.1432184373887404,
+        1.0625599683749734
+      ],
+      "native_cached_target_position": [
+        0.08670609143810067,
+        -0.1432184373789683,
+        1.0625599683749698
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "faabdb87c6a635a20f13468a95754342711aa1efdbf556b697ee4ecf3d4fd567",
+      "canonical_qpos_sha256": "4d5c1fe4947d5a39718c147d2af1737f8a7cb1885df04b57be445aa620201db2",
+      "target_position": [
+        0.09003590121538058,
+        -0.1334907635297865,
+        1.0625599683749734
+      ],
+      "native_cached_target_position": [
+        0.09003590122041234,
+        -0.1334907635200144,
+        1.0625599683749698
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 4,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "904a4bb35b58f39196b1efcd8998256798ddbd5de347e0ec77c00dfad90220da",
+      "canonical_qpos_sha256": "fb7fd4ef63a2224e3afe8f1e29e003552794a211b418ffb9c4cc2a02f9e8b58b",
+      "target_position": [
+        0.08159394474412254,
+        -0.14297270002721524,
+        1.0625599683749734
+      ],
+      "native_cached_target_position": [
+        0.08159394474915431,
+        -0.14297270001744314,
+        1.0625599683749698
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "79e3fc4adec6cd99bc80be1a1310ecb539159c8e7de2c3574d9bd73ee5ffe2ed",
+      "canonical_qpos_sha256": "ca2d963de89dec19c4575ab5965b57ecf380e78e689cbdf255247fe4b1baa91f",
+      "target_position": [
+        -0.2114220518090878,
+        0.20215587996660356,
+        0.934399292032439
+      ],
+      "native_cached_target_position": [
+        -0.2114220845908287,
+        0.20215576095748852,
+        0.9343991625413058
+      ],
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202682952118e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844873178224e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871725109293e-07
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "2dbf87b1bc639f2502a834ad87595cc6025eb8cc65cab1fb82572c8ecd105216",
+      "canonical_qpos_sha256": "259c03e62c462e0a650b6b5a22495fc62ed066c97d045d5269b1afca2978f794",
+      "target_position": [
+        -0.22758802642232223,
+        0.1896008569640752,
+        0.9343992920324375
+      ],
+      "native_cached_target_position": [
+        -0.2275880592040633,
+        0.1896007379549601,
+        0.9343991625413044
+      ],
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202673003227e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844891945435e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871787081866e-07
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "33b6cd7db24419cbe331d1e577cc2035af1ff923a9e7ae68350984024971c4df",
+      "canonical_qpos_sha256": "9d036db608bb1a9a8afc686d511f40c105f7161cd99098499adb7d0f2280d4bf",
+      "target_position": [
+        -0.22211359368130928,
+        0.19678800530233295,
+        0.9343992920324365
+      ],
+      "native_cached_target_position": [
+        -0.2221136264630502,
+        0.19678788629321792,
+        0.9343991625413034
+      ],
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.9002026824083e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844878891175e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.289687172895406e-07
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 5,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "fefb653b5f2f7a44b6d829a3ed5707ab52211d9c21c0b5e32ab671d1e27a6f34",
+      "canonical_qpos_sha256": "3a103e702da03172471a43ab8f02fab1614c2bd747d1f80edec261dd030f55de",
+      "target_position": [
+        -0.21127965043500982,
+        0.18872383041942062,
+        0.9343992920324368
+      ],
+      "native_cached_target_position": [
+        -0.21127968321675072,
+        0.18872371141030553,
+        0.9343991625413036
+      ],
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.90020268284084e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844892489516e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.2896871739406505e-07
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "b53bc9cfa20dcd7dda9f729ade90af7533af421e8c054a46ebb76bec76c48d46",
+      "canonical_qpos_sha256": "23b80d32893842d6678ee28cc95b21574924af80b2101d644e20a385debeccfe",
+      "target_position": [
+        0.1373446163445185,
+        -0.07046842643838834,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.13734461634362505,
+        -0.07046842643778162,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "810886722afd7091cd339f2d9d452c9b221f694a252a6a3024cd7b7574b74238",
+      "canonical_qpos_sha256": "633e63d0114257e08192e7b7924ee64b82ef2edb0261755ca98b6459f377e08c",
+      "target_position": [
+        0.12151319876643936,
+        -0.0782698942570071,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.1215131987655459,
+        -0.07826989425640038,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "f3c9a2e3c3d8806d4f59dd3a72984f90bac68787d29651435f66ca3dadcd0fcc",
+      "canonical_qpos_sha256": "9fa776aa9f6585be262507f3fc248c41512892c37a8dc0dd1000f0c5c8e66de9",
+      "target_position": [
+        0.1274151285229052,
+        -0.056389107511052805,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.12741512852201176,
+        -0.05638910751044608,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 6,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "c7d1f922106e96f72c7760df6ecd8a4852967c0c003ad0c4c1a7c5b08c21b216",
+      "canonical_qpos_sha256": "9e397998d8294a8e6b4a9f7f6de6dfcfd9bfa245c159421fa3e944f10f87360a",
+      "target_position": [
+        0.12218783098078015,
+        -0.05639340386345026,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.12218783097988668,
+        -0.056393403862843534,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "919352bb354e803ade7d26e6eec0a17b18102c1d4cec860bdc105e0e08e37cd7",
+      "canonical_qpos_sha256": "f6e65a16b47a46875c91fe0eab47c1b8defa3ddb58e44c131df3910b092e6a95",
+      "target_position": [
+        -0.2621437129717005,
+        -0.13143926041872558,
+        0.928903229525664
+      ],
+      "native_cached_target_position": [
+        -0.26214371333888803,
+        -0.1314392604346375,
+        0.9289031804348205
+      ],
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.14150033359505e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "7d4773fb1aa2d741ef85c2ad49ecc54a3fbd18dbaf55cadb0fba7af3a6ed6542",
+      "canonical_qpos_sha256": "1bee9e5a8e30e3fb448e506d31b67a8262e64cea722a7fd375c69c26d85d94d0",
+      "target_position": [
+        -0.25880673614413613,
+        -0.12264544222978922,
+        0.928903229525664
+      ],
+      "native_cached_target_position": [
+        -0.25880673651132363,
+        -0.12264544224570115,
+        0.9289031804348205
+      ],
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589063e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "1e0e68e2da7465a6e3942ebc40945fac586f085d708acb8542aead0192eda812",
+      "canonical_qpos_sha256": "105006645b120886009d2f3a07739a6668b1c05438bd5b9f9b3c632bf7facc5a",
+      "target_position": [
+        -0.25122766214865055,
+        -0.15504229698202976,
+        0.928903229525664
+      ],
+      "native_cached_target_position": [
+        -0.25122766251583806,
+        -0.15504229699794167,
+        0.9289031804348205
+      ],
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589067e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 7,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "5352d61507ed19ec583e87f2613a6d26a3ecf86ba407a61df489bffa8511d7dc",
+      "canonical_qpos_sha256": "3a8cbc7f2fecf8da47772dc61da60e718225da1a7765bee9b948031b804a842a",
+      "target_position": [
+        -0.2664398409326619,
+        -0.13413402047834785,
+        0.928903229525664
+      ],
+      "native_cached_target_position": [
+        -0.2664398412998494,
+        -0.13413402049425976,
+        0.9289031804348205
+      ],
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333589928e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "54c2b62a71ed87dcd3ee05e0e836aaade994e30eedab0ce2bea36516166f2fa0",
+      "canonical_qpos_sha256": "1f61b5b1e3361ef7e69ba3e1ad6e69b88a7d661da25a2af7e3bdded45bf38845",
+      "target_position": [
+        0.007137055766551897,
+        0.2982463186170342,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.007137055765658432,
+        0.29824631861764095,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "2bd967b4ee73b9d3429afd394adca4eacf7159deb2588a99aaf464234c17c9f0",
+      "canonical_qpos_sha256": "bd60a9021281d120122cb3c512c0a1ff1f1f0f887869d013b391cf85ae02195f",
+      "target_position": [
+        0.016733764424946743,
+        0.32072485031068526,
+        0.8984038856841015
+      ],
+      "native_cached_target_position": [
+        0.016733764424053277,
+        0.320724850311292,
+        0.8984038715812133
+      ],
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "b40d78777e79e728ba33156744abcea10cf6b4cdfedd1cd9aa91c4bb0dc2517b",
+      "canonical_qpos_sha256": "14c93d51422e6ffc721708e9ed957708ee803520555f6c54c112e3406e3ea9e3",
+      "target_position": [
+        -0.0167251877898398,
+        0.31401826106232006,
+        0.8984039982684139
+      ],
+      "native_cached_target_position": [
+        -0.016725188704148658,
+        0.31401826090831975,
+        0.8984039901671056
+      ],
+      "contacts": {
+        "table_collision": -3.7430443882848937e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 8,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "6a65536a6c34ab977f2f3c52baf4eb836290360f5fc99ec352848398243b2f71",
+      "canonical_qpos_sha256": "fc153943070ac98e01f004a624cbc81676f711630d95ebff05eb8e71610e1181",
+      "target_position": [
+        0.013870447495572636,
+        0.32423048026432943,
+        0.8984038548678486
+      ],
+      "native_cached_target_position": [
+        0.013870447542399444,
+        0.3242304802097261,
+        0.8984038391239458
+      ],
+      "contacts": {
+        "table_collision": -3.8600291940390865e-06
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "init_index": 0,
+      "source_role": "fit",
+      "initial_state_sha256": "ca8a2bad913604acf9aab6f1f03434a662108507f244c6396b050045a7726e6e",
+      "canonical_qpos_sha256": "1f7ecdd6f1056531f8b5d6784770d216c6cd8689a40628bf70bb0465d8f71dc8",
+      "target_position": [
+        0.03896156716367526,
+        -0.26517986510023656,
+        1.126399968394474
+      ],
+      "native_cached_target_position": [
+        0.03896156716367526,
+        -0.26517986510023656,
+        1.1263999683944514
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "init_index": 1,
+      "source_role": "fit",
+      "initial_state_sha256": "5a04c4d8460f1d05e9bdce7d0bbfef83c35acab69d381f29bc95496f1ff01a45",
+      "canonical_qpos_sha256": "9e60add7b1078276cf25b11841387857ef26aa76c48415b2c79dbe682adc4d94",
+      "target_position": [
+        0.05556360823274181,
+        -0.2756041592179484,
+        1.126399968394474
+      ],
+      "native_cached_target_position": [
+        0.05556360823274181,
+        -0.2756041592179484,
+        1.1263999683944514
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "init_index": 2,
+      "source_role": "fit",
+      "initial_state_sha256": "f1828d363ae5027497fe3c0372d04aa2a7cd8f6ca8c6ccd16bec9bdb945a35a4",
+      "canonical_qpos_sha256": "85b633f4536da0bdb778a3fce8c9799668b7045760fb5af1ca7b26a578949838",
+      "target_position": [
+        0.014806736301042157,
+        -0.2921326357249845,
+        1.126399968394474
+      ],
+      "native_cached_target_position": [
+        0.014806736301042157,
+        -0.2921326357249845,
+        1.1263999683944514
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "task": 9,
+      "init_index": 3,
+      "source_role": "validation_relative_to_this_run",
+      "initial_state_sha256": "31880e947f3740aca065f229241ffb0ae024313e0bf944c35b58b423a7dfa006",
+      "canonical_qpos_sha256": "1d15f865dcdeb8c258572be4fbfb3fa487a49cbef7cc5a9de19c49787f8f052f",
+      "target_position": [
+        0.030110106647059952,
+        -0.29342173470267857,
+        1.126399968394474
+      ],
+      "native_cached_target_position": [
+        0.030110106647059952,
+        -0.29342173470267857,
+        1.1263999683944514
+      ],
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [],
+      "renderer": {
+        "vendor": "NVIDIA Corporation",
+        "renderer": "NVIDIA GeForce RTX 3090/PCIe/SSE2"
+      },
+      "materials": [
+        {
+          "name": "wall_leftcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rightcorner_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_left_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_right_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_rear_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "wall_front_visual",
+          "material": 3,
+          "texture_slots": [
+            -1,
+            4,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "name": "table_visual",
+          "material": 1,
+          "texture_slots": [
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "rgba": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "texrepeat": [
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ]
+}

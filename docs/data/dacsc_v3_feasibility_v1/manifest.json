@@ -1,0 +1,48 @@
+{
+  "schema": "dacsc_v3_feasibility_v1",
+  "script_sha256": "0bd2370db4246453c65544902c58d521a26d17d5f0b9a737a1202bf6077aaee9",
+  "protocol_sha256": "8bdba24f941a63672624a741c156b699111980ad97d0af89107f17f5609bb905",
+  "source_manifest_sha256": "c59f41b5d4e8e46af1f1ab39440e228852cfd7f58068f08246862ac6dfb801a1",
+  "mujoco_version": "3.2.7",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "init_index": 0,
+  "dependencies_sha256": {
+    "dacsc/exposure_capture.py": "f06c7c95ab743f6428462654be4a4c313fe1038bc92ce0a51690d0781bfdac10",
+    "dacsc/isolated_segmentation.py": "b77f9f01e6deae6446373baf9ee106462c18a3cc55caa266060c709ce05f09f7",
+    "scripts/phase3_smolvla_common.py": "791b234f2cc8faed224c38e9290bfc8370e2a4b49e9b1c00bb4f57ab635df0a0",
+    "scripts/capture_bridge_source_v2.py": "d526123b0879858ac7ec58feb1c8bbf3031238a81f2289812fb64c526f67097b"
+  },
+  "lift_threshold_m": 0.005,
+  "near_initial_height_band_m": 0.003,
+  "variants": [
+    "table-only",
+    "wall-only",
+    "table+wall"
+  ],
+  "no_policy_no_training_no_target_evaluation": true,
+  "teacher": "same-path fresh clean-before",
+  "scope": "archived source states; environment reset only; no policy actions or new rollouts",
+  "input_receipts": {
+    "0": "becea7f6004476976ce95fc87f53cb18e7217b6c059f33677e826f9db06631a3",
+    "1": "3fcff07ffdb252a58d8cb53c1a829ed1579cf4a7c1c7cb63fa8bea933be257f6",
+    "2": "ba38c32201d70430a27c06114a36c5f96c492e49b7b20bf620bbef7b0f3b4d76",
+    "3": "260750744b3f85157cd845c7a16c01fdf2b5aedfbe74e7bafe03c0f17f34961c",
+    "4": "4a38c5d6c4738fceae651db8fc7120d246b5282fb025061aa36731e5163bbc8a",
+    "5": "8d91825125bacf7b3dc7d917e08f7f1db16badf3f35963820e8584a5b3e9f3b7",
+    "6": "addce20ff9995deb19ed549441bb33a54794dc7c076f76deb658da208e2d09fd",
+    "7": "cab5eca4f140df627c1fb6bbded879766ce11b0fbffaa433cfae20bd55bb560a",
+    "8": "47f1d40fc663ffc89b133182d462f1fbaff0a20529fadf97f2a812785af5fe32",
+    "9": "009df4f21be3ce21ea01b70020eb5808dc3a7693bfbfdc321e47cf7f85c423f7"
+  }
+}

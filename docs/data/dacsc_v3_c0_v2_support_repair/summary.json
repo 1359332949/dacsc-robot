@@ -1,0 +1,33 @@
+{
+  "status": "STOP_C0",
+  "checks": {
+    "physical_geometry_subset": true,
+    "initial_validation_xy": false,
+    "geometry_endpoint_vs_train_initial": false,
+    "old32_reconstructed_endpoints": false
+  },
+  "physical_candidates": 40,
+  "valid_geometry_pairs": 29,
+  "valid_tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "source_initial_states": 40,
+  "no_policy_outputs": true,
+  "training_updates": 0,
+  "new_rollouts": 0,
+  "automatic_training_admitted": false,
+  "seconds": 37.11146686715074,
+  "further_gates_pending": [
+    "nonzero-frame orientation/restoration",
+    "source trajectory length",
+    "native cache preflight"
+  ]
+}

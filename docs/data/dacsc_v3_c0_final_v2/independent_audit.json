@@ -1,0 +1,120 @@
+{
+  "status": "AUDIT_PASS_EXPERIMENT_STOP_C0",
+  "scope": "local delivered hashes; raw contact records and geometry/distance statistics; not independent simulator replay",
+  "initial_failed_attempt_preserved": true,
+  "source_initial_states": 40,
+  "physical_candidates": 40,
+  "valid_geometry_pairs": 29,
+  "initial_distance_failures": [
+    {
+      "task": 2,
+      "train_init": 2,
+      "distance_m": 0.0006663656126043183
+    },
+    {
+      "task": 8,
+      "train_init": 1,
+      "distance_m": 0.004526369981555597
+    }
+  ],
+  "geometry_endpoint_distance_failures": [
+    {
+      "task": 2,
+      "axis": 1,
+      "offset_m": -0.015,
+      "minimum_train_initial_xy_m": 0.0033081634546771157,
+      "minimum_old32_reconstructed_xy_m": 0.011422508431776442
+    },
+    {
+      "task": 3,
+      "axis": 0,
+      "offset_m": 0.015,
+      "minimum_train_initial_xy_m": 0.004937651215242691,
+      "minimum_old32_reconstructed_xy_m": 0.010962898331518207
+    },
+    {
+      "task": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "minimum_train_initial_xy_m": 0.0040868409794436455,
+      "minimum_old32_reconstructed_xy_m": 0.006759120786830328
+    },
+    {
+      "task": 9,
+      "axis": 0,
+      "offset_m": -0.015,
+      "minimum_train_initial_xy_m": 0.0013243148194953046,
+      "minimum_old32_reconstructed_xy_m": 0.03002762020820426
+    }
+  ],
+  "old32_reconstructed_proximity_failures": [
+    {
+      "task": 2,
+      "axis": 1,
+      "offset_m": 0.015,
+      "minimum_train_initial_xy_m": 0.008577491568223555,
+      "minimum_old32_reconstructed_xy_m": 0.0014225084317764439
+    }
+  ],
+  "nonzero_restore_checks": 120,
+  "pixel_orientation_checks": 40,
+  "empty_surface_noop_view_cases": 20,
+  "fixed_pool_input_upper_bound": 7229,
+  "policy_outputs": 0,
+  "training_updates": 0,
+  "automatic_training_admitted": false,
+  "audit_script_sha256": "c5121c4702c14ba6f3a0eb51db788df1f4a56737dc1203062cb411247f680aca",
+  "hash_checks": {
+    "initial": {
+      "checked": 7,
+      "remote_only": [
+        "task0_init0_physical.npz",
+        "task0_init1_physical.npz",
+        "task0_init2_physical.npz",
+        "task0_init3_physical.npz",
+        "task1_init0_physical.npz",
+        "task1_init1_physical.npz",
+        "task1_init2_physical.npz",
+        "task1_init3_physical.npz",
+        "task2_init0_physical.npz",
+        "task2_init1_physical.npz",
+        "task2_init2_physical.npz",
+        "task2_init3_physical.npz",
+        "task3_init0_physical.npz",
+        "task3_init1_physical.npz",
+        "task3_init2_physical.npz",
+        "task3_init3_physical.npz",
+        "task4_init0_physical.npz",
+        "task4_init1_physical.npz",
+        "task4_init2_physical.npz",
+        "task4_init3_physical.npz",
+        "task5_init0_physical.npz",
+        "task5_init1_physical.npz",
+        "task5_init2_physical.npz",
+        "task5_init3_physical.npz",
+        "task6_init0_physical.npz",
+        "task6_init1_physical.npz",
+        "task6_init2_physical.npz",
+        "task6_init3_physical.npz",
+        "task7_init0_physical.npz",
+        "task7_init1_physical.npz",
+        "task7_init2_physical.npz",
+        "task7_init3_physical.npz",
+        "task8_init0_physical.npz",
+        "task8_init1_physical.npz",
+        "task8_init2_physical.npz",
+        "task8_init3_physical.npz",
+        "task9_init0_physical.npz",
+        "task9_init1_physical.npz",
+        "task9_init2_physical.npz",
+        "task9_init3_physical.npz"
+      ]
+    },
+    "support_repair": {
+      "checked": 5,
+      "remote_only": []
+    }
+  },
+  "authoritative_geometry_sha256": "39b1204fddf3faaf60f321ed0812f7bbfc9160b5391bd88fc562e61793b6de3b",
+  "authoritative_summary_sha256": "99d44a74cede07a0a4809bbc1f3c9832790d8e9419a6627434516e5cfee50f78"
+}

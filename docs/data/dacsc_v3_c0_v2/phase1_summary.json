@@ -1,0 +1,23 @@
+{
+  "status": "STOP_C0",
+  "checks": {
+    "physical_geometry_subset": false,
+    "initial_validation_xy": false,
+    "old32_reconstructed_endpoints": true,
+    "geometry_endpoint_vs_train_initial": true
+  },
+  "valid_geometry_pairs": 0,
+  "valid_tasks": [],
+  "seconds": 141.66407962399535,
+  "no_policy_loaded": true,
+  "no_policy_outputs": true,
+  "new_rollouts": 0,
+  "training_updates": 0,
+  "further_gates_pending": [
+    "nonzero-frame orientation/restoration",
+    "source trajectory length",
+    "full trajectory state exclusion",
+    "native cache preflight"
+  ],
+  "automatic_training_admitted": false
+}
