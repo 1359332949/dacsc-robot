@@ -1,0 +1,22 @@
+{
+  "stage": "EVALUATION_COMPLETE",
+  "batch_size": 8,
+  "optimizer_steps": 810,
+  "total_updates": 810,
+  "completed_draws": 6420,
+  "epochs_complete": 30,
+  "final_checkpoint_sha256": "e49dfdee5fc8e044a69dac844045a403074a4ded0c15b55e01ce7db5031c2c01",
+  "method_admission": "NOT_ADMITTED_SOURCE_GATES",
+  "audit_status": "PASS",
+  "evaluation_summary_sha256": "e2cd6f843fb1dc484e3be061417d99ed6e4025a891fab64386d2679e9b217cfb",
+  "evaluation_status_path": "evaluation/status.json",
+  "gates": {
+    "clean214": false,
+    "geometry_clean32": false,
+    "geometry_shift64": false,
+    "known_style20": false,
+    "procedural_seed120": true,
+    "procedural_family40": true
+  },
+  "no_automatic_next_stage": true
+}

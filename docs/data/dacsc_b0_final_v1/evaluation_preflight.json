@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "42f6ab068b1de5eca32f79d8bf009ddb0462f8c9dfb3a7594c111b800aee6091",
+  "rows": [
+    {
+      "id": "clean_t0_i0",
+      "zero_bridge_bit_exact": true,
+      "counts": {
+        "encoder": 2,
+        "connector": 2,
+        "embed": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "id": "style_t0_table",
+      "zero_bridge_bit_exact": true,
+      "counts": {
+        "encoder": 2,
+        "connector": 2,
+        "embed": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    },
+    {
+      "id": "geo_t0_base_clean",
+      "zero_bridge_bit_exact": true,
+      "counts": {
+        "encoder": 2,
+        "connector": 2,
+        "embed": 2,
+        "prefill": 1,
+        "flow": 10
+      }
+    }
+  ]
+}
