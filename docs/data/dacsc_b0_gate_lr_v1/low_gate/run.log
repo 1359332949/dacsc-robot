@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+ARM_PROGRESS low_gate 1 8 0.17937073155705313
+ARM_PROGRESS low_gate 10 80 0.22221752409716006
+ARM_PROGRESS low_gate 20 160 0.2530703892957559
+ARM_PROGRESS low_gate 27 214 0.20481505043378656
+SOURCE_PROBE_COMPLETE 27 {"clean": {"feature": 5.165919646969997e-05, "action": 0.0013564748980570585, "xyz_first_error": 0.01948788503623065, "rotation_first_error": 0.002027929300741683, "xyz_full50_mean": 0.012869121606651188, "frozen_xyz_first_error": 0.0, "token_gate_mean": 0.015360195152852783, "token_gate_below_1e_3": 0.96953125, "channel_gate_mean": 0.48034890316605894, "full_residual_rms": 0.03208031390423783, "conditional_branch_rms": 0.030696245889516492, "up_bias_rms": 0.00991121992703284}, "bg": {"feature": 0.22592617347836494, "action": 0.07421067440882326, "xyz_first_error": 0.12758796969739572, "rotation_first_error": 0.016176350298531116, "xyz_full50_mean": 0.13965920427967554, "frozen_xyz_first_error": 0.13052996177934323, "token_gate_mean": 0.015325774582022203, "token_gate_below_1e_3": 0.97421875, "channel_gate_mean": 0.4801687591977739, "full_residual_rms": 0.0323937961705694, "conditional_branch_rms": 0.031016848989193158, "up_bias_rms": 0.00991121992703284}}
+ARM_PROGRESS low_gate 30 238 0.23163464886044172
+ARM_PROGRESS low_gate 40 318 0.2034957513779824
+ARM_PROGRESS low_gate 50 398 0.1953658740346369
+ARM_PROGRESS low_gate 54 428 0.2112383028996442
+SOURCE_PROBE_COMPLETE 54 {"clean": {"feature": 0.004370513977482915, "action": 0.008567545824917033, "xyz_first_error": 0.04389240335484128, "rotation_first_error": 0.003997758927360434, "xyz_full50_mean": 0.029541165670859522, "frozen_xyz_first_error": 0.0, "token_gate_mean": 0.018441479862555354, "token_gate_below_1e_3": 0.6515625, "channel_gate_mean": 0.5699448665856358, "full_residual_rms": 0.27517534277477923, "conditional_branch_rms": 0.2730990750972334, "up_bias_rms": 0.01489471968925907}, "bg": {"feature": 0.21009296849370002, "action": 0.0660495039075613, "xyz_first_error": 0.1536820720053841, "rotation_first_error": 0.017723962401862674, "xyz_full50_mean": 0.11732039305365842, "frozen_xyz_first_error": 0.13052996177934323, "token_gate_mean": 0.09189069861246893, "token_gate_below_1e_3": 0.51015625, "channel_gate_mean": 0.5713395601987152, "full_residual_rms": 0.8941146573142527, "conditional_branch_rms": 0.8913982858044728, "up_bias_rms": 0.01489471968925907}}
+ARM_PROGRESS low_gate 60 476 0.20864232094060384
+ARM_PROGRESS low_gate 70 556 0.17560682181314732
+ARM_PROGRESS low_gate 80 636 0.20443344273711722
+ARM_PROGRESS low_gate 90 714 0.21612480125396058
+ARM_PROGRESS low_gate 100 794 0.15598335387740073
+ARM_PROGRESS low_gate 108 856 0.1379195087253157
+SOURCE_PROBE_COMPLETE 108 {"clean": {"feature": 4.3187489063711836e-05, "action": 0.001120680299209198, "xyz_first_error": 0.012191655978474682, "rotation_first_error": 0.001262076943083235, "xyz_full50_mean": 0.01026588058473603, "frozen_xyz_first_error": 0.0, "token_gate_mean": 0.005252016210715161, "token_gate_below_1e_3": 0.6609375, "channel_gate_mean": 0.4197821611046801, "full_residual_rms": 0.027310310672476114, "conditional_branch_rms": 0.015557187107938667, "up_bias_rms": 0.018959755430600248}, "bg": {"feature": 0.18113952800631522, "action": 0.0730124524794519, "xyz_first_error": 0.11766869357541214, "rotation_first_error": 0.015225654764605523, "xyz_full50_mean": 0.12276912724416618, "frozen_xyz_first_error": 0.13052996177934323, "token_gate_mean": 0.32353816911948174, "token_gate_below_1e_3": 0.025, "channel_gate_mean": 0.45625517241944236, "full_residual_rms": 0.912204442100211, "conditional_branch_rms": 0.9071829095109349, "up_bias_rms": 0.018959755430600248}}

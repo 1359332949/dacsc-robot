@@ -1,0 +1,19 @@
+{
+  "status": "PREFLIGHT_PASS",
+  "manifest_sha256": "c9e389127c6a0bf708c8f993b4d16591800b6eb810a7046f71a8414eb45877ae",
+  "checks": [
+    {
+      "copy_update": 1,
+      "loss_gradient_parameters_adam_states_bit_exact": true
+    },
+    {
+      "copy_update": 2,
+      "loss_gradient_parameters_adam_states_bit_exact": true
+    }
+  ],
+  "initial_bridge_sha256": "42276ea06d3ad55b6f9e5808552f61a90e250b15bb9fa8bc483b8a917982f900",
+  "shared_initial_probe_sha256": "2075b0c229d0bde66ebeadc6f207c5e98033cf2f7908f9490b9a30f8de466957",
+  "formal_updates": 0,
+  "extra_copy_optimizer_updates": 4,
+  "no_dev_no_blind": true
+}

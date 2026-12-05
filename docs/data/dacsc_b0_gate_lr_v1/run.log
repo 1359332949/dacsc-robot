@@ -1,0 +1,6 @@
+GATE_LR_PROTOCOL_SEALED c9e389127c6a0bf708c8f993b4d16591800b6eb810a7046f71a8414eb45877ae
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+SOURCE_PROBE_COMPLETE 0 {"clean": {"feature": 0.0, "action": 0.0, "xyz_first_error": 0.0, "rotation_first_error": 0.0, "xyz_full50_mean": 0.0, "frozen_xyz_first_error": 0.0, "token_gate_mean": 0.45345156773691997, "token_gate_below_1e_3": 0.0, "channel_gate_mean": 0.5064806015450586, "full_residual_rms": 0.0, "conditional_branch_rms": 0.0, "up_bias_rms": 0.0}, "bg": {"feature": 0.22614340037107467, "action": 0.08086498007178307, "xyz_first_error": 0.13052996177934323, "rotation_first_error": 0.01595090260026769, "xyz_full50_mean": 0.14773296749287076, "frozen_xyz_first_error": 0.13052996177934323, "token_gate_mean": 0.44696901987772436, "token_gate_below_1e_3": 0.0, "channel_gate_mean": 0.5068071150178184, "full_residual_rms": 0.0, "conditional_branch_rms": 0.0, "up_bias_rms": 0.0}}
+GATE_LR_PREFLIGHT_PASS
+MATCHED_SOURCE_GATE_DIAGNOSTIC_COMPLETE
