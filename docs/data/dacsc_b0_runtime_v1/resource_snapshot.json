@@ -1,0 +1,24 @@
+{
+  "captured_beijing": "2026-12-05T17:51:53.097218+08:00",
+  "completed_updates": 433,
+  "epoch": 3,
+  "total_updates": 6420,
+  "median_seconds_unprofiled": 3.4843847558367997,
+  "last5_seconds": [
+    3.4978176180738956,
+    3.501952065853402,
+    3.5309828149620444,
+    3.5220751320011914,
+    3.573769927956164
+  ],
+  "failure": false,
+  "manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042",
+  "cpu_quota_cores": 20.0,
+  "visible_logical_cpus": 80,
+  "memory_limit_bytes": 66440458240,
+  "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 3504 MiB, 12 %",
+  "runtime_changed": false,
+  "compiler_adopted": false,
+  "no_dev_no_blind": true,
+  "diagnostic_note": "Independent profile/benchmark briefly competed with training; use unprofiled median for throughput. All diagnostic processes have completed."
+}

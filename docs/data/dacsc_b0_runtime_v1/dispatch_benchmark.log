@@ -1,0 +1,55 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+DISPATCH_CASE {"task": 0, "draw": 5, "baseline_seconds": 3.320277025923133, "candidate_seconds": 3.250166523968801, "first_compile_warmup_seconds": 25.06937680603005, "losses_bit_exact": true, "all_gradients_bit_exact": true, "max_gradient_difference": 0.0, "speedup": 1.0215713568634999}
+DISPATCH_CASE {"task": 4, "draw": 6, "baseline_seconds": 3.3723363999743015, "candidate_seconds": 3.256582752102986, "first_compile_warmup_seconds": 3.1766767089720815, "losses_bit_exact": true, "all_gradients_bit_exact": true, "max_gradient_difference": 0.0, "speedup": 1.035544512970403}
+DISPATCH_CASE {"task": 9, "draw": 4, "baseline_seconds": 3.325868122978136, "candidate_seconds": 3.1179500590078533, "first_compile_warmup_seconds": 24.797741370042786, "losses_bit_exact": true, "all_gradients_bit_exact": true, "max_gradient_difference": 0.0, "speedup": 1.0666842188089578}
+{
+  "status": "BENCHMARK_COMPLETE_NOT_ADOPTED",
+  "no_live_updates": true,
+  "no_live_code_changes": true,
+  "backend": "eager",
+  "compile_mode": "dynamic=False, fullgraph=False",
+  "source_tasks": [
+    0,
+    4,
+    9
+  ],
+  "concurrent_live_training": true,
+  "checkpoint_sha256": "9d233aabb6c8c4fc435fc13fb8bdb11f41fa7eca91b8245c147d4184c8a68601",
+  "cases": [
+    {
+      "task": 0,
+      "draw": 5,
+      "baseline_seconds": 3.320277025923133,
+      "candidate_seconds": 3.250166523968801,
+      "first_compile_warmup_seconds": 25.06937680603005,
+      "losses_bit_exact": true,
+      "all_gradients_bit_exact": true,
+      "max_gradient_difference": 0.0,
+      "speedup": 1.0215713568634999
+    },
+    {
+      "task": 4,
+      "draw": 6,
+      "baseline_seconds": 3.3723363999743015,
+      "candidate_seconds": 3.256582752102986,
+      "first_compile_warmup_seconds": 3.1766767089720815,
+      "losses_bit_exact": true,
+      "all_gradients_bit_exact": true,
+      "max_gradient_difference": 0.0,
+      "speedup": 1.035544512970403
+    },
+    {
+      "task": 9,
+      "draw": 4,
+      "baseline_seconds": 3.325868122978136,
+      "candidate_seconds": 3.1179500590078533,
+      "first_compile_warmup_seconds": 24.797741370042786,
+      "losses_bit_exact": true,
+      "all_gradients_bit_exact": true,
+      "max_gradient_difference": 0.0,
+      "speedup": 1.0666842188089578
+    }
+  ],
+  "parameters_buffers_unchanged": true
+}
