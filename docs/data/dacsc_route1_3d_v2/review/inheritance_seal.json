@@ -1,0 +1,27 @@
+{
+  "status": "V2_ACQUISITION_SEALED",
+  "validation_sha256": "46374174bfc62d9c5e2a47a5df39a766e0269fe6e28ac6821bcbef17b1315976",
+  "draw_sha256": "1cd2fbc9d1312ef1f54b3e48a3a26d2d23621f4a8799dc920b6ae27b7c301f3e",
+  "inherited_v1_stop_sha256": "9b1f7134270fdd26076be9729407a124a86b4ab74b508a0d06311c193f63571c",
+  "code_sha256": {
+    "dacsc/dacsc_channel_bridge.py": "0ca65f8fdaf5c2bed204276ab4feff2bbf698e9bf8148a2d53ab93e55892af9f",
+    "dacsc/route1_priors.py": "abde09d358c5b232608df6a2a9ee13e7c41a10d4e9571f8ad10ad8438c7b67cf",
+    "dacsc/post_bridge.py": "f8b5639a73cf5125bc7aac1c7c6b7622cdbf4c8b2b288bb870067ee1569ee8d8",
+    "dacsc/egl_readback_guard.py": "13eb93751cdb8a284725a1d4a8dff787786a637f32f4fd9ef54d488101443d77",
+    "dacsc/route1_rendering_v2.py": "9a34fb5e6322e358a77db6b3e194da93d711f9553e989ae7f5a8d26a1438a903",
+    "scripts/route1_3d_v2_prepare.py": "451865448e42e088983957f1e2360b437cdbc80b14b5f0902f3faafceeaaffc0",
+    "scripts/route1_3d_v2_render.py": "e5bc248845923f2f89d1cfdbb2acb0973ccc91fdbafc86bbbafab6a3cbccd471",
+    "scripts/route1_3d_plan.py": "7c333de457108b0dc200a8747acfc0b43b993868be09ebac9f1e6a644c12baa2",
+    "docs/DACSC_ROUTE1_3D_V2_PROTOCOL.md": "e672689d3d183170fdf9ae922c2db899320a2810ca9883ba9fd5f17f92a5da22"
+  },
+  "raw_rgb_tolerance": {
+    "max_abs_diff": 1,
+    "changed_pixels": 16
+  },
+  "no_pixel_substitution": true,
+  "geometry_family": "wood",
+  "expected_training_inputs": 2280,
+  "expected_validation_inputs": 337,
+  "actual_training_updates": 0,
+  "model_weights_loaded": false
+}

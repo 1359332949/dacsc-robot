@@ -1,0 +1,28 @@
+{
+  "status": "PASS_BOUNDED_RGB_AND_RAW_INPUT_AUDIT",
+  "inputs": 2617,
+  "roles": {
+    "train": 2280,
+    "validation": 337
+  },
+  "same_state_view_comparisons": 9832,
+  "clean_repeat_restore_jitter_events": 8,
+  "bounded_material_events": 5,
+  "jitter_events": 13,
+  "visible_effect_counts": {
+    "train": [
+      2160,
+      1452
+    ],
+    "validation": [
+      298,
+      218
+    ]
+  },
+  "no_pixel_substitution": true,
+  "rgb_not_claimed_bit_exact": true,
+  "scope": "raw RGB files, receipts, reconstructed recorded same-state comparisons, visibility/counts; runtime non-RGB guards and geometry SHA proofs",
+  "validation_sha256": "46374174bfc62d9c5e2a47a5df39a766e0269fe6e28ac6821bcbef17b1315976",
+  "inheritance_sha256": "c5610770d7f0c43c993e81e80f4e7101a10ef8b19f37d74cd1d032b79aec5782",
+  "audit_script_sha256": "3b18967156f61c68cc533d618a1f647348bde0906f923360a6ca0f665268f1db"
+}

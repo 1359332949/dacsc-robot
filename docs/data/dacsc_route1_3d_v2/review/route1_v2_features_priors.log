@@ -1,0 +1,442 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Instruct weights ...
+ROUTE1_FEATURE_TASK 0 inputs 228
+ROUTE1_FEATURE_TASK 1 inputs 456
+ROUTE1_FEATURE_TASK 2 inputs 684
+ROUTE1_FEATURE_TASK 3 inputs 912
+ROUTE1_FEATURE_TASK 4 inputs 1140
+ROUTE1_FEATURE_TASK 5 inputs 1368
+ROUTE1_FEATURE_TASK 6 inputs 1596
+ROUTE1_FEATURE_TASK 7 inputs 1824
+ROUTE1_FEATURE_TASK 8 inputs 2052
+ROUTE1_FEATURE_TASK 9 inputs 2280
+ROUTE1_JACOBIAN 0 0
+ROUTE1_JACOBIAN 0 1
+ROUTE1_JACOBIAN 0 2
+ROUTE1_JACOBIAN 0 3
+ROUTE1_JACOBIAN 0 4
+ROUTE1_JACOBIAN 0 5
+ROUTE1_JACOBIAN 0 6
+ROUTE1_JACOBIAN 0 7
+ROUTE1_JACOBIAN 0 8
+ROUTE1_JACOBIAN 0 9
+ROUTE1_JACOBIAN 0 10
+ROUTE1_JACOBIAN 0 11
+ROUTE1_JACOBIAN 1 0
+ROUTE1_JACOBIAN 1 1
+ROUTE1_JACOBIAN 1 2
+ROUTE1_JACOBIAN 1 3
+ROUTE1_JACOBIAN 1 4
+ROUTE1_JACOBIAN 1 5
+ROUTE1_JACOBIAN 1 6
+ROUTE1_JACOBIAN 1 7
+ROUTE1_JACOBIAN 1 8
+ROUTE1_JACOBIAN 1 9
+ROUTE1_JACOBIAN 1 10
+ROUTE1_JACOBIAN 1 11
+ROUTE1_JACOBIAN 2 0
+ROUTE1_JACOBIAN 2 1
+ROUTE1_JACOBIAN 2 2
+ROUTE1_JACOBIAN 2 3
+ROUTE1_JACOBIAN 2 4
+ROUTE1_JACOBIAN 2 5
+ROUTE1_JACOBIAN 2 6
+ROUTE1_JACOBIAN 2 7
+ROUTE1_JACOBIAN 2 8
+ROUTE1_JACOBIAN 2 9
+ROUTE1_JACOBIAN 2 10
+ROUTE1_JACOBIAN 2 11
+ROUTE1_JACOBIAN 3 0
+ROUTE1_JACOBIAN 3 1
+ROUTE1_JACOBIAN 3 2
+ROUTE1_JACOBIAN 3 3
+ROUTE1_JACOBIAN 3 4
+ROUTE1_JACOBIAN 3 5
+ROUTE1_JACOBIAN 3 6
+ROUTE1_JACOBIAN 3 7
+ROUTE1_JACOBIAN 3 8
+ROUTE1_JACOBIAN 3 9
+ROUTE1_JACOBIAN 3 10
+ROUTE1_JACOBIAN 3 11
+ROUTE1_JACOBIAN 4 0
+ROUTE1_JACOBIAN 4 1
+ROUTE1_JACOBIAN 4 2
+ROUTE1_JACOBIAN 4 3
+ROUTE1_JACOBIAN 4 4
+ROUTE1_JACOBIAN 4 5
+ROUTE1_JACOBIAN 4 6
+ROUTE1_JACOBIAN 4 7
+ROUTE1_JACOBIAN 4 8
+ROUTE1_JACOBIAN 4 9
+ROUTE1_JACOBIAN 4 10
+ROUTE1_JACOBIAN 4 11
+ROUTE1_JACOBIAN 5 0
+ROUTE1_JACOBIAN 5 1
+ROUTE1_JACOBIAN 5 2
+ROUTE1_JACOBIAN 5 3
+ROUTE1_JACOBIAN 5 4
+ROUTE1_JACOBIAN 5 5
+ROUTE1_JACOBIAN 5 6
+ROUTE1_JACOBIAN 5 7
+ROUTE1_JACOBIAN 5 8
+ROUTE1_JACOBIAN 5 9
+ROUTE1_JACOBIAN 5 10
+ROUTE1_JACOBIAN 5 11
+ROUTE1_JACOBIAN 6 0
+ROUTE1_JACOBIAN 6 1
+ROUTE1_JACOBIAN 6 2
+ROUTE1_JACOBIAN 6 3
+ROUTE1_JACOBIAN 6 4
+ROUTE1_JACOBIAN 6 5
+ROUTE1_JACOBIAN 6 6
+ROUTE1_JACOBIAN 6 7
+ROUTE1_JACOBIAN 6 8
+ROUTE1_JACOBIAN 6 9
+ROUTE1_JACOBIAN 6 10
+ROUTE1_JACOBIAN 6 11
+ROUTE1_JACOBIAN 7 0
+ROUTE1_JACOBIAN 7 1
+ROUTE1_JACOBIAN 7 2
+ROUTE1_JACOBIAN 7 3
+ROUTE1_JACOBIAN 7 4
+ROUTE1_JACOBIAN 7 5
+ROUTE1_JACOBIAN 7 6
+ROUTE1_JACOBIAN 7 7
+ROUTE1_JACOBIAN 7 8
+ROUTE1_JACOBIAN 7 9
+ROUTE1_JACOBIAN 7 10
+ROUTE1_JACOBIAN 7 11
+ROUTE1_JACOBIAN 8 0
+ROUTE1_JACOBIAN 8 1
+ROUTE1_JACOBIAN 8 2
+ROUTE1_JACOBIAN 8 3
+ROUTE1_JACOBIAN 8 4
+ROUTE1_JACOBIAN 8 5
+ROUTE1_JACOBIAN 8 6
+ROUTE1_JACOBIAN 8 7
+ROUTE1_JACOBIAN 8 8
+ROUTE1_JACOBIAN 8 9
+ROUTE1_JACOBIAN 8 10
+ROUTE1_JACOBIAN 8 11
+ROUTE1_JACOBIAN 9 0
+ROUTE1_JACOBIAN 9 1
+ROUTE1_JACOBIAN 9 2
+ROUTE1_JACOBIAN 9 3
+ROUTE1_JACOBIAN 9 4
+ROUTE1_JACOBIAN 9 5
+ROUTE1_JACOBIAN 9 6
+ROUTE1_JACOBIAN 9 7
+ROUTE1_JACOBIAN 9 8
+ROUTE1_JACOBIAN 9 9
+ROUTE1_JACOBIAN 9 10
+ROUTE1_JACOBIAN 9 11
+{
+  "status": "STOP_SOURCE_ACTIVATION_LT80",
+  "source_frames": 120,
+  "feature_inputs": 2280,
+  "tau": [
+    2.13682222366333,
+    2.032017946243286
+  ],
+  "kappa": [
+    2.13682222366333,
+    2.032017946243286
+  ],
+  "visible": [
+    2160,
+    1452
+  ],
+  "activated": [
+    1146,
+    443
+  ],
+  "activation_rate": [
+    0.5305555555555556,
+    0.30509641873278237
+  ],
+  "minimum_required": 0.8,
+  "clean_deadzone_rate": [
+    1.0,
+    1.0
+  ],
+  "folds": [
+    {
+      "held_task": 0,
+      "fit_tasks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9995748310663033,
+        0.9995628427812641
+      ],
+      "u_prob_correlation": [
+        0.999293289476118,
+        0.9991207563767383
+      ],
+      "oof_bg_rate": [
+        0.5416666666666666,
+        0.375
+      ]
+    },
+    {
+      "held_task": 1,
+      "fit_tasks": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9995915010096597,
+        0.99962635086929
+      ],
+      "u_prob_correlation": [
+        0.9991491156794962,
+        0.9991963728641019
+      ],
+      "oof_bg_rate": [
+        0.47685185185185186,
+        0.3333333333333333
+      ]
+    },
+    {
+      "held_task": 2,
+      "fit_tasks": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9995665231188932,
+        0.9992533550797955
+      ],
+      "u_prob_correlation": [
+        0.9991916736210309,
+        0.9984420964727343
+      ],
+      "oof_bg_rate": [
+        0.4583333333333333,
+        0.4861111111111111
+      ]
+    },
+    {
+      "held_task": 3,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9996072136189036,
+        0.9995670839932996
+      ],
+      "u_prob_correlation": [
+        0.9993755722330179,
+        0.9991039029643047
+      ],
+      "oof_bg_rate": [
+        0.5879629629629629,
+        0.2638888888888889
+      ]
+    },
+    {
+      "held_task": 4,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9991957274657731,
+        0.9994894453837218
+      ],
+      "u_prob_correlation": [
+        0.9984658952834947,
+        0.9990383017217112
+      ],
+      "oof_bg_rate": [
+        0.7916666666666666,
+        0.1111111111111111
+      ]
+    },
+    {
+      "held_task": 5,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9948918096387944,
+        0.9959905347493425
+      ],
+      "u_prob_correlation": [
+        0.9949485192963246,
+        0.9946334723796628
+      ],
+      "oof_bg_rate": [
+        0.5694444444444444,
+        0.5
+      ]
+    },
+    {
+      "held_task": 6,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9995698148952682,
+        0.999771827229621
+      ],
+      "u_prob_correlation": [
+        0.9992647504828458,
+        0.9995135645036367
+      ],
+      "oof_bg_rate": [
+        0.6666666666666666,
+        0.4305555555555556
+      ]
+    },
+    {
+      "held_task": 7,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9994740461491428,
+        0.999455456148061
+      ],
+      "u_prob_correlation": [
+        0.999064408003029,
+        0.9989162316375202
+      ],
+      "oof_bg_rate": [
+        0.6527777777777778,
+        0.23076923076923078
+      ]
+    },
+    {
+      "held_task": 8,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9996422827559013,
+        0.999644114156463
+      ],
+      "u_prob_correlation": [
+        0.9993480329254989,
+        0.9993150541038403
+      ],
+      "oof_bg_rate": [
+        0.5277777777777778,
+        0.5833333333333334
+      ]
+    },
+    {
+      "held_task": 9,
+      "fit_tasks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fit_frames": 108,
+      "pi_correlation": [
+        0.9994897660445512,
+        0.9995074294675699
+      ],
+      "u_prob_correlation": [
+        0.999055343142179,
+        0.9988141417381091
+      ],
+      "oof_bg_rate": [
+        0.6527777777777778,
+        0.2361111111111111
+      ]
+    }
+  ],
+  "source_prior_sha256": "3ee8c700e8b7b4c92d9147bf5db6028a857c45e7a32d10e9725fe81c5041f380",
+  "code_sha256": "ddc170ac85315ac55db7c2121701e8d37ce71a3c31a2d785033c3bf1c127eb01",
+  "unchanged_parameters_buffers_versions": true,
+  "no_validation_or_historical_geometry_used_for_priors": true,
+  "training_updates": 0,
+  "seconds": 997.9001319089439,
+  "jacobian_scope": "first6 unclipped-to-clipped native commands; .05 xyz/.5 rotation scaling after BF16 VJP, same census convention"
+}
+

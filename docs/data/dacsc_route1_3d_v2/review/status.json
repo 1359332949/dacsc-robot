@@ -1,0 +1,79 @@
+{
+  "status": "STOP_SOURCE_ACTIVATION_LT80",
+  "inheritance_validation_sha256": "46374174bfc62d9c5e2a47a5df39a766e0269fe6e28ac6821bcbef17b1315976",
+  "components": [
+    {
+      "stage": "A_train_render",
+      "status": "PASS_BOUNDED_RENDER_ONLY",
+      "inputs": 2280
+    },
+    {
+      "stage": "A_validation_render",
+      "status": "PASS_BOUNDED_RENDER_ONLY",
+      "inputs": 337
+    },
+    {
+      "stage": "A_raw_acquisition_audit",
+      "status": "PASS",
+      "same_state_view_comparisons": 9832,
+      "clean_jitter_events": 8
+    },
+    {
+      "stage": "B_feature_extraction",
+      "status": "PASS",
+      "inputs": 2280
+    },
+    {
+      "stage": "B_native_jacobians",
+      "status": "PASS",
+      "source_frames": 120
+    },
+    {
+      "stage": "B_source_prior_fit",
+      "status": "PASS",
+      "source_priors_sha256": "3ee8c700e8b7b4c92d9147bf5db6028a857c45e7a32d10e9725fe81c5041f380"
+    },
+    {
+      "stage": "B_activation_gate",
+      "status": "FAIL",
+      "visible": [
+        2160,
+        1452
+      ],
+      "activated": [
+        1146,
+        443
+      ],
+      "rates": [
+        0.5305555555555556,
+        0.30509641873278237
+      ],
+      "required_per_view": 0.8
+    },
+    {
+      "stage": "C_native_arm_preflight",
+      "status": "NOT_RUN_AFTER_STOP"
+    },
+    {
+      "stage": "D_matched_training",
+      "status": "NOT_RUN_AFTER_STOP"
+    },
+    {
+      "stage": "E_final_evaluation",
+      "status": "NOT_RUN_AFTER_STOP"
+    }
+  ],
+  "source_priors_fitted": true,
+  "backbone_was_loaded_frozen": true,
+  "formal_training_updates": 0,
+  "arm_policy_outputs": 0,
+  "validation_policy_outputs": 0,
+  "no_threshold_or_algorithm_changes": true,
+  "no_automatic_next_stage": true,
+  "independent_prior_audit": "AUDIT_PASS_STOP_SOURCE_ACTIVATION_LT80",
+  "clean_repeat_restore_events": 8,
+  "bounded_material_events": 5,
+  "complete_1lsb_log_records": 13,
+  "acquisition_audit_sha256": "2dba9321f1ff3d2a060afafaa0370e4f2861c956dadcf32fed940f862f8fd3dc",
+  "prior_independent_audit_sha256": "879a6a6ab3a638de5016c3ab3c4878f37ecdac76ca3ab028fd389cbdff654d69"
+}
