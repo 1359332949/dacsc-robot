@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 import numpy as np
 import torch
-from audit_smolvla_causal_source import ROOT,BASE_HASH,read,write,sha,framehash,load_actor,model_hash,buffers_hash
+from audit_smolvla_causal_source import ROOT,BASE_HASH,read,write,sha,framehash,load_actor,model_hash,buffers_hash,batch_to_cuda
 from dacsc.post_bridge import PostConnectorBridge
 from dacsc.post_action_tape import capture_native_post,cached_native_action,tensor_digest,batch_digest
 from dacsc.procedural_background import sample_spec,apply_background
@@ -126,6 +126,9 @@ def run():
                 bg[key]=value;proofs.append(proof);specs.append(spec)
         torch.save(specs,OUT/f'case{t}_spec.pt')
         noise=torch.randn((1,50,policy.config.max_action_dim),generator=torch.Generator().manual_seed(c['noise_seed'])).cuda()
+        # Cached data is CPU; use the same raw-batch device path as the proven
+        # native source/census entry, before the policy's own normalization.
+        batch=batch_to_cuda(batch);bg=batch_to_cuda(bg)
         clean_cache=capture_native_post(policy,batch,noise);bg_cache=capture_native_post(policy,bg,noise)
         for name,b,cache in (('clean',batch,clean_cache),('bg',bg,bg_cache)):
             with torch.enable_grad():raw,norm,_,counts=cached_native_action(policy,b,cache,noise,bridge)
