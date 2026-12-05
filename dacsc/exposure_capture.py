@@ -58,13 +58,14 @@ def foreground_from_segmentation(seg,geom_names,geom_type):
 class NativeExposureCapture:
     """Patch the pinned MjSim.render only inside a source capture scope.
 
-    Each native RGB call returns an exact copy of its original pixels. Additional
-    SEG/RGB calls use the original unpatched function, hence cannot recurse.
-    Physics, RNG, render flags and repeated RGB must remain exact or we stop.
+    Each native RGB call returns an exact copy of its original pixels. SEG is
+    drawn in an isolated GL context from a copy of the exposure's cached data.
+    No second draw touches the native framebuffer. Physics/RNG/flags stay exact.
     """
-    def __init__(self,sim_class=None,geom_type=None,capacity=128):
+    def __init__(self,sim_class=None,geom_type=None,capacity=128,segmenter_factory=None):
         self.sim_class=sim_class;self.geom_type=geom_type
         self.records=deque(maxlen=capacity);self.calls=0;self.verified=0
+        self.segmenter_factory=segmenter_factory;self.segmenters={}
 
     def __enter__(self):
         if self.sim_class is None:
@@ -86,10 +87,13 @@ class NativeExposureCapture:
             if rgb.shape!=(256,256,3) or rgb.dtype!=np.uint8:raise ValueError('native uint8 RGB contract')
             before=snapshot(sim);rng=rng_digest()
             flags=np.array(sim._render_context_offscreen.scn.flags).copy()
-            seg=scope.original(sim,**dict(kw,segmentation=True))
-            # A fresh color pass also leaves the framebuffer in normal RGB mode.
-            repeat=scope.original(sim,**kw)
-            if not np.array_equal(rgb,repeat):raise RuntimeError('exposure sidecar changed repeated native RGB')
+            if id(sim) not in scope.segmenters:
+                if scope.segmenter_factory is None:
+                    from dacsc.isolated_segmentation import IsolatedSegmentation
+                    scope.segmenters[id(sim)]=IsolatedSegmentation(sim)
+                else:scope.segmenters[id(sim)]=scope.segmenter_factory(sim)
+            seg=scope.segmenters[id(sim)].capture(sim,sim._render_context_offscreen)
+            if not np.array_equal(rgb,np.asarray(original)):raise RuntimeError('exposure sidecar changed original RGB payload')
             if not np.array_equal(flags,sim._render_context_offscreen.scn.flags):raise RuntimeError('render flags changed')
             if not same_snapshot(before,snapshot(sim)):raise RuntimeError('exposure sidecar changed physics/derived state')
             if rng_digest()!=rng:raise RuntimeError('exposure sidecar advanced Python/NumPy/Torch RNG')
@@ -103,7 +107,12 @@ class NativeExposureCapture:
         self.sim_class.render=render
         return self
 
-    def __exit__(self,*exc):self.sim_class.render=self.original
+    def __exit__(self,*exc):
+        self.sim_class.render=self.original
+        for key in list(self.segmenters):self.segmenters.pop(key).close()
+
+    def release_sim(self,sim):
+        if id(sim) in self.segmenters:self.segmenters.pop(id(sim)).close()
 
     def match(self,sim,camera,observation_rgb):
         matches=[]

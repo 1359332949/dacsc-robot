@@ -13,7 +13,7 @@ from dacsc.exposure_capture import NativeExposureCapture,CAMERAS,orient,snapshot
 OUT=ROOT/'runs/dacsc_bridge_source_v2'
 KEYS=('agentview_image','robot0_eye_in_hand_image')
 INPUT_KEYS=('observation.images.image','observation.images.image2')
-CODE=('dacsc/exposure_capture.py','tests/test_exposure_capture.py','scripts/capture_bridge_source_v2.py',
+CODE=('dacsc/exposure_capture.py','dacsc/isolated_segmentation.py','tests/test_exposure_capture.py','scripts/capture_bridge_source_v2.py',
       'docs/DACSC_SOURCE_V2_PROTOCOL.md','scripts/phase3_smolvla_common.py','scripts/audit_smolvla_causal_source.py')
 
 
@@ -35,10 +35,12 @@ def prepare():
     assert sha(RECEIPT)==RECEIPT_HASH
     from robosuite.utils import binding_utils
     from robosuite.environments import robot_env
+    import inspect,mujoco
+    renderer_file=Path(inspect.getsourcefile(mujoco.Renderer))
     m=dict(schema='native_source_exposure_v2',source_commit=r['git_commit'],code_sha256=r['code_sha256'],
         source_tasks=list(range(10)),init_index=0,seed=0,stride=6,max_steps=220,max_frames_per_task=32,
         base_parameter_sha256=BASE_HASH,legacy_receipt_sha256=RECEIPT_HASH,
-        native_libraries={module.__file__:sha(module.__file__) for module in (binding_utils,robot_env)},
+        native_libraries={**{module.__file__:sha(module.__file__) for module in (binding_utils,robot_env)},str(renderer_file):sha(renderer_file)},
         legacy_caches={str(t['task']):t['cache_sha256'] for t in read(RECEIPT)['tasks']},
         scope='native source RGB/seg/state capture;no optimizer,target trials,Dev50 or Blind;not success evaluation')
     path=OUT/'manifest.json'
@@ -88,11 +90,11 @@ def matched_exposures(capture,suite,obs,batch):
 def pilot():
     m=lock();actor=load_actor();p=actor._model;assert model_hash(p)==BASE_HASH
     before=(buffers_hash(p),[v._version for v in p.parameters()]);runs={}
-    for hooked in (False,True):
+    for task,hooked in ((0,False),(0,True),(7,False),(7,True)):
         context=NativeExposureCapture() if hooked else contextlib.nullcontext(None)
         rows=[]
         with context as cap:
-            suite,_,obs=setup_case(0,0)
+            suite,_,obs=setup_case(task,0)
             try:
                 renderer=renderer_guard();actor.reset(0);seed_torch(0)
                 for step in range(7):
@@ -106,16 +108,21 @@ def pilot():
                         result=suite.step(action);assert not result.done and not result.success,'unexpected source-prefix termination'
                         obs=result.obs
                     rows.append(row)
-            finally:suite.close()
-        runs['hooked' if hooked else 'native']=dict(rows=rows,sidecar_calls=cap.calls if hooked else 0)
-    for a,b in zip(runs['native']['rows'],runs['hooked']['rows']):
-        for key in ('step','input_sha256','sampling_state_sha256','rgb_sha256','rng_before','action','rng_after'):
-            assert a.get(key)==b.get(key),('native exposure changed pilot',a['step'],key)
-    assert len(runs['native']['rows'])==len(runs['hooked']['rows'])==7
+            finally:
+                try:
+                    if cap is not None:cap.release_sim(suite._env.sim)
+                finally:suite.close()
+        runs[f'task{task}_'+('hooked' if hooked else 'native')]=dict(rows=rows,sidecar_calls=cap.calls if hooked else 0)
+    for task in (0,7):
+        native,hooked=runs[f'task{task}_native']['rows'],runs[f'task{task}_hooked']['rows']
+        for a,b in zip(native,hooked):
+            for key in ('step','input_sha256','sampling_state_sha256','rgb_sha256','rng_before','action','rng_after'):
+                assert a.get(key)==b.get(key),('native exposure changed pilot',task,a['step'],key)
+        assert len(native)==len(hooked)==7
     assert model_hash(p)==BASE_HASH and before==(buffers_hash(p),[v._version for v in p.parameters()])
     write(OUT/'pilot.json',dict(status='PASS',manifest_sha256=sha(OUT/'manifest.json'),runs=runs,
-        compared_source_steps=7,explicit_steps_per_arm=6,renderer=renderer,parameters_buffers_versions_unchanged=True,
-        no_training_no_dev_no_blind=True,scope='source task0 prefix only;per-exposure exact guards remain mandatory in full capture'))
+        compared_source_steps=14,explicit_steps_per_arm=6,renderer=renderer,parameters_buffers_versions_unchanged=True,
+        no_training_no_dev_no_blind=True,scope='source task0/task7 prefixes;per-exposure exact guards remain mandatory in full capture'))
     print('SOURCE_V2_PILOT_PASS',flush=True)
 
 
@@ -167,7 +174,9 @@ def worker(shard,workers):
                     trace.append(dict(step=step,rng_before=before_rng,rng_after=rng_digest(),action=np.asarray(action).tolist()))
                     result=suite.step(action);obs=result.obs
                     if result.done or result.success:break
-            finally:suite.close()
+            finally:
+                try:cap.release_sim(suite._env.sim)
+                finally:suite.close()
         tmp=td/'batches.pending.pt';torch.save(dict(schema='native_source_exposure_v2',batches=batches),tmp);tmp.replace(td/'batches.pt')
         write(td/'frames.json',dict(rows=frames));write(td/'trace.json',dict(rows=trace))
         assert model_hash(p)==BASE_HASH and before==(buffers_hash(p),[v._version for v in p.parameters()])
