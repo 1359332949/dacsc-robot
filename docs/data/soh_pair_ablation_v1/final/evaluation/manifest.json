@@ -1,0 +1,1213 @@
+{
+  "schema": "soh_pair_source_evaluation_v1",
+  "training_manifest_sha256": "84883a98b9597c1958a9b94af3239d19ae7e2de038bf8b22f7fe1d53f7e7d969",
+  "training_audit_sha256": "eabb6eef8c29b205782583260e47de9819590c02a6de6517f97d5cd4f52afdfd",
+  "checkpoint_sha256": {
+    "control": "520ae4b7baa310bc8e1307d9ae1c5120bdcda1640d7167d85b68a5a883ad8685",
+    "treatment": "37c7c4a255988020ab21485d1bf575fe9ce41ca8e47cf7b87eb648df027cd561"
+  },
+  "geometry_parent_sha256": "9090fa9887d0c83346bc24ec0fa51297b393d938327eebb606482e7d930b24ea",
+  "geometry": [
+    {
+      "task": 0,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.00954205822199583,
+            "cosine": 0.9999999941645596,
+            "amplitude": 0.9999999941645596
+          },
+          "rotation": {
+            "native_norm": 0.0037416256964206696,
+            "cosine": 0.9999999930313738,
+            "amplitude": 0.9999999930313739
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.00954205822199583,
+            "cosine": 0.9999999941645596,
+            "amplitude": 0.9999999941645596
+          },
+          "rotation": {
+            "native_norm": 0.0037416256964206696,
+            "cosine": 0.9999999930313738,
+            "amplitude": 0.9999999930313739
+          }
+        }
+      }
+    },
+    {
+      "task": 0,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.0061387429013848305,
+            "cosine": 1.0000000249382097,
+            "amplitude": 1.0000000249382095
+          },
+          "rotation": {
+            "native_norm": 0.0034432117827236652,
+            "cosine": 1.0000000347324813,
+            "amplitude": 1.0000000347324813
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.0061387429013848305,
+            "cosine": 1.0000000249382097,
+            "amplitude": 1.0000000249382095
+          },
+          "rotation": {
+            "native_norm": 0.0034432117827236652,
+            "cosine": 1.0000000347324813,
+            "amplitude": 1.0000000347324813
+          }
+        }
+      }
+    },
+    {
+      "task": 0,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.026294957846403122,
+            "cosine": 0.999999958819603,
+            "amplitude": 0.9999999588196031
+          },
+          "rotation": {
+            "native_norm": 0.004898454528301954,
+            "cosine": 1.0000000120275494,
+            "amplitude": 1.0000000120275496
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.026294957846403122,
+            "cosine": 0.999999958819603,
+            "amplitude": 0.9999999588196031
+          },
+          "rotation": {
+            "native_norm": 0.004898454528301954,
+            "cosine": 1.0000000120275494,
+            "amplitude": 1.0000000120275496
+          }
+        }
+      }
+    },
+    {
+      "task": 1,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.019196266308426857,
+            "cosine": 0.9999999894272841,
+            "amplitude": 0.9999999894272842
+          },
+          "rotation": {
+            "native_norm": 0.0010660544503480196,
+            "cosine": 0.9999999830757526,
+            "amplitude": 0.9999999830757528
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.019196266308426857,
+            "cosine": 0.9999999894272841,
+            "amplitude": 0.9999999894272842
+          },
+          "rotation": {
+            "native_norm": 0.0010660544503480196,
+            "cosine": 0.9999999830757526,
+            "amplitude": 0.9999999830757528
+          }
+        }
+      }
+    },
+    {
+      "task": 1,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.006692961789667606,
+            "cosine": 1.000000019015298,
+            "amplitude": 1.000000019015298
+          },
+          "rotation": {
+            "native_norm": 0.0012269666185602546,
+            "cosine": 1.0000000276293806,
+            "amplitude": 1.0000000276293806
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.006692961789667606,
+            "cosine": 1.000000019015298,
+            "amplitude": 1.000000019015298
+          },
+          "rotation": {
+            "native_norm": 0.0012269666185602546,
+            "cosine": 1.0000000276293806,
+            "amplitude": 1.0000000276293806
+          }
+        }
+      }
+    },
+    {
+      "task": 1,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.007554781157523394,
+            "cosine": 1.0000000262630353,
+            "amplitude": 1.0000000262630353
+          },
+          "rotation": {
+            "native_norm": 0.0007081998628564179,
+            "cosine": 0.9999999927332572,
+            "amplitude": 0.9999999927332572
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.007554781157523394,
+            "cosine": 1.0000000262630353,
+            "amplitude": 1.0000000262630353
+          },
+          "rotation": {
+            "native_norm": 0.0007081998628564179,
+            "cosine": 0.9999999927332572,
+            "amplitude": 0.9999999927332572
+          }
+        }
+      }
+    },
+    {
+      "task": 1,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.011227496899664402,
+            "cosine": 1.0000000108177665,
+            "amplitude": 1.0000000108177665
+          },
+          "rotation": {
+            "native_norm": 0.0006693934556096792,
+            "cosine": 1.0000000367684998,
+            "amplitude": 1.0000000367685
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.011227496899664402,
+            "cosine": 1.0000000108177665,
+            "amplitude": 1.0000000108177665
+          },
+          "rotation": {
+            "native_norm": 0.0006693934556096792,
+            "cosine": 1.0000000367684998,
+            "amplitude": 1.0000000367685
+          }
+        }
+      }
+    },
+    {
+      "task": 2,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.00868926476687193,
+            "cosine": 1.0000000262597029,
+            "amplitude": 1.0000000262597029
+          },
+          "rotation": {
+            "native_norm": 0.001464276690967381,
+            "cosine": 1.0000000091063002,
+            "amplitude": 1.0000000091063004
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.00868926476687193,
+            "cosine": 1.0000000262597029,
+            "amplitude": 1.0000000262597029
+          },
+          "rotation": {
+            "native_norm": 0.001464276690967381,
+            "cosine": 1.0000000091063002,
+            "amplitude": 1.0000000091063004
+          }
+        }
+      }
+    },
+    {
+      "task": 2,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.010309222154319286,
+            "cosine": 1.000000023631623,
+            "amplitude": 1.000000023631623
+          },
+          "rotation": {
+            "native_norm": 0.004826363176107407,
+            "cosine": 1.0000000717634465,
+            "amplitude": 1.0000000717634463
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.010309222154319286,
+            "cosine": 1.000000023631623,
+            "amplitude": 1.000000023631623
+          },
+          "rotation": {
+            "native_norm": 0.004826363176107407,
+            "cosine": 1.0000000717634465,
+            "amplitude": 1.0000000717634463
+          }
+        }
+      }
+    },
+    {
+      "task": 2,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.00849818903952837,
+            "cosine": 0.9999999931666659,
+            "amplitude": 0.9999999931666659
+          },
+          "rotation": {
+            "native_norm": 0.0012260308722034097,
+            "cosine": 0.9999999668445543,
+            "amplitude": 0.9999999668445545
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.00849818903952837,
+            "cosine": 0.9999999931666659,
+            "amplitude": 0.9999999931666659
+          },
+          "rotation": {
+            "native_norm": 0.0012260308722034097,
+            "cosine": 0.9999999668445543,
+            "amplitude": 0.9999999668445545
+          }
+        }
+      }
+    },
+    {
+      "task": 2,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.00965000968426466,
+            "cosine": 0.9999999984880797,
+            "amplitude": 0.99999999848808
+          },
+          "rotation": {
+            "native_norm": 0.0007948369020596147,
+            "cosine": 1.0000000271586427,
+            "amplitude": 1.0000000271586427
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.00965000968426466,
+            "cosine": 0.9999999984880797,
+            "amplitude": 0.99999999848808
+          },
+          "rotation": {
+            "native_norm": 0.0007948369020596147,
+            "cosine": 1.0000000271586427,
+            "amplitude": 1.0000000271586427
+          }
+        }
+      }
+    },
+    {
+      "task": 3,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "cookies_1_g1": -8.20653386393452e-09
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.017166903242468834,
+            "cosine": 1.0000000021273223,
+            "amplitude": 1.000000002127322
+          },
+          "rotation": {
+            "native_norm": 0.0026476599741727114,
+            "cosine": 0.9999999613181808,
+            "amplitude": 0.9999999613181809
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.017166903242468834,
+            "cosine": 1.0000000021273223,
+            "amplitude": 1.000000002127322
+          },
+          "rotation": {
+            "native_norm": 0.0026476599741727114,
+            "cosine": 0.9999999613181808,
+            "amplitude": 0.9999999613181809
+          }
+        }
+      }
+    },
+    {
+      "task": 3,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "cookies_1_g1": -5.502357733681715e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.011147873476147652,
+            "cosine": 1.0000000310897832,
+            "amplitude": 1.0000000310897827
+          },
+          "rotation": {
+            "native_norm": 0.002280888380482793,
+            "cosine": 0.9999999873305192,
+            "amplitude": 0.999999987330519
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.011147873476147652,
+            "cosine": 1.0000000310897832,
+            "amplitude": 1.0000000310897827
+          },
+          "rotation": {
+            "native_norm": 0.002280888380482793,
+            "cosine": 0.9999999873305192,
+            "amplitude": 0.999999987330519
+          }
+        }
+      }
+    },
+    {
+      "task": 3,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "cookies_1_g1": -2.1562027960592703e-07
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.010529613122344017,
+            "cosine": 0.9999999944839291,
+            "amplitude": 0.9999999944839291
+          },
+          "rotation": {
+            "native_norm": 0.0019610505551099777,
+            "cosine": 1.0000000781068188,
+            "amplitude": 1.0000000781068188
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.010529613122344017,
+            "cosine": 0.9999999944839291,
+            "amplitude": 0.9999999944839291
+          },
+          "rotation": {
+            "native_norm": 0.0019610505551099777,
+            "cosine": 1.0000000781068188,
+            "amplitude": 1.0000000781068188
+          }
+        }
+      }
+    },
+    {
+      "task": 4,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261377653e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.005259405821561813,
+            "cosine": 1.0000000280931216,
+            "amplitude": 1.0000000280931214
+          },
+          "rotation": {
+            "native_norm": 0.0008382021333090961,
+            "cosine": 0.999999972621313,
+            "amplitude": 0.9999999726213131
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.005259405821561813,
+            "cosine": 1.0000000280931216,
+            "amplitude": 1.0000000280931214
+          },
+          "rotation": {
+            "native_norm": 0.0008382021333090961,
+            "cosine": 0.999999972621313,
+            "amplitude": 0.9999999726213131
+          }
+        }
+      }
+    },
+    {
+      "task": 4,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.011506934650242329,
+            "cosine": 0.9999999555064719,
+            "amplitude": 0.9999999555064719
+          },
+          "rotation": {
+            "native_norm": 0.0006277350476011634,
+            "cosine": 0.9999999590988262,
+            "amplitude": 0.9999999590988262
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.011506934650242329,
+            "cosine": 0.9999999555064719,
+            "amplitude": 0.9999999555064719
+          },
+          "rotation": {
+            "native_norm": 0.0006277350476011634,
+            "cosine": 0.9999999590988262,
+            "amplitude": 0.9999999590988262
+          }
+        }
+      }
+    },
+    {
+      "task": 4,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.0145702650770545,
+            "cosine": 0.999999966647305,
+            "amplitude": 0.999999966647305
+          },
+          "rotation": {
+            "native_norm": 0.002845845650881529,
+            "cosine": 0.99999998859941,
+            "amplitude": 0.9999999885994101
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.0145702650770545,
+            "cosine": 0.999999966647305,
+            "amplitude": 0.999999966647305
+          },
+          "rotation": {
+            "native_norm": 0.002845845650881529,
+            "cosine": 0.99999998859941,
+            "amplitude": 0.9999999885994101
+          }
+        }
+      }
+    },
+    {
+      "task": 4,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.02655014395713806,
+            "cosine": 1.0000000082749723,
+            "amplitude": 1.000000008274972
+          },
+          "rotation": {
+            "native_norm": 0.0023388820700347424,
+            "cosine": 1.0000000474479835,
+            "amplitude": 1.0000000474479833
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.02655014395713806,
+            "cosine": 1.0000000082749723,
+            "amplitude": 1.000000008274972
+          },
+          "rotation": {
+            "native_norm": 0.0023388820700347424,
+            "cosine": 1.0000000474479835,
+            "amplitude": 1.0000000474479833
+          }
+        }
+      }
+    },
+    {
+      "task": 6,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.02465778961777687,
+            "cosine": 0.9999999688949073,
+            "amplitude": 0.9999999688949072
+          },
+          "rotation": {
+            "native_norm": 0.0011828683782368898,
+            "cosine": 1.0000000430849398,
+            "amplitude": 1.0000000430849398
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.02465778961777687,
+            "cosine": 0.9999999688949073,
+            "amplitude": 0.9999999688949072
+          },
+          "rotation": {
+            "native_norm": 0.0011828683782368898,
+            "cosine": 1.0000000430849398,
+            "amplitude": 1.0000000430849398
+          }
+        }
+      }
+    },
+    {
+      "task": 6,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.016885578632354736,
+            "cosine": 1.00000001712979,
+            "amplitude": 1.00000001712979
+          },
+          "rotation": {
+            "native_norm": 0.0014478480443358421,
+            "cosine": 1.000000013208895,
+            "amplitude": 1.000000013208895
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.016885578632354736,
+            "cosine": 1.00000001712979,
+            "amplitude": 1.00000001712979
+          },
+          "rotation": {
+            "native_norm": 0.0014478480443358421,
+            "cosine": 1.000000013208895,
+            "amplitude": 1.000000013208895
+          }
+        }
+      }
+    },
+    {
+      "task": 6,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.0055975220166146755,
+            "cosine": 1.000000012261251,
+            "amplitude": 1.0000000122612511
+          },
+          "rotation": {
+            "native_norm": 0.0010783903999254107,
+            "cosine": 1.0000000770943145,
+            "amplitude": 1.0000000770943143
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.0055975220166146755,
+            "cosine": 1.000000012261251,
+            "amplitude": 1.0000000122612511
+          },
+          "rotation": {
+            "native_norm": 0.0010783903999254107,
+            "cosine": 1.0000000770943145,
+            "amplitude": 1.0000000770943143
+          }
+        }
+      }
+    },
+    {
+      "task": 6,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.016628338024020195,
+            "cosine": 1.0000000279434198,
+            "amplitude": 1.00000002794342
+          },
+          "rotation": {
+            "native_norm": 0.0015151670668274164,
+            "cosine": 0.9999999606553353,
+            "amplitude": 0.999999960655335
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.016628338024020195,
+            "cosine": 1.0000000279434198,
+            "amplitude": 1.00000002794342
+          },
+          "rotation": {
+            "native_norm": 0.0015151670668274164,
+            "cosine": 0.9999999606553353,
+            "amplitude": 0.999999960655335
+          }
+        }
+      }
+    },
+    {
+      "task": 7,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.14150033359505e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.024733806028962135,
+            "cosine": 1.0000000166508383,
+            "amplitude": 1.0000000166508383
+          },
+          "rotation": {
+            "native_norm": 0.0020678227301687002,
+            "cosine": 1.000000022693265,
+            "amplitude": 1.0000000226932653
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.024733806028962135,
+            "cosine": 1.0000000166508383,
+            "amplitude": 1.0000000166508383
+          },
+          "rotation": {
+            "native_norm": 0.0020678227301687002,
+            "cosine": 1.000000022693265,
+            "amplitude": 1.0000000226932653
+          }
+        }
+      }
+    },
+    {
+      "task": 7,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.14150033359505e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.018730876967310905,
+            "cosine": 0.9999999989607998,
+            "amplitude": 0.9999999989607998
+          },
+          "rotation": {
+            "native_norm": 0.0040861740708351135,
+            "cosine": 1.000000038148696,
+            "amplitude": 1.0000000381486958
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.018730876967310905,
+            "cosine": 0.9999999989607998,
+            "amplitude": 0.9999999989607998
+          },
+          "rotation": {
+            "native_norm": 0.0040861740708351135,
+            "cosine": 1.000000038148696,
+            "amplitude": 1.0000000381486958
+          }
+        }
+      }
+    },
+    {
+      "task": 7,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.14150033359505e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.01795104146003723,
+            "cosine": 1.0000000497175008,
+            "amplitude": 1.0000000497175006
+          },
+          "rotation": {
+            "native_norm": 0.0017948095919564366,
+            "cosine": 0.9999999570143727,
+            "amplitude": 0.9999999570143726
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.01795104146003723,
+            "cosine": 1.0000000497175008,
+            "amplitude": 1.0000000497175006
+          },
+          "rotation": {
+            "native_norm": 0.0017948095919564366,
+            "cosine": 0.9999999570143727,
+            "amplitude": 0.9999999570143726
+          }
+        }
+      }
+    },
+    {
+      "task": 7,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.14150033359505e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.008389904163777828,
+            "cosine": 1.0000000054866007,
+            "amplitude": 1.0000000054866007
+          },
+          "rotation": {
+            "native_norm": 0.0018889335915446281,
+            "cosine": 0.9999999996215394,
+            "amplitude": 0.9999999996215394
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.008389904163777828,
+            "cosine": 1.0000000054866007,
+            "amplitude": 1.0000000054866007
+          },
+          "rotation": {
+            "native_norm": 0.0018889335915446281,
+            "cosine": 0.9999999996215394,
+            "amplitude": 0.9999999996215394
+          }
+        }
+      }
+    },
+    {
+      "task": 8,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.013405818492174149,
+            "cosine": 0.9999999919023315,
+            "amplitude": 0.9999999919023315
+          },
+          "rotation": {
+            "native_norm": 0.00048407373833470047,
+            "cosine": 1.000000003041037,
+            "amplitude": 1.000000003041037
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.013405818492174149,
+            "cosine": 0.9999999919023315,
+            "amplitude": 0.9999999919023315
+          },
+          "rotation": {
+            "native_norm": 0.00048407373833470047,
+            "cosine": 1.000000003041037,
+            "amplitude": 1.000000003041037
+          }
+        }
+      }
+    },
+    {
+      "task": 8,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.010483972728252411,
+            "cosine": 1.0000000139018173,
+            "amplitude": 1.000000013901817
+          },
+          "rotation": {
+            "native_norm": 0.0012853548396378756,
+            "cosine": 0.9999999933227441,
+            "amplitude": 0.9999999933227443
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.010483972728252411,
+            "cosine": 1.0000000139018173,
+            "amplitude": 1.000000013901817
+          },
+          "rotation": {
+            "native_norm": 0.0012853548396378756,
+            "cosine": 0.9999999933227441,
+            "amplitude": 0.9999999933227443
+          }
+        }
+      }
+    },
+    {
+      "task": 9,
+      "axis": 0,
+      "offset": -0.01,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.027334993705153465,
+            "cosine": 1.0000000141851524,
+            "amplitude": 1.0000000141851524
+          },
+          "rotation": {
+            "native_norm": 0.0017650624504312873,
+            "cosine": 0.9999999855078534,
+            "amplitude": 0.9999999855078533
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.027334993705153465,
+            "cosine": 1.0000000141851524,
+            "amplitude": 1.0000000141851524
+          },
+          "rotation": {
+            "native_norm": 0.0017650624504312873,
+            "cosine": 0.9999999855078534,
+            "amplitude": 0.9999999855078533
+          }
+        }
+      }
+    },
+    {
+      "task": 9,
+      "axis": 0,
+      "offset": 0.01,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.02805422618985176,
+            "cosine": 1.0000000158850795,
+            "amplitude": 1.0000000158850795
+          },
+          "rotation": {
+            "native_norm": 0.0018763889092952013,
+            "cosine": 1.0000000203284556,
+            "amplitude": 1.0000000203284556
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.02805422618985176,
+            "cosine": 1.0000000158850795,
+            "amplitude": 1.0000000158850795
+          },
+          "rotation": {
+            "native_norm": 0.0018763889092952013,
+            "cosine": 1.0000000203284556,
+            "amplitude": 1.0000000203284556
+          }
+        }
+      }
+    },
+    {
+      "task": 9,
+      "axis": 1,
+      "offset": -0.01,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.028594790026545525,
+            "cosine": 0.9999999761544167,
+            "amplitude": 0.9999999761544167
+          },
+          "rotation": {
+            "native_norm": 0.0028874767012894154,
+            "cosine": 1.0000000346815827,
+            "amplitude": 1.0000000346815827
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.028594790026545525,
+            "cosine": 0.9999999761544167,
+            "amplitude": 0.9999999761544167
+          },
+          "rotation": {
+            "native_norm": 0.0028874767012894154,
+            "cosine": 1.0000000346815827,
+            "amplitude": 1.0000000346815827
+          }
+        }
+      }
+    },
+    {
+      "task": 9,
+      "axis": 1,
+      "offset": 0.01,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "status": "VALID",
+      "responses": {
+        "candidate": {
+          "xyz": {
+            "native_norm": 0.018438661471009254,
+            "cosine": 0.9999999656051191,
+            "amplitude": 0.999999965605119
+          },
+          "rotation": {
+            "native_norm": 0.0010843551717698574,
+            "cosine": 0.9999999285804355,
+            "amplitude": 0.9999999285804355
+          }
+        },
+        "control": {
+          "xyz": {
+            "native_norm": 0.018438661471009254,
+            "cosine": 0.9999999656051191,
+            "amplitude": 0.999999965605119
+          },
+          "rotation": {
+            "native_norm": 0.0010843551717698574,
+            "cosine": 0.9999999285804355,
+            "amplitude": 0.9999999285804355
+          }
+        }
+      }
+    }
+  ],
+  "source_styles": {
+    "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/CliffDesert006_AO_HIRES.png": "5c51ba4522a2306d76472fd73340465098f9c63424bf7fc1166cb3083b611caf",
+    "/hy-tmp/LIBERO-plus/libero/libero/assets/scenes/ph/Bricks02_COL_VAR2_6K.png": "272dbce09cf3dc618314d0f3dd896ec3b321dcb606e1f55b1b61394ced70d884"
+  },
+  "code_sha256": "62144100ae43a2b745987d7aca956a093c8ed4321b046935fe754338fecb36e4",
+  "source_oracle_manifest_sha256": "6bed20095e1af2a33d2d0f9898f1831629c1e617d026414b0da909f7e4d84536",
+  "generic_seeds": {
+    "0": {
+      "0": 90000000,
+      "1": 90000001,
+      "2": 90000002,
+      "3": 90000003,
+      "4": 90000004
+    },
+    "1": {
+      "0": 90000100,
+      "1": 90000101,
+      "2": 90000102,
+      "3": 90000103,
+      "4": 90000104
+    },
+    "2": {
+      "0": 90000200,
+      "1": 90000201,
+      "2": 90000202,
+      "3": 90000203,
+      "4": 90000204
+    },
+    "3": {
+      "0": 90000300,
+      "1": 90000301,
+      "2": 90000302,
+      "3": 90000303,
+      "4": 90000304
+    },
+    "4": {
+      "0": 90000400,
+      "1": 90000401,
+      "2": 90000402,
+      "3": 90000403,
+      "4": 90000404
+    },
+    "5": {
+      "0": 90000500,
+      "1": 90000501,
+      "2": 90000502,
+      "3": 90000503,
+      "4": 90000504
+    },
+    "6": {
+      "0": 90000600,
+      "1": 90000601,
+      "2": 90000602,
+      "3": 90000603,
+      "4": 90000604
+    },
+    "7": {
+      "0": 90000700,
+      "1": 90000701,
+      "2": 90000702,
+      "3": 90000703,
+      "4": 90000704
+    },
+    "8": {
+      "0": 90000800,
+      "1": 90000801,
+      "2": 90000802,
+      "3": 90000803,
+      "4": 90000804
+    },
+    "9": {
+      "0": 90000900,
+      "1": 90000901,
+      "2": 90000902,
+      "3": 90000903,
+      "4": 90000904
+    }
+  },
+  "source_only": true,
+  "always_on": true,
+  "no_new_blind_or_closed_loop": true
+}

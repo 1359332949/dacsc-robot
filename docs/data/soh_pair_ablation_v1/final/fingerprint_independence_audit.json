@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "84883a98b9597c1958a9b94af3239d19ae7e2de038bf8b22f7fe1d53f7e7d969",
+  "preflight_sha256": "8a9f3db4d4c8c190fd0fccfc9ff62f6047e7d955420572cdfcc6914d0787e5bb",
+  "rows": [
+    {
+      "step": 0,
+      "owner": "frame_i",
+      "source_sha256": "24a2a2aa5f5f43c07df3fe4a71e49b28ce2a8f2a812caee87cbd392568687da2",
+      "fingerprint_sha256": [
+        "ddde0e07d5e7033de44f75e8edbd0f65288651b576871c891e61ed80374079a6",
+        "80a0c9b7b8e9ded93f58cd0036c4472a6e935d91fc34e11dd734348afc66f289"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 0,
+      "owner": "frame_j",
+      "source_sha256": "2e3fada6911b33a8a0c5bb810027e42366b142466987520b0daf1c168b879f55",
+      "fingerprint_sha256": [
+        "83eecd64133c6eb183d82d1113021619b4f3aeb2c8725ebcd49e24e944d16744",
+        "9042bbabedccb2f082913e193a7683979a671f0ad7f11e4a2bd633938e3518ce"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 1,
+      "owner": "frame_i",
+      "source_sha256": "ff59fb58ca0d81f4b91d84b0eaadc83e7068d712a980e91286033966e34d7b3f",
+      "fingerprint_sha256": [
+        "63a4af33e3261fc795fdb782067613ab3ef9825e567349ec082f61eba865130e",
+        "4584196fcb0dfc24fbf162f3e4ed391b1c5077203167215f4f52ca2038cf791d"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 1,
+      "owner": "frame_j",
+      "source_sha256": "ea0d3f258d6373f89a091233cc2c797fabbdf736fa233a5c6fa891b1572064b5",
+      "fingerprint_sha256": [
+        "d5bc90178a2e6a813b0b390c1728b5fa6811b87bdaa020f20395ee1ac0fab9b8",
+        "e9bce9acdbf1e0c4f19f6d25747974be360c310ee7e9ee0f1382d28128315761"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 2,
+      "owner": "frame_i",
+      "source_sha256": "e768ee3dd7d70a36755ed1307cf81f5188effd5b77eec309cd8dcd572be6df0d",
+      "fingerprint_sha256": [
+        "2000154b605a2be73ce33950f9bc97ac44831379d5b2f2b6987bf3c6f83e21fe",
+        "f15dd11423822cdf1adfe0d7b7e124eff8b84c14be071c3f904d9fadd83c726b"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 2,
+      "owner": "frame_j",
+      "source_sha256": "6a214842a8094c6ea4587517115c3c026966dd4ec1717a1d8e4b5dc5204fbcbb",
+      "fingerprint_sha256": [
+        "d19b19d5460badaeeaf5e1161cdd0db3ae62b60e2a1b12b0bd8c79942277bf4f",
+        "6ff1263d86d38be63f556648eb21496345dc032414c2382f6ef3a44597fa3b59"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 3,
+      "owner": "frame_i",
+      "source_sha256": "16824c9d2a4b6bf0b662e000ccb5345b22cbe765b6664e70f9de4528226c6092",
+      "fingerprint_sha256": [
+        "306e757b8615f10e58102890de04f03135d23928f13b4b9340940a1341b39f55",
+        "aa489520e302d2f960e80d0f2842fa75649937c348a977e9931e69745aba3875"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 3,
+      "owner": "frame_j",
+      "source_sha256": "c33b8eed1574ea134d15d60d6c9dbdbc9186fef407198017aad6bd3e6d6b6212",
+      "fingerprint_sha256": [
+        "216ed408a166424eef3f31e16a18ac455d30eaa028ac2846227129d0953ec8fb",
+        "becbf4daadd572cbcc318185823cfde50329ea0c21350cb456dbc8b2efc97cc7"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 4,
+      "owner": "frame_i",
+      "source_sha256": "5643c48267a72bbc9e01e2548490560e57fef7d19536bd63025e5e70f19f4473",
+      "fingerprint_sha256": [
+        "9a04347d4e2c3cce168f901cdaee9e273408bb65f23d27f54aaeabda2b3ac970",
+        "8ec57925b266e4c051de3863715882975a2ddccfd6600dc714cd63257218407d"
+      ],
+      "own_input_recompute_exact": true
+    },
+    {
+      "step": 4,
+      "owner": "frame_j",
+      "source_sha256": "b888696ac2e9be872c8814b99202e7cc8bf77022cd7a394699fb0aafc1c5b42b",
+      "fingerprint_sha256": [
+        "d81d02c396939b132469a05388be710af13da71cfb090e970495dd293cdad26a",
+        "191ac97f925fd74a6168d573f287ace01b405aa783fa7dfe185b76efc1049a65"
+      ],
+      "own_input_recompute_exact": true
+    }
+  ],
+  "equal_value_pairs": 0,
+  "equality_not_a_failure": true,
+  "code_sha256": "596f8f9dd5e562b0b97dcd83599ac85c42053b9acdd6222a9049fd759880bf7c",
+  "scope": "actual independent raw-forward recomputation;no training"
+}

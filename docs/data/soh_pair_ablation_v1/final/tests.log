@@ -1,0 +1,8 @@
+../hy-tmp/patch-diag/tests/test_soh_pair_protocol.py:20: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  self.assertEqual(float(l),0.);self.assertTrue(torch.equal(torch.autograd.grad(l,a)[0],torch.zeros_like(a)))
+....
+----------------------------------------------------------------------
+Ran 6 tests in 0.237s
+
+OK
