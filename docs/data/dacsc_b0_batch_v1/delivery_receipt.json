@@ -1,0 +1,45 @@
+{
+  "files": {
+    "batch_benchmark.json": {
+      "sha256": "4b07f2678a3fbaa3541b245162205fa12363120ef6ff9fc3884d0bab74cf664f",
+      "bytes": 4037
+    },
+    "batch_benchmark.log": {
+      "sha256": "baa95a571e36a0f480369aeaca1391b022afef6e6f0c22e48f73e2916a7d68da",
+      "bytes": 2907
+    },
+    "contract_tests.log": {
+      "sha256": "91fa5760f1011b3757697f91c645c652829aeb584382633c6142c7a50f52cc5b",
+      "bytes": 426
+    },
+    "manifest.json": {
+      "sha256": "36c26caed08b4b567234b1c4aab735e763128bda072f6e3216a9fc308e18a912",
+      "bytes": 1770
+    },
+    "submitted_code_receipt.json": {
+      "sha256": "99bb136c9919e6eefbd5302a23ce2353dec268c5ebd4d744615d9be69674c87f",
+      "bytes": 415
+    },
+    "status.json": {
+      "sha256": "f489736a08659a30e96f1ff60489aaad48f04da569dd37e0d5607b8c29597749",
+      "bytes": 222
+    },
+    "run.log": {
+      "sha256": "c40fa20ef3713a845b1ed8c37f606a1676e0c25613e957f43dacfbc69255151d",
+      "bytes": 262
+    },
+    "live_snapshot.json": {
+      "sha256": "5d53e9207d260cd3619525b9728ada8a70e3e6a93e150ba509d8a82dd4d9f494",
+      "bytes": 2663
+    },
+    "stopped_by_user.json": {
+      "sha256": "bed5cf1761ff05baf239619c0b657d6f09b6b04d2bdae2efbcd929b36ce67516",
+      "bytes": 4815
+    },
+    "after_stop_snapshot.json": {
+      "sha256": "d256a6c7c44340c800b8020320f79473b265d1597a7d401c1128640f71edad22",
+      "bytes": 1141
+    }
+  },
+  "scope": "Benchmark and dated training snapshots;B1 stopped by user after original live snapshot;B8 continues;no final evaluation"
+}

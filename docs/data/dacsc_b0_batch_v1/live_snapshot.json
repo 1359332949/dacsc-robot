@@ -1,0 +1,85 @@
+{
+  "captured_beijing": "2026-12-05T18:09:51.716528+08:00",
+  "runs": {
+    "dacsc_b0_v1": {
+      "status": {
+        "stage": "TRAINING",
+        "optimizer_steps": 700,
+        "total_updates": 6420,
+        "epoch": 4,
+        "last_loss": 0.17556032192107424,
+        "seconds_this_process": 2624.391594121,
+        "manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042"
+      },
+      "last_update": {
+        "completed_updates": 733,
+        "epoch": 4,
+        "step": 90,
+        "task": 0,
+        "frame": 8,
+        "family": "fractal",
+        "recipe": "hard",
+        "feature_bg": 0.08452817797660828,
+        "action_bg": 0.012188205495476723,
+        "feature_clean": 4.5817076170351356e-05,
+        "action_clean": 0.00036142425960861146,
+        "loss": 0.08587059784495445,
+        "grad_norm_before_clip": 0.019552359357476234,
+        "lr": 0.0009682646506410941,
+        "seconds": 3.7039035281632096,
+        "manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042"
+      },
+      "median_last10_seconds": 3.696700257016346,
+      "failure": false,
+      "epoch_checkpoints": [
+        "epoch01.pt",
+        "epoch02.pt",
+        "epoch03.pt"
+      ],
+      "manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042"
+    },
+    "dacsc_b0_batch_v1": {
+      "status": {
+        "stage": "TRAINING",
+        "batch_size": 8,
+        "optimizer_steps": 1,
+        "total_updates": 810,
+        "completed_draws": 8,
+        "total_draws": 6420,
+        "epoch": 1,
+        "last_loss": 0.17937073155705313,
+        "seconds": 6.175831696949899
+      },
+      "last_update": {
+        "completed_updates": 23,
+        "completed_draws": 184,
+        "epoch": 1,
+        "batch_size": 8,
+        "draw_indices": [
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183
+        ],
+        "feature_bg": 0.18560519814491272,
+        "action_bg": 0.03900778666138649,
+        "feature_clean": 3.2841799111338332e-06,
+        "action_clean": 0.004011532757431269,
+        "loss": 0.1900531528660675,
+        "grad_norm_before_clip": 0.0025547470431774855,
+        "lr": 0.0009981809209865767,
+        "seconds": 5.14471973082982,
+        "manifest_sha256": "36c26caed08b4b567234b1c4aab735e763128bda072f6e3216a9fc308e18a912"
+      },
+      "median_last10_seconds": 5.101193731534295,
+      "failure": false,
+      "epoch_checkpoints": [],
+      "manifest_sha256": "36c26caed08b4b567234b1c4aab735e763128bda072f6e3216a9fc308e18a912"
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3090, 13847 MiB, 97 %"
+}

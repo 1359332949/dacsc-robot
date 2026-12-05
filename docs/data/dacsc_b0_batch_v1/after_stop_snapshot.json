@@ -1,0 +1,46 @@
+{
+  "captured_beijing": "2026-12-05T18:13:00.614779+08:00",
+  "original_b1": "STOPPED_BY_USER",
+  "batch8_status": {
+    "stage": "TRAINING",
+    "batch_size": 8,
+    "optimizer_steps": 54,
+    "total_updates": 810,
+    "completed_draws": 428,
+    "total_draws": 6420,
+    "epoch": 2,
+    "last_loss": 0.23645651942336868,
+    "seconds": 278.6476153389085
+  },
+  "batch8_last_update": {
+    "completed_updates": 60,
+    "completed_draws": 476,
+    "epoch": 3,
+    "batch_size": 8,
+    "draw_indices": [
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475
+    ],
+    "feature_bg": 0.22102847695350647,
+    "action_bg": 0.08617870509624481,
+    "feature_clean": 1.5386187442345545e-05,
+    "action_clean": 0.0006632584263570607,
+    "loss": 0.23001620213252813,
+    "grad_norm_before_clip": 0.0038708962965756655,
+    "lr": 0.0009869659977516263,
+    "seconds": 4.8294463660568,
+    "manifest_sha256": "36c26caed08b4b567234b1c4aab735e763128bda072f6e3216a9fc308e18a912"
+  },
+  "batch8_failure": false,
+  "epoch_checkpoints": [
+    "epoch01.pt",
+    "epoch02.pt"
+  ],
+  "gpu_processes": "1609437, 10340 MiB"
+}

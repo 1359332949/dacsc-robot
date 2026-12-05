@@ -1,0 +1,30 @@
+{
+  "schema": "b0_parallel_minibatch_v1",
+  "original_manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042",
+  "random_tape_sha256": "547f594608b6963a0453d7c05acf3d7e859cd267ec72a2b2a0b2f5c2ced4e519",
+  "cache_receipt_sha256": "c46636f82234f23a26609f6d029c30dd551494a7779dc7dc368871660965181e",
+  "initial_checkpoint_sha256": "eb682d275fe110077a2070b47cb7b43af0fbdfb0ff7fab9f94cd6b2f8f3eefe0",
+  "benchmark_sha256": "4b07f2678a3fbaa3541b245162205fa12363120ef6ff9fc3884d0bab74cf664f",
+  "batch_size": 8,
+  "source_draws": 6420,
+  "epochs": 30,
+  "updates": 810,
+  "keep_epoch_tail": true,
+  "lr": 0.001,
+  "lambda_action": 0.10331801156527444,
+  "lambda_clean": 1.0,
+  "optimizer": "AdamW(.9,.999),eps1e-8,wd.01,clip1",
+  "scheduler": "CosineAnnealingLR per update;T_max=updates;eta_min0",
+  "grouping": "within each214-draw epoch in the existing sealed tape;last group smaller;no draws added or dropped",
+  "criterion": "maximum source samples/sec among measured B2/B4/B8 with reserved memory<=17000MiB;no outcome selection",
+  "code_sha256": {
+    "scripts/train_dacsc_b0_batched.py": "2c28b94ae0da2f7dabfd7f9ba41951ab27091c567f06bb26609e9a8d7f4d9fb5",
+    "scripts/benchmark_dacsc_b0_batches.py": "979ad9e4f1e0ac3aabad4975a7c2d35d8244e81416adadbe3c20ce60e8e64bbe",
+    "docs/DACSC_B0_BATCH_PROTOCOL.md": "c3fd4b18fa156d802caca051ae3b5ea9240e2d85a65b331b1982883772f6e4f1"
+  },
+  "source_commit": "fa775fd8590ad33d3e053c82b563bba79f2de652",
+  "base_frozen": true,
+  "no_dev_no_blind": true,
+  "scientific_status": "Separate batch-size variant, not a bit-identical runtime replacement of sequential B1 SGD",
+  "numerical_note": "Native BF16 batch GEMM can differ from B1;fixed teacher targets remain B1-native for eventual B1 deployment"
+}

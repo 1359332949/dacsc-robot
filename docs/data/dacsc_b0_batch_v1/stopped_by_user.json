@@ -1,0 +1,143 @@
+{
+  "status": "STOPPED_BY_USER",
+  "reason": "User explicitly cancelled batch1;retain checkpoint and all evidence;batch8 continues",
+  "time_beijing": "2026-12-05T18:11:25.934715+08:00",
+  "stopped_processes": [
+    {
+      "pid": 153045,
+      "role": "supervisor",
+      "args": [
+        "/hy-tmp/smolvla_venv/bin/python",
+        "-u",
+        "scripts/run_dacsc_b0.py"
+      ]
+    },
+    {
+      "pid": 154076,
+      "role": "trainer",
+      "args": [
+        "/hy-tmp/smolvla_venv/bin/python",
+        "/hy-tmp/patch-diag/scripts/train_dacsc_b0.py",
+        "train"
+      ]
+    }
+  ],
+  "last_logged_update": 758,
+  "last_saved_status": {
+    "stage": "TRAINING",
+    "optimizer_steps": 750,
+    "total_updates": 6420,
+    "epoch": 4,
+    "last_loss": 0.13479554694674345,
+    "seconds_this_process": 2811.538854366867,
+    "manifest_sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042"
+  },
+  "training_complete": false,
+  "files_before_status_relabel": {
+    "submitted_code_receipt.json": {
+      "sha256": "82a31ab683a63af7eb85d36d31ca4e5c1dd67fec793bf6193cc8db560aa4bfb6",
+      "bytes": 1534
+    },
+    "supervisor.log": {
+      "sha256": "8e29acdc8240ff2e441b4f970281c6bb051034fad48c7782e7bdac603d707b7f",
+      "bytes": 80
+    },
+    "prepare.log": {
+      "sha256": "401847ac80a546671e729dba7b5b16440790567f29213e96444a5ea642a6ae6f",
+      "bytes": 80
+    },
+    "manifest.json": {
+      "sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042",
+      "bytes": 3166
+    },
+    "status.json": {
+      "sha256": "8c94246cb84fe5f8f27d740cec0d34d6c7595bc1980e766af103b5406c40fa63",
+      "bytes": 261
+    },
+    "cache.log": {
+      "sha256": "91731330bd393d3b8b6813dee17976e7cb337eeed54e7d929a6314c4f811b84c",
+      "bytes": 4822
+    },
+    "cache_receipt.json": {
+      "sha256": "c46636f82234f23a26609f6d029c30dd551494a7779dc7dc368871660965181e",
+      "bytes": 624480
+    },
+    "train.log": {
+      "sha256": "618b5f41d8bcdb09b541f77e7f3116864bd57e775a5aeac01b4b1fa315ab4b02",
+      "bytes": 996
+    },
+    "training_started.json": {
+      "sha256": "e4edea0674326f350d37a96db4615a35509bda6858387bb0f5dd35c66083e0fc",
+      "bytes": 424
+    },
+    "training.jsonl": {
+      "sha256": "6922bcf3b2e1863fafee748e72b3e3b6f918cacadca8b274eacf076f72764172",
+      "bytes": 367932
+    },
+    "epoch01.json": {
+      "sha256": "d9fa318ee495f752dc3103c6669613afab107e4a85612d82b563e1c66e653cdb",
+      "bytes": 274
+    },
+    "epoch02.json": {
+      "sha256": "a963dfb0627be571a037fb48d44473c9d80aefbc2f3182d63c0d7658936f2cc3",
+      "bytes": 274
+    },
+    "epoch03.json": {
+      "sha256": "51b83a58db68451996c6f562fd30ed19d297ac69bb23f77d043b0d5cd605944f",
+      "bytes": 274
+    },
+    "launch_delivery/manifest.json": {
+      "sha256": "e24da640d16959a3bdfb6f43a473128f763465aeefd318b8a528656f481a2042",
+      "bytes": 3166
+    },
+    "launch_delivery/submitted_code_receipt.json": {
+      "sha256": "82a31ab683a63af7eb85d36d31ca4e5c1dd67fec793bf6193cc8db560aa4bfb6",
+      "bytes": 1534
+    },
+    "launch_delivery/status.json": {
+      "sha256": "3417eacffc8bd6c78c5730f0e93e1b9b79c774d5484f3325f4534b718a1ea784",
+      "bytes": 224
+    },
+    "launch_delivery/prepare.log": {
+      "sha256": "401847ac80a546671e729dba7b5b16440790567f29213e96444a5ea642a6ae6f",
+      "bytes": 80
+    },
+    "launch_delivery/supervisor.log": {
+      "sha256": "1c2e787a46da41ee17c68f81d8be7bbbd5be1453af1d827d3b136d850176b8e2",
+      "bytes": 54
+    },
+    "launch_delivery/cache.log": {
+      "sha256": "c65d4b83069220b7c695a755ae2996712168e3908219b6ebda6fb6c3dffeebb0",
+      "bytes": 170
+    },
+    "launch_delivery/b0_training_missing_protocol_receipt.json": {
+      "sha256": "af8938d6491be4c1e1e93e1f3dfbd0e1a424abd1682e79162b7bd12bc3ba60e0",
+      "bytes": 575
+    },
+    "launch_delivery/launch_snapshot.json": {
+      "sha256": "d573e26755304e408b21935953e4d242ad75fa8611efc1f9288c2e4908281e73",
+      "bytes": 506
+    },
+    "launch_delivery/delivery_receipt.json": {
+      "sha256": "e1c7f65cd62a3fd6eb669d36dee5355a49dcd87030b96575abafa278f25df8b4",
+      "bytes": 1215
+    },
+    "checkpoints/latest.pt": {
+      "sha256": "75c5c9b0ce9e339715a4a739a89a38b5d76751712c9738eccd7f73cffb8363dc",
+      "bytes": 13151506
+    },
+    "checkpoints/epoch01.pt": {
+      "sha256": "9d233aabb6c8c4fc435fc13fb8bdb11f41fa7eca91b8245c147d4184c8a68601",
+      "bytes": 13151506
+    },
+    "checkpoints/epoch02.pt": {
+      "sha256": "8dbb037fe695d7ae65e2ee126cd2627f3adf4b54b298d241218541d09f2cea0a",
+      "bytes": 13151506
+    },
+    "checkpoints/epoch03.pt": {
+      "sha256": "b706abb78b934aa5a3f101f68fb62cca82809d92d0b99e490deac49a6c28b0d5",
+      "bytes": 13151506
+    }
+  },
+  "current_status_sha256": "5928438e101edd6b15bec41757b68901997b5b6500f55b7cb36afc88fb169a91"
+}
