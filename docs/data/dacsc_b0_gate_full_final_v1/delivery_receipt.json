@@ -1,0 +1,78 @@
+{
+  "captured_beijing": "2026-12-05T22:23:41.511032+08:00",
+  "scope": "Completed gate-lr.1 trajectory810 and fixed source gates;NOT_ADMITTED;no weights/rawimages/action tensors/cache;not closed-loop or TTA success",
+  "files": {
+    "manifest.json": {
+      "bytes": 231467,
+      "sha256": "f01eb962a3c6a702fe1552d65619f044a96b89b14c37fec48f4d9da4ab57398e"
+    },
+    "training_complete.json": {
+      "bytes": 484,
+      "sha256": "26b0e87555642830410868155e53d06600d743a8f0942c1f6d1be79f2f0d9925"
+    },
+    "training_record_audit.json": {
+      "bytes": 1192,
+      "sha256": "767ba09293700ffb1c209aa8d791efea768bacb5f8ac08dc16e5b7ebdf4b82a9"
+    },
+    "status.json": {
+      "bytes": 541,
+      "sha256": "4985e7a38daa2f67af3f1a7436bc64930235f330db3c595045eab8161453c906"
+    },
+    "restore_audit.json": {
+      "bytes": 474,
+      "sha256": "c4b0ad697310369d07efbfdf0b6af258c2dfb11941d6b9edd0619f05b80a20d0"
+    },
+    "training.jsonl": {
+      "bytes": 664292,
+      "sha256": "722712b0dbbea960a85246b52fe5673313440638c721f574e84fa4a18c3e33ea"
+    },
+    "training.log": {
+      "bytes": 4398,
+      "sha256": "48b987f934a178acec13d81345d35329956f3a27934b18f1c3ffa019b1d13bc3"
+    },
+    "run.log": {
+      "bytes": 119,
+      "sha256": "b2dcac040dc3ed7fa0e5381e754ac6a31e5fe4102d181950227de4604da60041"
+    },
+    "fixed_source_probe810.json": {
+      "bytes": 14756,
+      "sha256": "5437a5973d8cd90405cbde22cbaddf6112ce40bcca175f86cb26c46f25185911"
+    },
+    "evaluation_summary.json": {
+      "bytes": 13140,
+      "sha256": "f3306a602ecc9763886515b7d869571a4edd42fd5c36a2c8b71a34316459e3ca"
+    },
+    "evaluation_manifest.json": {
+      "bytes": 66115,
+      "sha256": "9f59c03003174ffda158fca40ea7054f6e610025dba7aa7fa8ff3220826eb7bc"
+    },
+    "evaluation_status.json": {
+      "bytes": 65,
+      "sha256": "0bac5ad80bf00024cc6b5c137e28ccd7e0c8b635b59ec8ef09df14325836fb29"
+    },
+    "evaluation_preflight.json": {
+      "bytes": 767,
+      "sha256": "d4b3c1b104d4cff60549aa70d7858de5e773b6f1e62b08d310dad052b2844f62"
+    },
+    "evaluation_audit.json": {
+      "bytes": 499,
+      "sha256": "61c4cb74154c4fc4434c7e7c9bd4ebc47c8a239edea83ba02e454b42b45f55e2"
+    },
+    "evaluation_run_receipt.json": {
+      "bytes": 297,
+      "sha256": "5eb9380e3f8387be6b65af4c43c7e2d786cf44aa3929d21a12ff34948c740785"
+    },
+    "cached_control_comparison.json": {
+      "bytes": 11984,
+      "sha256": "c8d3e76c0ececa07efc846a6e2d05deace44a87390e997920f34448b5f25a4a9"
+    },
+    "cached_control_input_action_audit.json": {
+      "bytes": 172750,
+      "sha256": "91231121f5f111462f7be8e7ad86beb464759cdeb33ec8dd1af77e7d16b383a3"
+    },
+    "geometry_responses.json": {
+      "bytes": 47981,
+      "sha256": "72f46dac26dacd48a1fc187c0fc6e9f4a3e57c1c8f2af419a7a023648bec9ed5"
+    }
+  }
+}
