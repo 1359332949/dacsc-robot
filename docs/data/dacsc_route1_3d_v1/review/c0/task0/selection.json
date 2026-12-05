@@ -1,0 +1,26 @@
+{
+  "status": "SELECTED",
+  "task": 0,
+  "chosen": {
+    "task": 0,
+    "init": 2,
+    "status": "QUALIFIED",
+    "reasons": [],
+    "distance_to_train_m": 0.029861183296262594,
+    "target_position": [
+      -0.09867560318366475,
+      0.1974720260374156,
+      0.899005844855046
+    ],
+    "state_sha256": "ff3771f70aa006eb8dca41ff9fc5c56779223ef1b2b32e6635ffa84f5ffb76bf",
+    "contacts": {
+      "table_collision": -4.22528962900406e-05,
+      "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+      "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+    },
+    "supports": [
+      "table_collision"
+    ]
+  },
+  "rule": "max minimum TrainXY distance; exact ties lower init"
+}

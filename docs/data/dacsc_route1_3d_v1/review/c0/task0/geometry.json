@@ -1,0 +1,141 @@
+{
+  "rows": [
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.04347148251490057,
+      "distance_old32_m": 0.0404583120845416,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -0.005646970182384563,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.005430784079252115,
+        "glazed_rim_porcelain_ramekin_1_g10": -0.010566363999808369,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.0011938967768343254
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.11367560318366475,
+        0.1974720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "7c0dc1f2b483d1d9e9a9baa5f4acedef38abb7441a164207a487c0380d81057c"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.0185367403731799,
+      "distance_old32_m": 0.011171429829642573,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.08367560318366475,
+        0.1974720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "ca5973f66275dda7498e2009e33f4894eef4108f8b950fe36e6c6a9426d84767"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.025769466013649284,
+      "distance_old32_m": 0.03189744641864989,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g9": -6.495384503142328e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.09867560318366475,
+        0.18247202603741558,
+        0.899005844855046
+      ],
+      "state_sha256": "65342b56267e396b2f80a1be1bb6297b6fc69849bb2c880d2292330aa776075a"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.03671857155555665,
+      "distance_old32_m": 0.027280556686734844,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.09867560318366475,
+        0.2124720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "d49393b99df18bf14171ea2c4a3c2d75f200542fa6d05e2dae22d7f534ba389b"
+    }
+  ],
+  "selected_before_geometry": true,
+  "no_policy_outputs": true
+}

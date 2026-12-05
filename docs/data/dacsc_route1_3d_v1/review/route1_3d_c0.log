@@ -1,0 +1,75 @@
+{
+  "status": "PASS_C0_PHYSICS_ONLY",
+  "checks": {
+    "selected_tasks": true,
+    "valid_pairs": true,
+    "geometry_tasks": true,
+    "each_axis_sign": true
+  },
+  "selected_tasks": 10,
+  "valid_pairs": 29,
+  "valid_tasks": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "axis_sign_counts": {
+    "0_-1": 7,
+    "0_1": 8,
+    "1_-1": 8,
+    "1_1": 6
+  },
+  "no_policy_outputs": true,
+  "training_updates": 0,
+  "seconds": 275.8708441229537,
+  "jobs": [
+    {
+      "task": 0,
+      "returncode": 0
+    },
+    {
+      "task": 1,
+      "returncode": 0
+    },
+    {
+      "task": 2,
+      "returncode": 0
+    },
+    {
+      "task": 3,
+      "returncode": 0
+    },
+    {
+      "task": 4,
+      "returncode": 0
+    },
+    {
+      "task": 5,
+      "returncode": 0
+    },
+    {
+      "task": 6,
+      "returncode": 0
+    },
+    {
+      "task": 7,
+      "returncode": 0
+    },
+    {
+      "task": 8,
+      "returncode": 0
+    },
+    {
+      "task": 9,
+      "returncode": 0
+    }
+  ],
+  "validation_seal_sha256": "46374174bfc62d9c5e2a47a5df39a766e0269fe6e28ac6821bcbef17b1315976",
+  "full_training_admitted": false
+}
+

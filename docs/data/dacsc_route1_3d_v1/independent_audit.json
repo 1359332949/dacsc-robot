@@ -1,0 +1,73 @@
+{
+  "status": "AUDIT_PASS_EXPERIMENT_STOP_RENDER_GUARD",
+  "scope": "delivered hashes and numerical metadata; not independent GL replay",
+  "source_tasks_scanned": 10,
+  "candidate_initial_states": 190,
+  "selected_inits": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      12
+    ],
+    [
+      2,
+      17
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      9,
+      8
+    ]
+  ],
+  "valid_pairs": 29,
+  "valid_tasks": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "material_pool_upper_bound": 2280,
+  "planned_draws": 6420,
+  "planned_updates": 810,
+  "noise_sequence_preserved": true,
+  "channel_unit_tests": 5,
+  "prior_unit_tests": 3,
+  "math_tests_use_synthetic_priors_not_fitted_source_priors": true,
+  "fenced_failure_pixels": 6,
+  "maximum_rgb_difference": 1,
+  "model_weights_loaded": false,
+  "source_priors_fitted": false,
+  "training_updates": 0,
+  "action_evaluations": 0,
+  "audit_script_sha256": "04f905415bbc71d784738be217bd8c9d8c88759b2d33aa6d92035ace11519a40"
+}

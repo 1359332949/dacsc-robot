@@ -1,0 +1,2305 @@
+{
+  "selections": [
+    {
+      "status": "SELECTED",
+      "task": 0,
+      "chosen": {
+        "task": 0,
+        "init": 2,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.029861183296262594,
+        "target_position": [
+          -0.09867560318366475,
+          0.1974720260374156,
+          0.899005844855046
+        ],
+        "state_sha256": "ff3771f70aa006eb8dca41ff9fc5c56779223ef1b2b32e6635ffa84f5ffb76bf",
+        "contacts": {
+          "table_collision": -4.22528962900406e-05,
+          "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+          "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+        },
+        "supports": [
+          "table_collision"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 1,
+      "chosen": {
+        "task": 1,
+        "init": 12,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.03304502728259884,
+        "target_position": [
+          -0.1654148390913837,
+          0.33335080907419035,
+          0.8984038856841015
+        ],
+        "state_sha256": "754c31a13b26486b8c110f2b65f06f876e171ab1a2af249ab5ed92e85c43caee",
+        "contacts": {
+          "table_collision": -3.836068508900102e-06
+        },
+        "supports": [
+          "table_collision"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 2,
+      "chosen": {
+        "task": 2,
+        "init": 17,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.019040081313126064,
+        "target_position": [
+          -0.07499154926640153,
+          -0.011347014993916903,
+          0.8984038856841015
+        ],
+        "state_sha256": "0b46642467c965b2f7c340f6eb4a891ce0d473572c0e86500ff7e6186e13db50",
+        "contacts": {
+          "table_collision": -3.836068508900102e-06
+        },
+        "supports": [
+          "table_collision"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 3,
+      "chosen": {
+        "task": 3,
+        "init": 7,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.024602312357220147,
+        "target_position": [
+          0.08352382315157068,
+          0.04272268401618382,
+          0.9171638481513267
+        ],
+        "state_sha256": "c45332a91024c91017921ef7d3a6799df9acb694f28cd52642fd3183a523e3e3",
+        "contacts": {
+          "cookies_1_g1": -3.161505560037583e-08
+        },
+        "supports": [
+          "cookies_1_g1"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 4,
+      "chosen": {
+        "task": 4,
+        "init": 11,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.021704533307848994,
+        "target_position": [
+          0.09775995026311993,
+          -0.1529021472463212,
+          1.0625599683749734
+        ],
+        "state_sha256": "1503dfcac237a7eb5fbb346e2675f463ca52557d795954615f794950264bc223",
+        "contacts": {
+          "wooden_cabinet_1_g16": -2.0022515262245015e-08
+        },
+        "supports": [
+          "wooden_cabinet_1_g16"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 5,
+      "chosen": {
+        "task": 5,
+        "init": 18,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.02228816406878808,
+        "target_position": [
+          -0.22697825176952893,
+          0.18619415005404844,
+          0.9343992920324378
+        ],
+        "state_sha256": "0c58e5ead79a3bf5678ac2bb3bd9362db30bf5b08fc0918a58fe51e2e2320494",
+        "contacts": {
+          "glazed_rim_porcelain_ramekin_1_g7": -4.900202683688937e-07,
+          "glazed_rim_porcelain_ramekin_1_g12": -3.7643844877248535e-07,
+          "glazed_rim_porcelain_ramekin_1_g16": -3.289687172869166e-07
+        },
+        "supports": [
+          "glazed_rim_porcelain_ramekin_1_g12",
+          "glazed_rim_porcelain_ramekin_1_g16",
+          "glazed_rim_porcelain_ramekin_1_g7"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 6,
+      "chosen": {
+        "task": 6,
+        "init": 4,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.023170604403829963,
+        "target_position": [
+          0.11581564147357766,
+          -0.06033436452378639,
+          0.8984038856841015
+        ],
+        "state_sha256": "d16e7ee5ddf94ab0ec4c5dff3e9f510a7c3fc3af6e246d729a34e5e6831dd388",
+        "contacts": {
+          "table_collision": -3.836068508900102e-06
+        },
+        "supports": [
+          "table_collision"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 7,
+      "chosen": {
+        "task": 7,
+        "init": 8,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.02437676102328171,
+        "target_position": [
+          -0.23935947095256185,
+          -0.14565627934289457,
+          0.928903229525664
+        ],
+        "state_sha256": "ef8e3b0aaa34d7e63e3a0daf3e7cae76ebfd7f24b61fe1a4cbc2d35af9bc271e",
+        "contacts": {
+          "flat_stove_1_collision_burner": -4.141500333590704e-06
+        },
+        "supports": [
+          "flat_stove_1_collision_burner"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 8,
+      "chosen": {
+        "task": 8,
+        "init": 4,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.057819190856651936,
+        "target_position": [
+          -0.038388705990211894,
+          0.3347595642463912,
+          0.898403847646719
+        ],
+        "state_sha256": "9f0eca5c189db431843de3c8606a1efcbbd1606c0bd3119931daa3b9a5fb1db6",
+        "contacts": {
+          "table_collision": -3.924912027412316e-06
+        },
+        "supports": [
+          "table_collision"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    },
+    {
+      "status": "SELECTED",
+      "task": 9,
+      "chosen": {
+        "task": 9,
+        "init": 8,
+        "status": "QUALIFIED",
+        "reasons": [],
+        "distance_to_train_m": 0.0367832504138165,
+        "target_position": [
+          0.04795298679933387,
+          -0.30395766637749083,
+          1.126399968394474
+        ],
+        "state_sha256": "9c5a5eef94b7d6faec398c9b2da3fbf11528e1ec1aaa67199124b65b41d433c6",
+        "contacts": {
+          "wooden_cabinet_1_g9": -2.001015114392311e-08
+        },
+        "supports": [
+          "wooden_cabinet_1_g9"
+        ]
+      },
+      "rule": "max minimum TrainXY distance; exact ties lower init"
+    }
+  ],
+  "geometry": [
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.04347148251490057,
+      "distance_old32_m": 0.0404583120845416,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -0.005646970182384563,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.005430784079252115,
+        "glazed_rim_porcelain_ramekin_1_g10": -0.010566363999808369,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.0011938967768343254
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.11367560318366475,
+        0.1974720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "7c0dc1f2b483d1d9e9a9baa5f4acedef38abb7441a164207a487c0380d81057c"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.0185367403731799,
+      "distance_old32_m": 0.011171429829642573,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.08367560318366475,
+        0.1974720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "ca5973f66275dda7498e2009e33f4894eef4108f8b950fe36e6c6a9426d84767"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.025769466013649284,
+      "distance_old32_m": 0.03189744641864989,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g9": -6.495384503142328e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.09867560318366475,
+        0.18247202603741558,
+        0.899005844855046
+      ],
+      "state_sha256": "65342b56267e396b2f80a1be1bb6297b6fc69849bb2c880d2292330aa776075a"
+    },
+    {
+      "task": 0,
+      "init": 2,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.03671857155555665,
+      "distance_old32_m": 0.027280556686734844,
+      "contacts": {
+        "table_collision": -4.22528962900406e-05
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -4.22528962900406e-05,
+        "glazed_rim_porcelain_ramekin_1_g2": -2.0344865168248072e-07,
+        "glazed_rim_porcelain_ramekin_1_g9": -2.7133004610506786e-07
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.09867560318366475,
+        0.2124720260374156,
+        0.899005844855046
+      ],
+      "state_sha256": "d49393b99df18bf14171ea2c4a3c2d75f200542fa6d05e2dae22d7f534ba389b"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.02063118209343783,
+      "distance_old32_m": 0.01656543525251501,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.18041483909138367,
+        0.33335080907419035,
+        0.8984038856841015
+      ],
+      "state_sha256": "f454167892ad4e2241511c348cb5fdd3f38fd13e38ebe4e5e93ae4b6aa6639b3"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.046992573686092276,
+      "distance_old32_m": 0.038914531913029154,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1504148390913837,
+        0.33335080907419035,
+        0.8984038856841015
+      ],
+      "state_sha256": "c46636a8d3fbc3c6e16a0607e8d7aae377c5208ccc003d838635505af112698b"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.029599116160868213,
+      "distance_old32_m": 0.019683613371336336,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1654148390913837,
+        0.31835080907419033,
+        0.8984038856841015
+      ],
+      "state_sha256": "54391615ea3981cd217d6d9d2d4dbddb421f4f1f514cbeaca4333ae997d55620"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.04184401371704005,
+      "distance_old32_m": 0.03743407276483794,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1654148390913837,
+        0.34835080907419036,
+        0.8984038856841015
+      ],
+      "state_sha256": "645aacd2bf2c21b35efd9ec1bd6813143f97684a777c394343c270e7b6452525"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.022002618048403068,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.08999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "a859d3ed6895daa5ac0bfa3cc2ae5fce50ede266733054a6d918b2416e039d75"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.02628561885149852,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.05999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "ae083bcf5ef60e1f1909beaa1a7c19909d296016102fe880a51c468e7d5270b1"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03390116070688877,
+      "distance_old32_m": 0.03130812487454473,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.07499154926640153,
+        -0.026347014993916902,
+        0.8984038856841015
+      ],
+      "state_sha256": "2077b697124e7146cae3e40f9e0f5da2e4cacb9b67a49bc0ee9d7e33168d95a8"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "endpoint_to_old32_lt_2mm"
+      ],
+      "distance_train_m": 0.005075499536657065,
+      "distance_old32_m": 0.0013081248745447274,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.07499154926640153,
+        0.003652985006083097,
+        0.8984038856841015
+      ],
+      "state_sha256": "865bda176541655357039d17278591b60d3a3a28e43632fd2770fe43d3b80b5d"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "support_identity_changed",
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.01899836331709625,
+      "distance_old32_m": 0.02116712466769532,
+      "contacts": {},
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.06852382315157068,
+        0.04272268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "358e9bf147f9112c22e55c32a8368d360083719061d69c0101f10dd5386bd3f9"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.036050100387045605,
+      "distance_old32_m": 0.028048513252242255,
+      "contacts": {
+        "cookies_1_g1": -6.672783820460411e-08
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.09852382315157068,
+        0.04272268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "70e9ba205dc575c87125dcee77f8536aa25611d4ab6de46a22dd06c58d7939bc"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.016144688321254118,
+      "distance_old32_m": 0.00691088403083976,
+      "contacts": {
+        "cookies_1_g1": -3.0762289160956996e-07
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.08352382315157068,
+        0.027722684016183823,
+        0.9171638481513267
+      ],
+      "state_sha256": "2c38f78cfe3e888de9e2d42c9c226b25ba549072764891f30e325810529eeb31"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "support_identity_changed",
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.02476598546525046,
+      "distance_old32_m": 0.03445295262051207,
+      "contacts": {},
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.08352382315157068,
+        0.05772268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "ac4d0e2a1994aaa1c9221b72f6fd39e80987909dab64a1046269004b8a3738f4"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.010611028065161003,
+      "distance_old32_m": 0.013124597755728041,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.08275995026311993,
+        -0.1529021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "0a5f65e61fbe853a3d3526221c469dbdcb95c14ef41cf77669ec374eafd5b83b"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0351549206836229,
+      "distance_old32_m": 0.028896096395628443,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262678695e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.11275995026311993,
+        -0.1529021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "ae94ff2947987ad84cb8fec6004d34ef6411f9b2a3b456402891ec0694674a56"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.031385904059028386,
+      "distance_old32_m": 0.030625050444593058,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.09775995026311993,
+        -0.1679021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "063586724451cc71e4f50675a19af0c3fa315ac362f50a8e87369344dfef0402"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.014887890804019739,
+      "distance_old32_m": 0.008327408865982383,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.09775995026311993,
+        -0.13790214724632122,
+        1.0625599683749734
+      ],
+      "state_sha256": "ec39f5b75f09ee0a6a1fce0047ae4c4cdc1df141191e4604f08074ea60cb6aea"
+    },
+    {
+      "task": 5,
+      "init": 18,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "support_identity_changed",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.03447384850067756,
+      "distance_old32_m": null,
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g16": -0.005220186442797282,
+        "glazed_rim_porcelain_ramekin_1_g17": -0.0028448158263057054,
+        "glazed_rim_porcelain_ramekin_1_g18": -0.0006824798886486154,
+        "glazed_rim_porcelain_ramekin_1_g13": -0.0006400756367221849,
+        "glazed_rim_porcelain_ramekin_1_g14": -0.004915172026598381,
+        "glazed_rim_porcelain_ramekin_1_g15": -0.0039047152369833817,
+        "glazed_rim_porcelain_ramekin_1_g3": -0.0017059031408179362
+      },
+      "supports": [
+        "glazed_rim_porcelain_ramekin_1_g13",
+        "glazed_rim_porcelain_ramekin_1_g14",
+        "glazed_rim_porcelain_ramekin_1_g15",
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g17",
+        "glazed_rim_porcelain_ramekin_1_g18",
+        "glazed_rim_porcelain_ramekin_1_g3"
+      ],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202683688937e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844877248535e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.289687172869166e-07
+      },
+      "base_supports": [
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g7"
+      ],
+      "target_position": [
+        -0.24197825176952892,
+        0.18619415005404844,
+        0.9343992920324378
+      ],
+      "state_sha256": "c89919d1dbe99ca98f8249eb1ec4369a10ff7d4e135690516a59493256ee18fa"
+    },
+    {
+      "task": 5,
+      "init": 18,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "support_identity_changed",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.015971170422569608,
+      "distance_old32_m": null,
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -0.0016176546464567116,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.005290546519507952,
+        "glazed_rim_porcelain_ramekin_1_g2": -0.007421457051651698,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.007400543378472984,
+        "glazed_rim_porcelain_ramekin_1_g10": -0.005868752943186731,
+        "glazed_rim_porcelain_ramekin_1_g11": -0.00270123194083557,
+        "glazed_rim_porcelain_ramekin_1_g12": -0.000497358199781632
+      },
+      "supports": [
+        "glazed_rim_porcelain_ramekin_1_g10",
+        "glazed_rim_porcelain_ramekin_1_g11",
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g2",
+        "glazed_rim_porcelain_ramekin_1_g7",
+        "glazed_rim_porcelain_ramekin_1_g8",
+        "glazed_rim_porcelain_ramekin_1_g9"
+      ],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202683688937e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844877248535e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.289687172869166e-07
+      },
+      "base_supports": [
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g7"
+      ],
+      "target_position": [
+        -0.21197825176952895,
+        0.18619415005404844,
+        0.9343992920324378
+      ],
+      "state_sha256": "c9821bb1d06cf64066505629b9e3bc4560b3f0e4a0815d509cee5ca2474675ef"
+    },
+    {
+      "task": 5,
+      "init": 18,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "support_identity_changed",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.03464977352972107,
+      "distance_old32_m": null,
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g17": -0.0053178966492934835,
+        "glazed_rim_porcelain_ramekin_1_g18": -0.005251951286362408,
+        "glazed_rim_porcelain_ramekin_1_g5": -0.00654898470377972,
+        "glazed_rim_porcelain_ramekin_1_g6": -0.00654898470377972,
+        "glazed_rim_porcelain_ramekin_1_g7": -0.0065145013610571805,
+        "glazed_rim_porcelain_ramekin_1_g8": -0.005933353419673447,
+        "glazed_rim_porcelain_ramekin_1_g9": -0.0011832561453449784,
+        "glazed_rim_porcelain_ramekin_1_g16": -0.0007628321168257624
+      },
+      "supports": [
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g17",
+        "glazed_rim_porcelain_ramekin_1_g18",
+        "glazed_rim_porcelain_ramekin_1_g5",
+        "glazed_rim_porcelain_ramekin_1_g6",
+        "glazed_rim_porcelain_ramekin_1_g7",
+        "glazed_rim_porcelain_ramekin_1_g8",
+        "glazed_rim_porcelain_ramekin_1_g9"
+      ],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202683688937e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844877248535e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.289687172869166e-07
+      },
+      "base_supports": [
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g7"
+      ],
+      "target_position": [
+        -0.22697825176952893,
+        0.17119415005404842,
+        0.9343992920324378
+      ],
+      "state_sha256": "64dbd8158987c1a8ca057bbf6acd09c003a0857396fb9114efb28c7f59162e2c"
+    },
+    {
+      "task": 5,
+      "init": 18,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "support_identity_changed",
+        "contact_identity_changed",
+        "absolute_penetration_gt_0.1mm",
+        "penetration_worsened_gt_0.1mm"
+      ],
+      "distance_train_m": 0.015585817574111222,
+      "distance_old32_m": null,
+      "contacts": {
+        "glazed_rim_porcelain_ramekin_1_g10": -0.0011905916743016791,
+        "glazed_rim_porcelain_ramekin_1_g11": -0.0041386699701790415,
+        "glazed_rim_porcelain_ramekin_1_g12": -0.005469240496694232,
+        "glazed_rim_porcelain_ramekin_1_g4": -0.006237288970025797,
+        "glazed_rim_porcelain_ramekin_1_g13": -0.006039032088638557,
+        "glazed_rim_porcelain_ramekin_1_g14": -0.0030303017890125727,
+        "glazed_rim_porcelain_ramekin_1_g15": -0.000179348936632363
+      },
+      "supports": [
+        "glazed_rim_porcelain_ramekin_1_g10",
+        "glazed_rim_porcelain_ramekin_1_g11",
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g13",
+        "glazed_rim_porcelain_ramekin_1_g14",
+        "glazed_rim_porcelain_ramekin_1_g15",
+        "glazed_rim_porcelain_ramekin_1_g4"
+      ],
+      "base_contacts": {
+        "glazed_rim_porcelain_ramekin_1_g7": -4.900202683688937e-07,
+        "glazed_rim_porcelain_ramekin_1_g12": -3.7643844877248535e-07,
+        "glazed_rim_porcelain_ramekin_1_g16": -3.289687172869166e-07
+      },
+      "base_supports": [
+        "glazed_rim_porcelain_ramekin_1_g12",
+        "glazed_rim_porcelain_ramekin_1_g16",
+        "glazed_rim_porcelain_ramekin_1_g7"
+      ],
+      "target_position": [
+        -0.22697825176952893,
+        0.20119415005404845,
+        0.9343992920324378
+      ],
+      "state_sha256": "0244329df11ee5f19513397c7a6e403282e7f0a697077dbfe73cc3be01b42016"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03575612277329273,
+      "distance_old32_m": 0.02839869219862062,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.10081564147357766,
+        -0.06033436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "c235f3459847827dcf4b986a4d350fbaf82b55694249470ed8b17302dfb661d6"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.012055153408618267,
+      "distance_old32_m": 0.006530351097936749,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.13081564147357766,
+        -0.06033436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "82b1f18dd02a4b1f05e1a9de16681bdea03d64217663946a39232c4fbbc043f6"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.017228104604028783,
+      "distance_old32_m": 0.012513777008789648,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.11581564147357766,
+        -0.07533436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "dab969fede9f0d7a4f34114bfbba21dfb552b59c8f60755d8625c21e27c14a9f"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.033094075409043786,
+      "distance_old32_m": 0.026316089926670477,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.11581564147357766,
+        -0.04533436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "40b2d2324d5fd1ef86ef5a1aa26f90ffd42e979845f2e263eec26690a7f50a20"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.01533620873302199,
+      "distance_old32_m": 0.008853116537091537,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.25435947095256184,
+        -0.14565627934289457,
+        0.928903229525664
+      ],
+      "state_sha256": "4b1e0bc2df088f7db704b92d7da290709e8c7fe5cefe9a4d54f58b72199c087a"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.037321683367664324,
+      "distance_old32_m": 0.03121037858899262,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.22435947095256187,
+        -0.14565627934289457,
+        0.928903229525664
+      ],
+      "state_sha256": "e575cbf316d8b0004d439d2cc2cb5aabb704bcab530b7e26590427f7a7196da2"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.035675771802272736,
+      "distance_old32_m": 0.0298062996817544,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.23935947095256185,
+        -0.16065627934289456,
+        0.928903229525664
+      ],
+      "state_sha256": "464ab8fc9ef29b4d43f9ebdf3ca3149919698827cf3b599dc54e3d66bcc6204c"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.019123081924327302,
+      "distance_old32_m": 0.012808196725886907,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.23935947095256185,
+        -0.1306562793428946,
+        0.928903229525664
+      ],
+      "state_sha256": "33bf6114d71e66feafb65d096c25dd5186869455f8a3e48c64a1e18e14e74894"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.07037532617452563,
+      "distance_old32_m": 0.062338348610554414,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.05338870599021189,
+        0.3347595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "54643c6b63ad9cbd80248bb5c0d3b2a7c7ac780c4b98373d6c5c9d95741aea8f"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.046727199022250546,
+      "distance_old32_m": 0.04043234255683585,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.023388705990211894,
+        0.3347595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "72f03c8437ace20c2819e62f79a27112ef732ae3b2a68f39c484b3ec1579a40e"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.05023227833609649,
+      "distance_old32_m": 0.041531909249484154,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.038388705990211894,
+        0.3197595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "1f50febd64535be3587f2082799973a437806fa4b48521b34af80f422e1cbf1e"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.06791786124283374,
+      "distance_old32_m": 0.06161123717486075,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.038388705990211894,
+        0.3497595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "69e738489299319efbe7b33d0a68736766665470cecf811c1310639252032d73"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03434799108213477,
+      "distance_old32_m": 0.029398382342365137,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.032952986799333873,
+        -0.30395766637749083,
+        1.126399968394474
+      ],
+      "state_sha256": "a3a8d8f365ce1c09b63d36666f6eec4b650e0871b52817a2516930f37850b435"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.042504821472845754,
+      "distance_old32_m": 0.037466652672575415,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.06295298679933387,
+        -0.30395766637749083,
+        1.126399968394474
+      ],
+      "state_sha256": "ac039899423ecd78b2863d5b5f6eb6b69eaeedeeed25152388b8e8f3ded584bf"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0515514885026469,
+      "distance_old32_m": 0.04469162686382398,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.04795298679933387,
+        -0.31895766637749084,
+        1.126399968394474
+      ],
+      "state_sha256": "5258e02b4513bf8a2b259002b44a602cfe8d3d4d1014f88d5e2775cf093097e8"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0223261966123325,
+      "distance_old32_m": 0.01645215594078831,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.04795298679933387,
+        -0.2889576663774908,
+        1.126399968394474
+      ],
+      "state_sha256": "9a6c0679c59dc34ee0949c1a1aca5b3c58e893af5cc23514ea73cd9c446b976d"
+    }
+  ],
+  "valid": [
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.02063118209343783,
+      "distance_old32_m": 0.01656543525251501,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.18041483909138367,
+        0.33335080907419035,
+        0.8984038856841015
+      ],
+      "state_sha256": "f454167892ad4e2241511c348cb5fdd3f38fd13e38ebe4e5e93ae4b6aa6639b3"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.046992573686092276,
+      "distance_old32_m": 0.038914531913029154,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1504148390913837,
+        0.33335080907419035,
+        0.8984038856841015
+      ],
+      "state_sha256": "c46636a8d3fbc3c6e16a0607e8d7aae377c5208ccc003d838635505af112698b"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.029599116160868213,
+      "distance_old32_m": 0.019683613371336336,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1654148390913837,
+        0.31835080907419033,
+        0.8984038856841015
+      ],
+      "state_sha256": "54391615ea3981cd217d6d9d2d4dbddb421f4f1f514cbeaca4333ae997d55620"
+    },
+    {
+      "task": 1,
+      "init": 12,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.04184401371704005,
+      "distance_old32_m": 0.03743407276483794,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.1654148390913837,
+        0.34835080907419036,
+        0.8984038856841015
+      ],
+      "state_sha256": "645aacd2bf2c21b35efd9ec1bd6813143f97684a777c394343c270e7b6452525"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.022002618048403068,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.08999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "a859d3ed6895daa5ac0bfa3cc2ae5fce50ede266733054a6d918b2416e039d75"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.02628561885149852,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.05999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "ae083bcf5ef60e1f1909beaa1a7c19909d296016102fe880a51c468e7d5270b1"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03390116070688877,
+      "distance_old32_m": 0.03130812487454473,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.07499154926640153,
+        -0.026347014993916902,
+        0.8984038856841015
+      ],
+      "state_sha256": "2077b697124e7146cae3e40f9e0f5da2e4cacb9b67a49bc0ee9d7e33168d95a8"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.036050100387045605,
+      "distance_old32_m": 0.028048513252242255,
+      "contacts": {
+        "cookies_1_g1": -6.672783820460411e-08
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.09852382315157068,
+        0.04272268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "70e9ba205dc575c87125dcee77f8536aa25611d4ab6de46a22dd06c58d7939bc"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.016144688321254118,
+      "distance_old32_m": 0.00691088403083976,
+      "contacts": {
+        "cookies_1_g1": -3.0762289160956996e-07
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.08352382315157068,
+        0.027722684016183823,
+        0.9171638481513267
+      ],
+      "state_sha256": "2c38f78cfe3e888de9e2d42c9c226b25ba549072764891f30e325810529eeb31"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.010611028065161003,
+      "distance_old32_m": 0.013124597755728041,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515261811334e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.08275995026311993,
+        -0.1529021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "0a5f65e61fbe853a3d3526221c469dbdcb95c14ef41cf77669ec374eafd5b83b"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0351549206836229,
+      "distance_old32_m": 0.028896096395628443,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262678695e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.11275995026311993,
+        -0.1529021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "ae94ff2947987ad84cb8fec6004d34ef6411f9b2a3b456402891ec0694674a56"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.031385904059028386,
+      "distance_old32_m": 0.030625050444593058,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.09775995026311993,
+        -0.1679021472463212,
+        1.0625599683749734
+      ],
+      "state_sha256": "063586724451cc71e4f50675a19af0c3fa315ac362f50a8e87369344dfef0402"
+    },
+    {
+      "task": 4,
+      "init": 11,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.014887890804019739,
+      "distance_old32_m": 0.008327408865982383,
+      "contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g16": -2.0022515262245015e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g16"
+      ],
+      "target_position": [
+        0.09775995026311993,
+        -0.13790214724632122,
+        1.0625599683749734
+      ],
+      "state_sha256": "ec39f5b75f09ee0a6a1fce0047ae4c4cdc1df141191e4604f08074ea60cb6aea"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03575612277329273,
+      "distance_old32_m": 0.02839869219862062,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.10081564147357766,
+        -0.06033436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "c235f3459847827dcf4b986a4d350fbaf82b55694249470ed8b17302dfb661d6"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.012055153408618267,
+      "distance_old32_m": 0.006530351097936749,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.13081564147357766,
+        -0.06033436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "82b1f18dd02a4b1f05e1a9de16681bdea03d64217663946a39232c4fbbc043f6"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.017228104604028783,
+      "distance_old32_m": 0.012513777008789648,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.11581564147357766,
+        -0.07533436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "dab969fede9f0d7a4f34114bfbba21dfb552b59c8f60755d8625c21e27c14a9f"
+    },
+    {
+      "task": 6,
+      "init": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.033094075409043786,
+      "distance_old32_m": 0.026316089926670477,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        0.11581564147357766,
+        -0.04533436452378639,
+        0.8984038856841015
+      ],
+      "state_sha256": "40b2d2324d5fd1ef86ef5a1aa26f90ffd42e979845f2e263eec26690a7f50a20"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.01533620873302199,
+      "distance_old32_m": 0.008853116537091537,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.25435947095256184,
+        -0.14565627934289457,
+        0.928903229525664
+      ],
+      "state_sha256": "4b1e0bc2df088f7db704b92d7da290709e8c7fe5cefe9a4d54f58b72199c087a"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.037321683367664324,
+      "distance_old32_m": 0.03121037858899262,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.22435947095256187,
+        -0.14565627934289457,
+        0.928903229525664
+      ],
+      "state_sha256": "e575cbf316d8b0004d439d2cc2cb5aabb704bcab530b7e26590427f7a7196da2"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.035675771802272736,
+      "distance_old32_m": 0.0298062996817544,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.23935947095256185,
+        -0.16065627934289456,
+        0.928903229525664
+      ],
+      "state_sha256": "464ab8fc9ef29b4d43f9ebdf3ca3149919698827cf3b599dc54e3d66bcc6204c"
+    },
+    {
+      "task": 7,
+      "init": 8,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.019123081924327302,
+      "distance_old32_m": 0.012808196725886907,
+      "contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "base_contacts": {
+        "flat_stove_1_collision_burner": -4.141500333590704e-06
+      },
+      "base_supports": [
+        "flat_stove_1_collision_burner"
+      ],
+      "target_position": [
+        -0.23935947095256185,
+        -0.1306562793428946,
+        0.928903229525664
+      ],
+      "state_sha256": "33bf6114d71e66feafb65d096c25dd5186869455f8a3e48c64a1e18e14e74894"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.07037532617452563,
+      "distance_old32_m": 0.062338348610554414,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.05338870599021189,
+        0.3347595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "54643c6b63ad9cbd80248bb5c0d3b2a7c7ac780c4b98373d6c5c9d95741aea8f"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.046727199022250546,
+      "distance_old32_m": 0.04043234255683585,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.023388705990211894,
+        0.3347595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "72f03c8437ace20c2819e62f79a27112ef732ae3b2a68f39c484b3ec1579a40e"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.05023227833609649,
+      "distance_old32_m": 0.041531909249484154,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.038388705990211894,
+        0.3197595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "1f50febd64535be3587f2082799973a437806fa4b48521b34af80f422e1cbf1e"
+    },
+    {
+      "task": 8,
+      "init": 4,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.06791786124283374,
+      "distance_old32_m": 0.06161123717486075,
+      "contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.924912027412316e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.038388705990211894,
+        0.3497595642463912,
+        0.898403847646719
+      ],
+      "state_sha256": "69e738489299319efbe7b33d0a68736766665470cecf811c1310639252032d73"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03434799108213477,
+      "distance_old32_m": 0.029398382342365137,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.032952986799333873,
+        -0.30395766637749083,
+        1.126399968394474
+      ],
+      "state_sha256": "a3a8d8f365ce1c09b63d36666f6eec4b650e0871b52817a2516930f37850b435"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.042504821472845754,
+      "distance_old32_m": 0.037466652672575415,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.06295298679933387,
+        -0.30395766637749083,
+        1.126399968394474
+      ],
+      "state_sha256": "ac039899423ecd78b2863d5b5f6eb6b69eaeedeeed25152388b8e8f3ded584bf"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0515514885026469,
+      "distance_old32_m": 0.04469162686382398,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.04795298679933387,
+        -0.31895766637749084,
+        1.126399968394474
+      ],
+      "state_sha256": "5258e02b4513bf8a2b259002b44a602cfe8d3d4d1014f88d5e2775cf093097e8"
+    },
+    {
+      "task": 9,
+      "init": 8,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.0223261966123325,
+      "distance_old32_m": 0.01645215594078831,
+      "contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "base_contacts": {
+        "wooden_cabinet_1_g9": -2.001015114392311e-08
+      },
+      "base_supports": [
+        "wooden_cabinet_1_g9"
+      ],
+      "target_position": [
+        0.04795298679933387,
+        -0.2889576663774908,
+        1.126399968394474
+      ],
+      "state_sha256": "9a6c0679c59dc34ee0949c1a1aca5b3c58e893af5cc23514ea73cd9c446b976d"
+    }
+  ],
+  "axis_sign_counts": {
+    "0_-1": 7,
+    "0_1": 8,
+    "1_-1": 8,
+    "1_1": 6
+  },
+  "no_policy_outputs": true,
+  "selected_before_geometry": true
+}

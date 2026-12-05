@@ -1,0 +1,24 @@
+{
+  "status": "SELECTED",
+  "task": 4,
+  "chosen": {
+    "task": 4,
+    "init": 11,
+    "status": "QUALIFIED",
+    "reasons": [],
+    "distance_to_train_m": 0.021704533307848994,
+    "target_position": [
+      0.09775995026311993,
+      -0.1529021472463212,
+      1.0625599683749734
+    ],
+    "state_sha256": "1503dfcac237a7eb5fbb346e2675f463ca52557d795954615f794950264bc223",
+    "contacts": {
+      "wooden_cabinet_1_g16": -2.0022515262245015e-08
+    },
+    "supports": [
+      "wooden_cabinet_1_g16"
+    ]
+  },
+  "rule": "max minimum TrainXY distance; exact ties lower init"
+}

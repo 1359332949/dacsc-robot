@@ -1,0 +1,56 @@
+{
+  "status": "STOP_RENDER_GUARD",
+  "reason": "nonzero RGB difference remains after explicit GPU fences",
+  "failures": [
+    {
+      "task": 2,
+      "frame": 3,
+      "family": "stripes",
+      "scope": "wall-only",
+      "reason": "restored_clean_not_bit_exact",
+      "changed_pixels": [
+        0,
+        1
+      ],
+      "max_abs": [
+        0,
+        1
+      ]
+    },
+    {
+      "task": 7,
+      "frame": 5,
+      "family": "fourier",
+      "scope": "wall-only",
+      "reason": "restored_clean_not_bit_exact",
+      "changed_pixels": [
+        0,
+        5
+      ],
+      "max_abs": [
+        0,
+        1
+      ]
+    }
+  ],
+  "interrupted_processes": [
+    172959,
+    173489
+  ],
+  "completed_fenced_task_receipts": [
+    "rgb_fenced/task0/receipt.json",
+    "rgb_fenced/task1/receipt.json",
+    "rgb_fenced/task3/receipt.json",
+    "rgb_fenced/task4/receipt.json",
+    "rgb_fenced/task5/receipt.json",
+    "rgb_fenced/task6/receipt.json",
+    "rgb_fenced/task8/receipt.json",
+    "rgb_fenced/task9/receipt.json"
+  ],
+  "model_weights_loaded": false,
+  "feature_inputs": 0,
+  "source_priors_fitted": false,
+  "training_updates": 0,
+  "arm_evaluation_outputs": 0,
+  "no_target_pixels_actions_outcomes_accessed": true
+}

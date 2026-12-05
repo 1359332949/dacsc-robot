@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "support_identity_changed",
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.01899836331709625,
+      "distance_old32_m": 0.02116712466769532,
+      "contacts": {},
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.06852382315157068,
+        0.04272268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "358e9bf147f9112c22e55c32a8368d360083719061d69c0101f10dd5386bd3f9"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.036050100387045605,
+      "distance_old32_m": 0.028048513252242255,
+      "contacts": {
+        "cookies_1_g1": -6.672783820460411e-08
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.09852382315157068,
+        0.04272268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "70e9ba205dc575c87125dcee77f8536aa25611d4ab6de46a22dd06c58d7939bc"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.016144688321254118,
+      "distance_old32_m": 0.00691088403083976,
+      "contacts": {
+        "cookies_1_g1": -3.0762289160956996e-07
+      },
+      "supports": [
+        "cookies_1_g1"
+      ],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.08352382315157068,
+        0.027722684016183823,
+        0.9171638481513267
+      ],
+      "state_sha256": "2c38f78cfe3e888de9e2d42c9c226b25ba549072764891f30e325810529eeb31"
+    },
+    {
+      "task": 3,
+      "init": 7,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "no_upward_support_contact",
+        "support_identity_changed",
+        "contact_identity_changed"
+      ],
+      "distance_train_m": 0.02476598546525046,
+      "distance_old32_m": 0.03445295262051207,
+      "contacts": {},
+      "supports": [],
+      "base_contacts": {
+        "cookies_1_g1": -3.161505560037583e-08
+      },
+      "base_supports": [
+        "cookies_1_g1"
+      ],
+      "target_position": [
+        0.08352382315157068,
+        0.05772268401618382,
+        0.9171638481513267
+      ],
+      "state_sha256": "ac4d0e2a1994aaa1c9221b72f6fd39e80987909dab64a1046269004b8a3738f4"
+    }
+  ],
+  "selected_before_geometry": true,
+  "no_policy_outputs": true
+}

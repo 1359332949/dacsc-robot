@@ -1,0 +1,120 @@
+{
+  "rows": [
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.022002618048403068,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.08999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "a859d3ed6895daa5ac0bfa3cc2ae5fce50ede266733054a6d918b2416e039d75"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 0,
+      "offset_m": 0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.02628561885149852,
+      "distance_old32_m": 0.02215750294874728,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.05999154926640153,
+        -0.011347014993916903,
+        0.8984038856841015
+      ],
+      "state_sha256": "ae083bcf5ef60e1f1909beaa1a7c19909d296016102fe880a51c468e7d5270b1"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 1,
+      "offset_m": -0.015,
+      "status": "VALID",
+      "reasons": [],
+      "distance_train_m": 0.03390116070688877,
+      "distance_old32_m": 0.03130812487454473,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.07499154926640153,
+        -0.026347014993916902,
+        0.8984038856841015
+      ],
+      "state_sha256": "2077b697124e7146cae3e40f9e0f5da2e4cacb9b67a49bc0ee9d7e33168d95a8"
+    },
+    {
+      "task": 2,
+      "init": 17,
+      "axis": 1,
+      "offset_m": 0.015,
+      "status": "EXCLUDED",
+      "reasons": [
+        "endpoint_to_old32_lt_2mm"
+      ],
+      "distance_train_m": 0.005075499536657065,
+      "distance_old32_m": 0.0013081248745447274,
+      "contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "supports": [
+        "table_collision"
+      ],
+      "base_contacts": {
+        "table_collision": -3.836068508900102e-06
+      },
+      "base_supports": [
+        "table_collision"
+      ],
+      "target_position": [
+        -0.07499154926640153,
+        0.003652985006083097,
+        0.8984038856841015
+      ],
+      "state_sha256": "865bda176541655357039d17278591b60d3a3a28e43632fd2770fe43d3b80b5d"
+    }
+  ],
+  "selected_before_geometry": true,
+  "no_policy_outputs": true
+}
